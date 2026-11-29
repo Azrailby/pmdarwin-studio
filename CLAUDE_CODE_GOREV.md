@@ -109,6 +109,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - ari: hazır (29.11 11:11)
 - okene: hazır (29.11 11:30)
 - taslasmis: hazır (29.11 11:36)
+- oludeniz: hazır (29.11 11:44)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
