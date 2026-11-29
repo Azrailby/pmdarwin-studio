@@ -191,3 +191,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-11-29 17:01:29  olumbeyin: bitti (123 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-11-29 17:01:52  onoda: başladı
 2026-11-29 17:05:20  onoda: bitti (208 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-11-29 17:05:53  pamukkale: başladı
+2026-11-29 17:08:37  pamukkale: bitti (165 sn) |   QA sayfas�: out/qa_sheet.jpg
