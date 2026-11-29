@@ -38,6 +38,13 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Aynı model iki kez yaratılıyorsa referansları `g.userData` içinde tut (R.xxx üzerine yazılmasın).
 - Altyazı motor tarafından otomatik; overlay yazıları ekranın üstünde (y≈330) ve kartlar altta (y≈1390) dursun.
 - Gerçek kişi birebir benzetilmez, marka/logo yok, kanlı/iğrenç detay yok.
+- timing.txt ilk satırında "Whisper hizalama" yoksa (vulovic, 29.11) kelime zamanları tahminidir → sese dokunmadan `zamanla.py cizgi/<ad>` çalıştır.
+- E.ground(…, 600) yalnız x/z ±300'ü kaplar; sahneyi x≥300'e koyarsan zemin kenarı ve gökyüzü boşluğu görünür (pamukkale) → sahne x'lerini ±200 içinde tut.
+- S.room zemini y=0'da ana zeminle z-çakışır (çimen sızar) → `E.ground(tex, 600, 0.25, [0, -0.02, 0])` (forssmann).
+- Kamera ile özne arasında kalan halka/duvar parçaları kadrajı kapatır → kamera tarafında boşluk bırak (gobeklitepe taş halkası).
+- Karakter kartı `yaw: ±π/2` ile ince bir çizgiye döner; yürüyüşte yaw verme (gobeklitepe).
+- Korkuluk/çubuk gibi ince nesneler yüzün önünden geçmesin; karakterin arkasına koy ya da kaldır (forssmann merdiveni).
+- Harita/şema düzlemleri: dikey görüş ≈ 0,85·d (fov 46), yatay ≈ ±0,24·d; düzlem kadrajı doldursun, etiketler bu aralıkta kalsın (onoda, vangolu, dyatlov haritaları).
 
 ## Sıra (yayın tarihine göre)
 (amip, mermi, einstein tamam — dokunma.) 30 Kas–5 Ara haftası, 18 video, bu sırayla:
