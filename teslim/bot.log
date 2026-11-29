@@ -172,3 +172,4 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-11-29 12:12:43  taslasmis: başladı
 2026-11-29 12:14:04  taslasmis: bitti (81 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-11-29 15:52:43  claude: başlatıldı (pid 25512) işler: demodex, derinkuyu, dyatlov, forssmann, gobeklitepe, karadeniz, liston, olumbeyin, onoda, pamukkale, vangolu, vulovic, yabanciel
+2026-11-29 16:32:43  claude: önceki oturum bitti

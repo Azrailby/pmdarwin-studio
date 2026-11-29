@@ -283,3 +283,21 @@ You've hit your 5-hour limit · resets 11pm (Europe/Istanbul)
 You've hit your 5-hour limit · resets 3:50pm (Europe/Istanbul)
 
 ===== 2026-11-29 15:52 başlatıldı: demodex, derinkuyu, dyatlov, forssmann, gobeklitepe, karadeniz, liston, olumbeyin, onoda, pamukkale, vangolu, vulovic, yabanciel
+13 işin hepsi bitti. Her biri `CLAUDE_CODE_GOREV.md`'deki Sıra'ya göre işlendi: story.js yazıldı, kare kontrolü en az 2 tur yapıldı, sound.json ve meta.json hazırlandı, audio.py çalıştırıldı, READY oluşturuldu, commit/push edildi ve Durum satırı eklendi. Yerel dal origin/main ile eşit. Son videoları ben render etmedim; render botu READY dosyalarını görünce çıkaracak, `out/qa_sheet.jpg` henüz yok.
+
+Sıra: onoda → yabanciel → pamukkale → vulovic → demodex → karadeniz → liston → derinkuyu → vangolu → dyatlov → olumbeyin → gobeklitepe → forssmann
+
+**Başlangıç durumu:** 11 projede önceki oturumdan kalmış, commit'lenmemiş story.js taslakları vardı. Bunları baştan yazmadım, kontrol edip düzelttim. gobeklitepe ve forssmann'ın story.js'i hiç yoktu, ikisini sıfırdan yazdım. Hepsinde güncel CTA katmanı birebir kullanılıyor ve son kare kare 0 ile eşleşiyor.
+
+**Kare kontrollerinde düzelttiğim başlıca sorunlar:**
+- **Kesilen haritalar ve yazılar:** onoda, vangolu ve dyatlov'daki haritalar; vulovic'teki yükseklik göstergesi; forssmann'daki "BUNU DENEME" notu.
+- **Yüzü kapatan nesneler:** onoda'daki emir kâğıdı, vangolu'daki büyük çarpı, dyatlov'daki termometre, forssmann'daki merdiven korkuluğu.
+- **Boş ya da karanlık sahneler:** yabanciel'in beyin sahnesine nöron arka planı ekledim. Karadeniz'in katman sahnelerine balık koydum. pamukkale'nin basamak sahnesi zeminin dışına taşıyordu, yeniden kurdum. Ayrıca demodex'in gece sahnesini ve olumbeyin'in oda sahnesini yeniden çerçeveledim.
+- **Yakın plan sorunları:** liston'da ve derinkuyu tünelinde kamera çok yakındı, geri aldım.
+
+**Bilmen gerekenler:**
+- **vulovic'in zamanlaması:** timing.txt Whisper ile hizalanmamıştı, kelime zamanları tahminiydi. Görev dosyasının önerdiği gibi `zamanla.py` çalıştırdım: 57/59 kelime eşleşti. Bu işlem yalnızca words, phrases ve timing dosyalarını yeniden yazdı; voice.wav'a dokunulmadı.
+- **olumbeyin'in süresi:** Konuşma 25,6 saniyede bitiyor, video 26,3 saniye. Kılavuzdaki 27–30 saniyelik normal aralığın biraz altında ama sese dokunmama talimatı yüzünden olduğu gibi bıraktım.
+- **Diğer dosyalar:** music.wav, sfx.wav ve voice.wav repoya eklenmedi, script.txt'lere dokunulmadı.
+
+Ayrıca bu oturumda bulduğum hataları ve çözümlerini görev dosyasının "Bilinen tuzaklar" bölümüne 7 satır olarak ekleyip gönderdim.
