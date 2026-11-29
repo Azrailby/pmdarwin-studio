@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Bazı insanların bir eli kendi kafasına göre hareket ediyor.",
+  "s": 0.04,
+  "e": 3.24,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Bu duruma yabancı el sendromu deniyor.",
+  "s": 5.6,
+  "e": 8.0,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Kişi gömleğinin düğmesini ilikliyor,",
+  "s": 11.82,
+  "e": 13.72,
+  "w0": 15,
+  "w1": 18
+ },
+ {
+  "text": "diğer eli açıyor.",
+  "s": 13.99,
+  "e": 14.94,
+  "w0": 19,
+  "w1": 21
+ },
+ {
+  "text": "Bir eliyle kapıyı açıyor,",
+  "s": 15.23,
+  "e": 16.48,
+  "w0": 22,
+  "w1": 25
+ },
+ {
+  "text": "öteki kapatıyor.",
+  "s": 16.77,
+  "e": 17.62,
+  "w0": 26,
+  "w1": 27
+ },
+ {
+  "text": "Hatta bazı hastaların eli kendi boğazını sıkmaya çalıştı.",
+  "s": 18.0,
+  "e": 21.34,
+  "w0": 28,
+  "w1": 35
+ },
+ {
+  "text": "Neden mi?",
+  "s": 21.76,
+  "e": 22.28,
+  "w0": 36,
+  "w1": 37
+ },
+ {
+  "text": "Beynin iki yarısını bağlayan köprü hasar görünce,",
+  "s": 26.71,
+  "e": 29.48,
+  "w0": 38,
+  "w1": 44
+ },
+ {
+  "text": "bir yarı diğerinden habersiz emir veriyor.",
+  "s": 29.48,
+  "e": 31.94,
+  "w0": 45,
+  "w1": 50
+ },
+ {
+  "text": "Yani o el aslında yabancı değil.",
+  "s": 32.22,
+  "e": 34.2,
+  "w0": 51,
+  "w1": 56
+ },
+ {
+  "text": "Sadece beyninin diğer yarısı.",
+  "s": 34.63,
+  "e": 36.3,
+  "w0": 57,
+  "w1": 60
+ }
+]

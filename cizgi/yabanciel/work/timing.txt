@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 36.62 sn · 61 kelime · 12 parça · Whisper eşleşen 61/61
+  P00   0.04-  3.24  kare    1-  97  w0-8  Bazı insanların bir eli kendi kafasına göre hareket ediyor.
+  P01   5.60-  8.00  kare  168- 240  w9-14  Bu duruma yabancı el sendromu deniyor.
+  P02  11.82- 13.72  kare  355- 412  w15-18  Kişi gömleğinin düğmesini ilikliyor,
+  P03  13.99- 14.94  kare  420- 448  w19-21  diğer eli açıyor.
+  P04  15.23- 16.48  kare  457- 494  w22-25  Bir eliyle kapıyı açıyor,
+  P05  16.77- 17.62  kare  503- 529  w26-27  öteki kapatıyor.
+  P06  18.00- 21.34  kare  540- 640  w28-35  Hatta bazı hastaların eli kendi boğazını sıkmaya çalıştı.
+  P07  21.76- 22.28  kare  653- 668  w36-37  Neden mi?
+  P08  26.71- 29.48  kare  801- 884  w38-44  Beynin iki yarısını bağlayan köprü hasar görünce,
+  P09  29.48- 31.94  kare  884- 958  w45-50  bir yarı diğerinden habersiz emir veriyor.
+  P10  32.22- 34.20  kare  967-1026  w51-56  Yani o el aslında yabancı değil.
+  P11  34.63- 36.30  kare 1039-1089  w57-60  Sadece beyninin diğer yarısı.
+toplam kare (30 fps): 1129
