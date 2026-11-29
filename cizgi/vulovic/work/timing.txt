@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.86 sn · 59 kelime · 12 parça · Whisper eşleşen 57/59
+  P00   0.04-  3.94  kare    1- 118  w0-8  Bu hostes on kilometre yükseklikten paraşütsüz düştü ve yaşadı.
+  P01   4.30-  5.44  kare  129- 163  w9-13  Bin dokuz yüz yetmiş iki.
+  P02   9.36- 12.74  kare  281- 382  w14-20  Vesna Vulović'in uçağı havada bir patlamayla parçalandı.
+  P03  13.08- 16.48  kare  392- 494  w21-28  Uçaktaki yirmi sekiz kişiden yirmi yedisi hayatını kaybetti.
+  P04  18.36- 18.92  kare  551- 568  w29-29  Vesna,
+  P05  19.20- 21.36  kare  576- 641  w30-33  gövde parçasının içinde sıkışmıştı.
+  P06  21.73- 22.50  kare  652- 675  w34-35  Parça karlı,
+  P07  22.73- 24.40  kare  682- 732  w36-40  ağaçlık bir dağ yamacına düştü.
+  P08  24.75- 26.44  kare  742- 793  w41-45  Kafatası ve iki bacağı kırıldı,
+  P09  26.78- 27.96  kare  803- 839  w46-48  günlerce komada kaldı.
+  P10  28.28- 28.92  kare  848- 868  w49-50  Ama yaşadı.
+  P11  29.41- 32.46  kare  882- 974  w51-58  Paraşütsüz en yüksekten düşüp yaşama rekoru hâlâ onda.
+toplam kare (30 fps): 1016

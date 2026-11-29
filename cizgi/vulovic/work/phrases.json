@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Bu hostes on kilometre yükseklikten paraşütsüz düştü ve yaşadı.",
+  "s": 0.04,
+  "e": 3.94,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Bin dokuz yüz yetmiş iki.",
+  "s": 4.3,
+  "e": 5.44,
+  "w0": 9,
+  "w1": 13
+ },
+ {
+  "text": "Vesna Vulović'in uçağı havada bir patlamayla parçalandı.",
+  "s": 9.36,
+  "e": 12.74,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "Uçaktaki yirmi sekiz kişiden yirmi yedisi hayatını kaybetti.",
+  "s": 13.08,
+  "e": 16.48,
+  "w0": 21,
+  "w1": 28
+ },
+ {
+  "text": "Vesna,",
+  "s": 18.36,
+  "e": 18.92,
+  "w0": 29,
+  "w1": 29
+ },
+ {
+  "text": "gövde parçasının içinde sıkışmıştı.",
+  "s": 19.2,
+  "e": 21.36,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Parça karlı,",
+  "s": 21.73,
+  "e": 22.5,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "ağaçlık bir dağ yamacına düştü.",
+  "s": 22.73,
+  "e": 24.4,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "Kafatası ve iki bacağı kırıldı,",
+  "s": 24.75,
+  "e": 26.44,
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "text": "günlerce komada kaldı.",
+  "s": 26.78,
+  "e": 27.96,
+  "w0": 46,
+  "w1": 48
+ },
+ {
+  "text": "Ama yaşadı.",
+  "s": 28.28,
+  "e": 28.92,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "Paraşütsüz en yüksekten düşüp yaşama rekoru hâlâ onda.",
+  "s": 29.41,
+  "e": 32.46,
+  "w0": 51,
+  "w1": 58
+ }
+]
