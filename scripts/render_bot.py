@@ -55,6 +55,20 @@ def claude_busy():
         return False
 
 
+def clean_published(base):
+    # YouTube'a yüklenmiş (YAYINDA işaretli) projelerin büyük ara dosyalarını sil:
+    # yalnızca cizgi/<ad>/out ve cizgi/<ad>/frames. Senaryo, sahne ve ses dosyalarına dokunmaz.
+    for name in sorted(os.listdir(base)):
+        proj = os.path.join(base, name)
+        if not os.path.isfile(os.path.join(proj, "YAYINDA")):
+            continue
+        for sub in ("out", "frames"):
+            d = os.path.join(proj, sub)
+            if os.path.isdir(d):
+                shutil.rmtree(d, ignore_errors=True)
+                log(f"{name}: {sub}/ temizlendi (YAYINDA)")
+
+
 def one_pass():
     # Claude çalışırken dokunma: git pull (autostash) oturumun yarım değişikliklerini kenara alıp
     # geri koymaya çalışır ve açık claude.log yüzünden Windows'ta başarısız olur; render de yarım
@@ -73,6 +87,7 @@ def one_pass():
     base = os.path.join(ROOT, "cizgi")
     if not os.path.isdir(base):
         return
+    clean_published(base)
     for name in sorted(os.listdir(base)):
         proj = os.path.join(base, name)
         out_mp4 = os.path.join(ROOT, "teslim", f"{name}.mp4")
