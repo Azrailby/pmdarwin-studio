@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.05 sn · 56 kelime · 11 parça · Whisper eşleşen 55/56
+  P00   0.04-  2.84  kare    1-  85  w0-7  Ölü Deniz'in suyundan bir yudum içsen ne olur?
+  P01   4.22-  6.44  kare  127- 193  w8-14  Bu su okyanustan yaklaşık on kat tuzlu.
+  P02   8.91-  9.50  kare  267- 285  w15-15  Batmıyorsun,
+  P03   9.79- 11.60  kare  294- 348  w16-20  mantar gibi su üstünde kalıyorsun.
+  P04  12.00- 13.54  kare  360- 406  w21-25  Ama tehlike de tam burada.
+  P05  13.96- 16.50  kare  419- 495  w26-32  Yüzüstü dönersen başını sudan çıkarmak çok zor.
+  P06  18.33- 21.62  kare  550- 649  w33-40  Sadece birkaç yudum bile kanındaki tuz dengesini bozabiliyor.
+  P07  22.03- 24.38  kare  661- 731  w41-44  Akciğerine kaçarsa ölümcül olabiliyor.
+  P08  24.83- 28.24  kare  745- 847  w45-51  Yani dünyanın batılmayan denizinde insanlar yine boğuluyor.
+  P09  28.58- 29.24  kare  857- 877  w52-54  Ama suda değil,
+  P10  29.47- 29.72  kare  884- 892  w55-55  tuzda.
+toplam kare (30 fps): 932

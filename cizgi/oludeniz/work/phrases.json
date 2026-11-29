@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Ölü Deniz'in suyundan bir yudum içsen ne olur?",
+  "s": 0.04,
+  "e": 2.84,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Bu su okyanustan yaklaşık on kat tuzlu.",
+  "s": 4.22,
+  "e": 6.44,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Batmıyorsun,",
+  "s": 8.91,
+  "e": 9.5,
+  "w0": 15,
+  "w1": 15
+ },
+ {
+  "text": "mantar gibi su üstünde kalıyorsun.",
+  "s": 9.79,
+  "e": 11.6,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "Ama tehlike de tam burada.",
+  "s": 12.0,
+  "e": 13.54,
+  "w0": 21,
+  "w1": 25
+ },
+ {
+  "text": "Yüzüstü dönersen başını sudan çıkarmak çok zor.",
+  "s": 13.96,
+  "e": 16.5,
+  "w0": 26,
+  "w1": 32
+ },
+ {
+  "text": "Sadece birkaç yudum bile kanındaki tuz dengesini bozabiliyor.",
+  "s": 18.33,
+  "e": 21.62,
+  "w0": 33,
+  "w1": 40
+ },
+ {
+  "text": "Akciğerine kaçarsa ölümcül olabiliyor.",
+  "s": 22.03,
+  "e": 24.38,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yani dünyanın batılmayan denizinde insanlar yine boğuluyor.",
+  "s": 24.83,
+  "e": 28.24,
+  "w0": 45,
+  "w1": 51
+ },
+ {
+  "text": "Ama suda değil,",
+  "s": 28.58,
+  "e": 29.24,
+  "w0": 52,
+  "w1": 54
+ },
+ {
+  "text": "tuzda.",
+  "s": 29.47,
+  "e": 29.72,
+  "w0": 55,
+  "w1": 55
+ }
+]
