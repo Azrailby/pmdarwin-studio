@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.15 sn · 56 kelime · 10 parça · Whisper eşleşen 56/56
+  P00   0.11-  2.74  kare    3-  82  w0-7  Ölüm anında beynin son bir hamle yapıyor olabilir.
+  P01   3.25-  3.90  kare   98- 117  w8-8  Doktorlar,
+  P02   4.02-  9.12  kare  121- 274  w9-20  seksen yedi yaşında bir hastanın beyin dalgalarını kaydederken hasta beklenmedik şekilde öldü.
+  P03   9.44- 10.34  kare  283- 310  w21-23  Kayıt devam etti.
+  P04  10.71- 13.56  kare  321- 407  w24-30  Kalp durmadan önceki ve sonraki otuz saniyede,
+  P05  14.01- 17.42  kare  420- 523  w31-39  beyinde hatırlama ve rüya görmeyle ilişkili gama dalgaları arttı.
+  P06  17.77- 19.16  kare  533- 575  w40-43  Bilim insanlarına göre bu,
+  P07  19.44- 21.68  kare  583- 650  w44-48  hayatın gözlerin önünden geçmesi olabilir.
+  P08  22.17- 23.12  kare  665- 694  w49-51  Ama kesin değil.
+  P09  24.11- 25.60  kare  723- 768  w52-55  Sadece tek bir kayıt.
+toplam kare (30 fps): 905

@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Ölüm anında beynin son bir hamle yapıyor olabilir.",
+  "s": 0.11,
+  "e": 2.74,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Doktorlar,",
+  "s": 3.25,
+  "e": 3.9,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "seksen yedi yaşında bir hastanın beyin dalgalarını kaydederken hasta beklenmedik şekilde öldü.",
+  "s": 4.02,
+  "e": 9.12,
+  "w0": 9,
+  "w1": 20
+ },
+ {
+  "text": "Kayıt devam etti.",
+  "s": 9.44,
+  "e": 10.34,
+  "w0": 21,
+  "w1": 23
+ },
+ {
+  "text": "Kalp durmadan önceki ve sonraki otuz saniyede,",
+  "s": 10.71,
+  "e": 13.56,
+  "w0": 24,
+  "w1": 30
+ },
+ {
+  "text": "beyinde hatırlama ve rüya görmeyle ilişkili gama dalgaları arttı.",
+  "s": 14.01,
+  "e": 17.42,
+  "w0": 31,
+  "w1": 39
+ },
+ {
+  "text": "Bilim insanlarına göre bu,",
+  "s": 17.77,
+  "e": 19.16,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "hayatın gözlerin önünden geçmesi olabilir.",
+  "s": 19.44,
+  "e": 21.68,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Ama kesin değil.",
+  "s": 22.17,
+  "e": 23.12,
+  "w0": 49,
+  "w1": 51
+ },
+ {
+  "text": "Sadece tek bir kayıt.",
+  "s": 24.11,
+  "e": 25.6,
+  "w0": 52,
+  "w1": 55
+ }
+]
