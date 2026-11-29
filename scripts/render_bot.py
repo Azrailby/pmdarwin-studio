@@ -159,6 +159,30 @@ def pending_tasks():
             if os.path.isfile(os.path.join(base, n, "GOREV.md")) and not os.path.isfile(os.path.join(base, n, "DONE"))]
 
 
+def limit_wait_until():
+    # Son Claude oturumu "You've hit your ... limit · resets 11pm" ile bittiyse,
+    # sıfırlanma saatine kadar yeniden başlatma (her 10 dk'da boşuna denemesin).
+    import re
+    try:
+        tail = open(CLOG, encoding="utf-8", errors="ignore").read()[-3000:]
+    except OSError:
+        return None
+    block = tail.split("===== ")[-1]
+    m = re.search(r"hit your .*?limit.*?resets\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)", block, re.I | re.S)
+    if not m:
+        return None
+    h = int(m.group(1)) % 12 + (12 if m.group(3).lower() == "pm" else 0)
+    mi = int(m.group(2) or 0)
+    try:
+        started = datetime.datetime.strptime(block[:16], "%Y-%m-%d %H:%M")
+    except ValueError:
+        return None
+    reset = started.replace(hour=h, minute=mi)
+    if reset <= started:
+        reset += datetime.timedelta(days=1)
+    return reset + datetime.timedelta(minutes=2)
+
+
 def maybe_start_claude():
     tasks = pending_tasks()
     jobs = pending_jobs() + [f"gorev:{t}" for t in tasks]
@@ -175,6 +199,9 @@ def maybe_start_claude():
         push("claude günlüğü", ["teslim/claude.log", "teslim/bot.log"])
     if not jobs:
         return
+    wait = limit_wait_until()
+    if wait and datetime.datetime.now() < wait:
+        return  # kullanım limiti dolu; sıfırlanınca otomatik devam eder
     exe = find_claude()
     if not exe:
         log("claude: claude komutu bulunamadı, otomatik başlatılamadı")

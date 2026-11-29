@@ -83,4 +83,4 @@ python3 scripts/thumbnail.py <json> <cikti.jpg>     # 1280x720 + <cikti>_kucuk.j
 ```
 JSON'a `thumb` nesnesi eklenir (alanlar `scripts/thumbnail.py` başında; örnek `examples/thumb_bolum01.json`).
 Kurallar: en çok 3 kelime, başlığı tekrar etmez; tek büyük ana nesne; koyu zemin + tek parlak vurgu; `_kucuk.jpg` hâli de okunmalı.
-Metricool'da `videoThumbnailUrl` ile gönderilir (kanal doğrulanmış değilse YouTube kabul etmeyebilir; hata verirse küçük resimsiz planla).
+YouTube Studio'dan videoyla birlikte yüklenir (29 Kas'tan itibaren Metricool kullanılmıyor; tüm yüklemeleri Claude YouTube Studio'dan yapar).
