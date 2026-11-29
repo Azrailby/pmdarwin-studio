@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Türkiye'nin en büyük gölünde sadece tek bir balık türü yaşıyor.",
+  "s": 0.04,
+  "e": 3.24,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "Van Gölü dünyanın en büyük sodalı gölü.",
+  "s": 3.59,
+  "e": 5.96,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Suyu o kadar sodalı ki neredeyse hiçbir balık dayanamıyor.",
+  "s": 6.32,
+  "e": 9.18,
+  "w0": 17,
+  "w1": 25
+ },
+ {
+  "text": "Yüz binlerce yıl önce bir yanardağ patlaması gölün çıkışını kapattı.",
+  "s": 10.66,
+  "e": 15.14,
+  "w0": 26,
+  "w1": 35
+ },
+ {
+  "text": "İçeride kalan inci kefali bu suya uyum sağladı.",
+  "s": 16.05,
+  "e": 19.08,
+  "w0": 36,
+  "w1": 43
+ },
+ {
+  "text": "Ama yumurtalarını bu suya bırakamıyor.",
+  "s": 19.49,
+  "e": 21.52,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Bu yüzden her bahar akıntıya karşı zıplayarak tatlı su derelerine göç ediyor.",
+  "s": 22.63,
+  "e": 27.3,
+  "w0": 49,
+  "w1": 60
+ },
+ {
+  "text": "Dünyanın başka hiçbir yerinde yaşamıyor.",
+  "s": 27.81,
+  "e": 29.84,
+  "w0": 61,
+  "w1": 65
+ }
+]

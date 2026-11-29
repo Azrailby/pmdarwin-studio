@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.13 sn · 66 kelime · 8 parça · Whisper eşleşen 65/66
+  P00   0.04-  3.24  kare    1-  97  w0-9  Türkiye'nin en büyük gölünde sadece tek bir balık türü yaşıyor.
+  P01   3.59-  5.96  kare  108- 179  w10-16  Van Gölü dünyanın en büyük sodalı gölü.
+  P02   6.32-  9.18  kare  190- 275  w17-25  Suyu o kadar sodalı ki neredeyse hiçbir balık dayanamıyor.
+  P03  10.66- 15.14  kare  320- 454  w26-35  Yüz binlerce yıl önce bir yanardağ patlaması gölün çıkışını kapattı.
+  P04  16.05- 19.08  kare  482- 572  w36-43  İçeride kalan inci kefali bu suya uyum sağladı.
+  P05  19.49- 21.52  kare  585- 646  w44-48  Ama yumurtalarını bu suya bırakamıyor.
+  P06  22.63- 27.30  kare  679- 819  w49-60  Bu yüzden her bahar akıntıya karşı zıplayarak tatlı su derelerine göç ediyor.
+  P07  27.81- 29.84  kare  834- 895  w61-65  Dünyanın başka hiçbir yerinde yaşamıyor.
+toplam kare (30 fps): 934
