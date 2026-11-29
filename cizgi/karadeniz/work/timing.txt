@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.66 sn · 63 kelime · 13 parça · Whisper eşleşen 60/63
+  P00   0.04-  3.24  kare    1-  97  w0-8  Karadeniz'in dibinde iki bin dört yüz yıllık bir gemi,
+  P01   3.64-  5.20  kare  109- 156  w9-12  neredeyse hiç çürümeden duruyor.
+  P02   6.04-  6.26  kare  181- 188  w13-13  Nasıl?
+  P03   6.73-  8.42  kare  202- 253  w14-18  Karadeniz iki katlı bir deniz.
+  P04   8.82- 10.68  kare  265- 320  w19-22  Üstte nehirlerden gelen hafif,
+  P05  10.94- 11.90  kare  328- 357  w23-26  az tuzlu su var.
+  P06  12.28- 13.90  kare  368- 417  w27-30  Altta Akdeniz'den gelen ağır,
+  P07  14.23- 14.62  kare  427- 439  w31-32  tuzlu su.
+  P08  14.99- 17.00  kare  450- 510  w33-38  Bu iki kat neredeyse hiç karışmıyor.
+  P09  17.40- 20.52  kare  522- 616  w39-47  Bu yüzden yüz elli metrenin altında hiç oksijen yok.
+  P10  20.92- 24.20  kare  628- 726  w48-54  Tahtayı yiyen kurtlar ve mikroplar orada yaşayamıyor.
+  P11  24.58- 26.04  kare  737- 781  w55-57  Yani Karadeniz'in dibi,
+  P12  26.51- 28.28  kare  795- 848  w58-62  dünyanın en büyük gemi müzesi.
+toplam kare (30 fps): 920

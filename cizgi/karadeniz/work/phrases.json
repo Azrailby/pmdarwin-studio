@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Karadeniz'in dibinde iki bin dört yüz yıllık bir gemi,",
+  "s": 0.04,
+  "e": 3.24,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "neredeyse hiç çürümeden duruyor.",
+  "s": 3.64,
+  "e": 5.2,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "Nasıl?",
+  "s": 6.04,
+  "e": 6.26,
+  "w0": 13,
+  "w1": 13
+ },
+ {
+  "text": "Karadeniz iki katlı bir deniz.",
+  "s": 6.73,
+  "e": 8.42,
+  "w0": 14,
+  "w1": 18
+ },
+ {
+  "text": "Üstte nehirlerden gelen hafif,",
+  "s": 8.82,
+  "e": 10.68,
+  "w0": 19,
+  "w1": 22
+ },
+ {
+  "text": "az tuzlu su var.",
+  "s": 10.94,
+  "e": 11.9,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Altta Akdeniz'den gelen ağır,",
+  "s": 12.28,
+  "e": 13.9,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "tuzlu su.",
+  "s": 14.23,
+  "e": 14.62,
+  "w0": 31,
+  "w1": 32
+ },
+ {
+  "text": "Bu iki kat neredeyse hiç karışmıyor.",
+  "s": 14.99,
+  "e": 17.0,
+  "w0": 33,
+  "w1": 38
+ },
+ {
+  "text": "Bu yüzden yüz elli metrenin altında hiç oksijen yok.",
+  "s": 17.4,
+  "e": 20.52,
+  "w0": 39,
+  "w1": 47
+ },
+ {
+  "text": "Tahtayı yiyen kurtlar ve mikroplar orada yaşayamıyor.",
+  "s": 20.92,
+  "e": 24.2,
+  "w0": 48,
+  "w1": 54
+ },
+ {
+  "text": "Yani Karadeniz'in dibi,",
+  "s": 24.58,
+  "e": 26.04,
+  "w0": 55,
+  "w1": 57
+ },
+ {
+  "text": "dünyanın en büyük gemi müzesi.",
+  "s": 26.51,
+  "e": 28.28,
+  "w0": 58,
+  "w1": 62
+ }
+]
