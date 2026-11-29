@@ -113,6 +113,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - onoda: hazır (29.11 15:58)
 - yabanciel: hazır (29.11 16:00)
 - pamukkale: hazır (29.11 16:03)
+- vulovic: hazır (29.11 16:06)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
