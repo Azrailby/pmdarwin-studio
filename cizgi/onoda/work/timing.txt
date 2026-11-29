@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 36.63 sn · 63 kelime · 12 parça · Whisper eşleşen 57/63
+  P00   0.05-  0.64  kare    2-  19  w0-1  Bu asker,
+  P01   0.96-  3.18  kare   29-  95  w2-7  savaşın bittiğini yirmi dokuz yıl bilmedi.
+  P02   3.54-  5.38  kare  106- 161  w8-11  Japon teğmen Hiroo Onoda,
+  P03   5.79-  8.96  kare  174- 269  w12-20  bin dokuz yüz kırk dörtte Filipinler'de bir adaya gönderildi.
+  P04  10.13- 10.94  kare  304- 328  w21-22  Emri netti:
+  P05  11.42- 12.62  kare  343- 379  w23-25  Asla teslim olma.
+  P06  16.11- 17.62  kare  483- 529  w26-30  Savaş bir yıl sonra bitti.
+  P07  18.01- 20.02  kare  540- 601  w31-34  Ama Onoda'ya kimse inandıramadı.
+  P08  21.15- 23.50  kare  634- 705  w35-39  Atılan bildirileri düşman tuzağı sandı.
+  P09  25.68- 28.10  kare  770- 843  w40-44  Ormanda saklanıp savaşmaya devam etti.
+  P10  28.48- 32.70  kare  854- 981  w45-56  Bin dokuz yüz yetmiş dörtte eski komutanı bizzat gelip emri geri aldı.
+  P11  34.13- 36.30  kare 1024-1089  w57-62  Ancak o zaman silahını teslim etti.
+toplam kare (30 fps): 1129

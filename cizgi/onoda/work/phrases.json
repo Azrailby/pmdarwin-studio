@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Bu asker,",
+  "s": 0.05,
+  "e": 0.64,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "savaşın bittiğini yirmi dokuz yıl bilmedi.",
+  "s": 0.96,
+  "e": 3.18,
+  "w0": 2,
+  "w1": 7
+ },
+ {
+  "text": "Japon teğmen Hiroo Onoda,",
+  "s": 3.54,
+  "e": 5.38,
+  "w0": 8,
+  "w1": 11
+ },
+ {
+  "text": "bin dokuz yüz kırk dörtte Filipinler'de bir adaya gönderildi.",
+  "s": 5.79,
+  "e": 8.96,
+  "w0": 12,
+  "w1": 20
+ },
+ {
+  "text": "Emri netti:",
+  "s": 10.13,
+  "e": 10.94,
+  "w0": 21,
+  "w1": 22
+ },
+ {
+  "text": "Asla teslim olma.",
+  "s": 11.42,
+  "e": 12.62,
+  "w0": 23,
+  "w1": 25
+ },
+ {
+  "text": "Savaş bir yıl sonra bitti.",
+  "s": 16.11,
+  "e": 17.62,
+  "w0": 26,
+  "w1": 30
+ },
+ {
+  "text": "Ama Onoda'ya kimse inandıramadı.",
+  "s": 18.01,
+  "e": 20.02,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "Atılan bildirileri düşman tuzağı sandı.",
+  "s": 21.15,
+  "e": 23.5,
+  "w0": 35,
+  "w1": 39
+ },
+ {
+  "text": "Ormanda saklanıp savaşmaya devam etti.",
+  "s": 25.68,
+  "e": 28.1,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Bin dokuz yüz yetmiş dörtte eski komutanı bizzat gelip emri geri aldı.",
+  "s": 28.48,
+  "e": 32.7,
+  "w0": 45,
+  "w1": 56
+ },
+ {
+  "text": "Ancak o zaman silahını teslim etti.",
+  "s": 34.13,
+  "e": 36.3,
+  "w0": 57,
+  "w1": 62
+ }
+]
