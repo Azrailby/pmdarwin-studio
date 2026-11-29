@@ -116,6 +116,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - vulovic: hazır (29.11 16:06)
 - demodex: hazır (29.11 16:08)
 - karadeniz: hazır (29.11 16:09)
+- liston: hazır (29.11 16:11)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
