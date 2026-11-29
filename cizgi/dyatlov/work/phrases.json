@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Dokuz dağcı,",
+  "s": 0.05,
+  "e": 0.76,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "gece yarısı çadırlarını içeriden yırtıp kaçtı.",
+  "s": 1.26,
+  "e": 3.68,
+  "w0": 2,
+  "w1": 7
+ },
+ {
+  "text": "Şubat bin dokuz yüz elli dokuz,",
+  "s": 4.01,
+  "e": 5.66,
+  "w0": 8,
+  "w1": 13
+ },
+ {
+  "text": "Ural Dağları.",
+  "s": 6.09,
+  "e": 6.76,
+  "w0": 14,
+  "w1": 15
+ },
+ {
+  "text": "Ekip eksi otuz derecede kamp kurdu.",
+  "s": 8.83,
+  "e": 11.08,
+  "w0": 16,
+  "w1": 21
+ },
+ {
+  "text": "Haftalar sonra kurtarıcılar çadırı buldu.",
+  "s": 11.51,
+  "e": 13.8,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "İçeriden kesilmişti.",
+  "s": 16.38,
+  "e": 17.66,
+  "w0": 27,
+  "w1": 28
+ },
+ {
+  "text": "Dağcıların çoğu ayakkabısızdı ve hiçbiri kurtulamamıştı.",
+  "s": 21.77,
+  "e": 25.08,
+  "w0": 29,
+  "w1": 34
+ },
+ {
+  "text": "Yıllarca söylentiler çıktı.",
+  "s": 25.45,
+  "e": 27.1,
+  "w0": 35,
+  "w1": 37
+ },
+ {
+  "text": "İki bin yirmi birde bir araştırma,",
+  "s": 28.78,
+  "e": 30.7,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "çadırın üstüne küçük bir kar kütlesinin kaymış olabileceğini gösterdi.",
+  "s": 30.7,
+  "e": 35.1,
+  "w0": 44,
+  "w1": 52
+ },
+ {
+  "text": "Ama gizem hâlâ tam çözülmedi.",
+  "s": 35.54,
+  "e": 37.22,
+  "w0": 53,
+  "w1": 57
+ }
+]

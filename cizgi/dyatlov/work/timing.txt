@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 37.56 sn · 58 kelime · 12 parça · Whisper eşleşen 52/58
+  P00   0.05-  0.76  kare    2-  23  w0-1  Dokuz dağcı,
+  P01   1.26-  3.68  kare   38- 110  w2-7  gece yarısı çadırlarını içeriden yırtıp kaçtı.
+  P02   4.01-  5.66  kare  120- 170  w8-13  Şubat bin dokuz yüz elli dokuz,
+  P03   6.09-  6.76  kare  183- 203  w14-15  Ural Dağları.
+  P04   8.83- 11.08  kare  265- 332  w16-21  Ekip eksi otuz derecede kamp kurdu.
+  P05  11.51- 13.80  kare  345- 414  w22-26  Haftalar sonra kurtarıcılar çadırı buldu.
+  P06  16.38- 17.66  kare  491- 530  w27-28  İçeriden kesilmişti.
+  P07  21.77- 25.08  kare  653- 752  w29-34  Dağcıların çoğu ayakkabısızdı ve hiçbiri kurtulamamıştı.
+  P08  25.45- 27.10  kare  764- 813  w35-37  Yıllarca söylentiler çıktı.
+  P09  28.78- 30.70  kare  863- 921  w38-43  İki bin yirmi birde bir araştırma,
+  P10  30.70- 35.10  kare  921-1053  w44-52  çadırın üstüne küçük bir kar kütlesinin kaymış olabileceğini gösterdi.
+  P11  35.54- 37.22  kare 1066-1117  w53-57  Ama gizem hâlâ tam çözülmedi.
+toplam kare (30 fps): 1157
