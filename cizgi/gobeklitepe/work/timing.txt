@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 37.90 sn · 62 kelime · 13 parça · Whisper eşleşen 60/62
+  P00   0.05-  1.82  kare    2-  55  w0-4  Piramitlerden yedi bin yıl önce,
+  P01   2.33-  4.58  kare   70- 137  w5-10  Urfa'da birileri bu dev taşları dikti.
+  P02   4.90-  5.84  kare  147- 175  w11-12  Adı Göbeklitepe.
+  P03   6.22-  8.32  kare  187- 250  w13-19  Yaklaşık on bir bin altı yüz yıllık.
+  P04  10.27- 12.30  kare  308- 369  w20-25  Stonehenge'den altı bin yıl daha yaşlı.
+  P05  15.14- 17.32  kare  454- 520  w26-30  Üstelik yapanlar henüz tarım bilmiyordu.
+  P06  17.66- 19.12  kare  530- 574  w31-35  Ne yazı vardı ne metal.
+  P07  19.43- 20.14  kare  583- 604  w36-36  Avcıydılar.
+  P08  23.87- 25.04  kare  716- 751  w37-39  Ama beş metrelik,
+  P09  25.32- 27.34  kare  760- 820  w40-43  tonlarca ağırlıktaki taşlara tilki,
+  P10  27.34- 29.46  kare  820- 884  w44-48  yılan ve yaban domuzu oydular.
+  P11  29.81- 32.52  kare  894- 976  w49-54  Neden yaptıklarını hâlâ kimse kesin bilmiyor.
+  P12  35.34- 37.58  kare 1060-1127  w55-61  Ve tepenin sadece küçük bir kısmı kazıldı.
+toplam kare (30 fps): 1168
