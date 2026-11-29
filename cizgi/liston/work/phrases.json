@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Bu ameliyatta ölüm oranı yüzde üç yüz oldu.",
+  "s": 0.04,
+  "e": 2.34,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "En azından öyle anlatılıyor.",
+  "s": 2.7,
+  "e": 4.16,
+  "w0": 8,
+  "w1": 11
+ },
+ {
+  "text": "Bin sekiz yüzlü yıllar,",
+  "s": 8.61,
+  "e": 9.8,
+  "w0": 12,
+  "w1": 15
+ },
+ {
+  "text": "Londra.",
+  "s": 10.05,
+  "e": 10.5,
+  "w0": 16,
+  "w1": 16
+ },
+ {
+  "text": "Narkoz yok.",
+  "s": 14.01,
+  "e": 14.84,
+  "w0": 17,
+  "w1": 18
+ },
+ {
+  "text": "Cerrah Robert Liston,",
+  "s": 15.9,
+  "e": 17.26,
+  "w0": 19,
+  "w1": 21
+ },
+ {
+  "text": "bir bacağı iki buçuk dakikada kesebilen en hızlı cerrahtı.",
+  "s": 17.92,
+  "e": 21.26,
+  "w0": 22,
+  "w1": 30
+ },
+ {
+  "text": "Rivayete göre bir gün o kadar hızlı çalıştı ki asistanının parmaklarını da kesti.",
+  "s": 21.59,
+  "e": 26.34,
+  "w0": 31,
+  "w1": 43
+ },
+ {
+  "text": "Bıçağı izleyen birinin ceketini yırttı.",
+  "s": 26.76,
+  "e": 28.92,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Hasta ve asistan sonra enfeksiyondan öldü.",
+  "s": 29.3,
+  "e": 32.24,
+  "w0": 49,
+  "w1": 54
+ },
+ {
+  "text": "İzleyici korkudan kalp krizi geçirdi.",
+  "s": 34.51,
+  "e": 36.64,
+  "w0": 55,
+  "w1": 59
+ },
+ {
+  "text": "Üç ölüm,",
+  "s": 39.21,
+  "e": 39.74,
+  "w0": 60,
+  "w1": 61
+ },
+ {
+  "text": "tek ameliyat.",
+  "s": 39.74,
+  "e": 40.66,
+  "w0": 62,
+  "w1": 63
+ }
+]

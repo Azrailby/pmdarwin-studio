@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 42.72 sn · 64 kelime · 13 parça · Whisper eşleşen 61/64
+  P00   0.04-  2.34  kare    1-  70  w0-7  Bu ameliyatta ölüm oranı yüzde üç yüz oldu.
+  P01   2.70-  4.16  kare   81- 125  w8-11  En azından öyle anlatılıyor.
+  P02   8.61-  9.80  kare  258- 294  w12-15  Bin sekiz yüzlü yıllar,
+  P03  10.05- 10.50  kare  302- 315  w16-16  Londra.
+  P04  14.01- 14.84  kare  420- 445  w17-18  Narkoz yok.
+  P05  15.90- 17.26  kare  477- 518  w19-21  Cerrah Robert Liston,
+  P06  17.92- 21.26  kare  538- 638  w22-30  bir bacağı iki buçuk dakikada kesebilen en hızlı cerrahtı.
+  P07  21.59- 26.34  kare  648- 790  w31-43  Rivayete göre bir gün o kadar hızlı çalıştı ki asistanının parmaklarını da kesti.
+  P08  26.76- 28.92  kare  803- 868  w44-48  Bıçağı izleyen birinin ceketini yırttı.
+  P09  29.30- 32.24  kare  879- 967  w49-54  Hasta ve asistan sonra enfeksiyondan öldü.
+  P10  34.51- 36.64  kare 1035-1099  w55-59  İzleyici korkudan kalp krizi geçirdi.
+  P11  39.21- 39.74  kare 1176-1192  w60-61  Üç ölüm,
+  P12  39.74- 40.66  kare 1192-1220  w62-63  tek ameliyat.
+toplam kare (30 fps): 1312
