@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.23 sn · 55 kelime · 11 parça · Whisper eşleşen 51/55
+  P00   0.04-  1.38  kare    1-  41  w0-3  Bu beyazlık kar değil.
+  P01   1.68-  2.06  kare   50-  62  w4-4  Taş.
+  P02   4.43-  8.20  kare  133- 246  w5-11  Denizli'deki Pamukkale'nin yamaçından yüzyıllardır sıcak su akıyor.
+  P03   8.63- 11.78  kare  259- 353  w12-19  Bu su yerin altında ısınırken kayalardaki kireci çözüyor.
+  P04  13.60- 16.46  kare  408- 494  w20-25  Yüzeye çıkınca içindeki karbondioksit havaya kaçıyor.
+  P05  16.86- 18.86  kare  506- 566  w26-31  Kireç sudan ayrılıp jel gibi çöküyor,
+  P06  19.31- 21.62  kare  579- 649  w32-37  zamanla sertleşip bembeyaz bir taşa dönüşüyor:
+  P07  22.05- 22.58  kare  662- 677  w38-38  traverten.
+  P08  22.93- 24.96  kare  688- 749  w39-42  Yani Pamukkale'nin her basamağı,
+  P09  25.45- 27.74  kare  764- 832  w43-48  damla damla suyun bıraktığı kireçten yapıldı.
+  P10  28.14- 29.78  kare  844- 893  w49-54  Pamuk kale adı da buradan geliyor.
+toplam kare (30 fps): 937
