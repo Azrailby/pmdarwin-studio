@@ -1,0 +1,17 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 34.63 sn · 63 kelime · 15 parça · Whisper eşleşen 63/63
+  P00   0.04-  3.90  kare    1- 117  w0-10  Bir adam evinin bodrum duvarını yıktı ve altında bir şehir buldu.
+  P01   5.69-  7.44  kare  171- 223  w11-16  Yıl bin dokuz yüz altmış üç,
+  P02   7.77-  8.40  kare  233- 252  w17-17  Nevşehir,
+  P03   8.58-  9.06  kare  257- 272  w18-18  Derinkuyu.
+  P04   9.46- 10.90  kare  284- 327  w19-22  Duvarın arkasından bir tünel,
+  P05  11.08- 11.80  kare  332- 354  w23-25  sonra bir oda,
+  P06  12.23- 13.32  kare  367- 400  w26-30  sonra bir oda daha çıktı.
+  P07  13.77- 17.70  kare  413- 531  w31-41  Şehir yerin seksen beş metre altına iniyordu ve on sekiz kattı.
+  P08  21.43- 21.96  kare  643- 659  w42-42  Ahırlar,
+  P09  22.15- 22.54  kare  664- 676  w43-43  kuyular,
+  P10  22.72- 23.72  kare  682- 712  w44-45  şarap mahzenleri,
+  P11  23.90- 25.10  kare  717- 753  w46-48  hatta kiliseler vardı.
+  P12  25.39- 28.40  kare  762- 852  w49-55  Yirmi bin kişi hayvanlarıyla birlikte burada saklanabiliyordu.
+  P13  30.64- 31.60  kare  919- 948  w56-58  Kapılarını da dev,
+  P14  32.17- 34.32  kare  965-1030  w59-62  yuvarlak taşlarla içeriden kapatıyorlardı.
+toplam kare (30 fps): 1069

@@ -1,0 +1,107 @@
+[
+ {
+  "text": "Bir adam evinin bodrum duvarını yıktı ve altında bir şehir buldu.",
+  "s": 0.04,
+  "e": 3.9,
+  "w0": 0,
+  "w1": 10
+ },
+ {
+  "text": "Yıl bin dokuz yüz altmış üç,",
+  "s": 5.69,
+  "e": 7.44,
+  "w0": 11,
+  "w1": 16
+ },
+ {
+  "text": "Nevşehir,",
+  "s": 7.77,
+  "e": 8.4,
+  "w0": 17,
+  "w1": 17
+ },
+ {
+  "text": "Derinkuyu.",
+  "s": 8.58,
+  "e": 9.06,
+  "w0": 18,
+  "w1": 18
+ },
+ {
+  "text": "Duvarın arkasından bir tünel,",
+  "s": 9.46,
+  "e": 10.9,
+  "w0": 19,
+  "w1": 22
+ },
+ {
+  "text": "sonra bir oda,",
+  "s": 11.08,
+  "e": 11.8,
+  "w0": 23,
+  "w1": 25
+ },
+ {
+  "text": "sonra bir oda daha çıktı.",
+  "s": 12.23,
+  "e": 13.32,
+  "w0": 26,
+  "w1": 30
+ },
+ {
+  "text": "Şehir yerin seksen beş metre altına iniyordu ve on sekiz kattı.",
+  "s": 13.77,
+  "e": 17.7,
+  "w0": 31,
+  "w1": 41
+ },
+ {
+  "text": "Ahırlar,",
+  "s": 21.43,
+  "e": 21.96,
+  "w0": 42,
+  "w1": 42
+ },
+ {
+  "text": "kuyular,",
+  "s": 22.15,
+  "e": 22.54,
+  "w0": 43,
+  "w1": 43
+ },
+ {
+  "text": "şarap mahzenleri,",
+  "s": 22.72,
+  "e": 23.72,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "hatta kiliseler vardı.",
+  "s": 23.9,
+  "e": 25.1,
+  "w0": 46,
+  "w1": 48
+ },
+ {
+  "text": "Yirmi bin kişi hayvanlarıyla birlikte burada saklanabiliyordu.",
+  "s": 25.39,
+  "e": 28.4,
+  "w0": 49,
+  "w1": 55
+ },
+ {
+  "text": "Kapılarını da dev,",
+  "s": 30.64,
+  "e": 31.6,
+  "w0": 56,
+  "w1": 58
+ },
+ {
+  "text": "yuvarlak taşlarla içeriden kapatıyorlardı.",
+  "s": 32.17,
+  "e": 34.32,
+  "w0": 59,
+  "w1": 62
+ }
+]
