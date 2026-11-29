@@ -105,6 +105,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - amip: hazır (28.11 14:43)
 - mermi: hazır (28.11 14:48)
 - einstein: hazır (28.11 14:54)
+- delibal: hazır (29.11 11:04)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
