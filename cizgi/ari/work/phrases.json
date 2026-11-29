@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Arı sürüsü saldırırsa suya atlamak seni kurtarır mı?",
+  "s": 0.04,
+  "e": 3.1,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Filmlerde kahraman göle dalar ve arılar gider.",
+  "s": 3.46,
+  "e": 6.2,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Gerçekte öyle olmuyor.",
+  "s": 6.66,
+  "e": 7.68,
+  "w0": 15,
+  "w1": 17
+ },
+ {
+  "text": "Saldırgan arılar suyun üstünde bekliyor.",
+  "s": 8.13,
+  "e": 10.24,
+  "w0": 18,
+  "w1": 22
+ },
+ {
+  "text": "Nefes almak için başını çıkardığın an yüzüne saldırıyorlar.",
+  "s": 10.7,
+  "e": 14.14,
+  "w0": 23,
+  "w1": 30
+ },
+ {
+  "text": "Bazı arılar seni yüzlerce metre kovalayabiliyor.",
+  "s": 14.62,
+  "e": 17.26,
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "text": "Uzmanların önerisi çok daha basit:",
+  "s": 17.67,
+  "e": 19.96,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Koş.",
+  "s": 20.27,
+  "e": 20.56,
+  "w0": 42,
+  "w1": 42
+ },
+ {
+  "text": "Yüzünü kapat ve kapalı bir yere gir.",
+  "s": 20.93,
+  "e": 22.9,
+  "w0": 43,
+  "w1": 49
+ },
+ {
+  "text": "Su bir sığınak değil,",
+  "s": 24.45,
+  "e": 25.5,
+  "w0": 50,
+  "w1": 53
+ },
+ {
+  "text": "bir tuzak.",
+  "s": 25.79,
+  "e": 26.34,
+  "w0": 54,
+  "w1": 55
+ }
+]

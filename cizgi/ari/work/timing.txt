@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.62 sn · 56 kelime · 11 parça · Whisper eşleşen 56/56
+  P00   0.04-  3.10  kare    1-  93  w0-7  Arı sürüsü saldırırsa suya atlamak seni kurtarır mı?
+  P01   3.46-  6.20  kare  104- 186  w8-14  Filmlerde kahraman göle dalar ve arılar gider.
+  P02   6.66-  7.68  kare  200- 230  w15-17  Gerçekte öyle olmuyor.
+  P03   8.13- 10.24  kare  244- 307  w18-22  Saldırgan arılar suyun üstünde bekliyor.
+  P04  10.70- 14.14  kare  321- 424  w23-30  Nefes almak için başını çıkardığın an yüzüne saldırıyorlar.
+  P05  14.62- 17.26  kare  439- 518  w31-36  Bazı arılar seni yüzlerce metre kovalayabiliyor.
+  P06  17.67- 19.96  kare  530- 599  w37-41  Uzmanların önerisi çok daha basit:
+  P07  20.27- 20.56  kare  608- 617  w42-42  Koş.
+  P08  20.93- 22.90  kare  628- 687  w43-49  Yüzünü kapat ve kapalı bir yere gir.
+  P09  24.45- 25.50  kare  734- 765  w50-53  Su bir sığınak değil,
+  P10  25.79- 26.34  kare  774- 790  w54-55  bir tuzak.
+toplam kare (30 fps): 829
