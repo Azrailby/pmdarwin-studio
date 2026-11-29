@@ -153,3 +153,5 @@ error: could not detach HEAD
 2026-11-29 10:52:50  claude: önceki oturum bitti
 2026-11-29 10:52:57  claude: başlatıldı (pid 21684) işler: ari, delibal, demodex, derinkuyu, dyatlov, forssmann, gobeklitepe, karadeniz, liston, okene, oludeniz, olumbeyin, onoda, pamukkale, taslasmis, vangolu, vulovic, yabanciel
 2026-11-29 11:52:44  claude: önceki oturum bitti
+2026-11-29 11:52:50  ari: başladı
+2026-11-29 11:55:23  ari: bitti (153 sn) |   QA sayfas�: out/qa_sheet.jpg
