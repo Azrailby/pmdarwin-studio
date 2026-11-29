@@ -122,6 +122,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - dyatlov: hazır (29.11 16:18)
 - olumbeyin: hazır (29.11 16:19)
 - gobeklitepe: hazır (29.11 16:25)
+- forssmann: hazır (29.11 16:29)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
