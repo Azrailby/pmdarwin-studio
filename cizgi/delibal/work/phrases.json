@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Karadeniz'de bir bal var;",
+  "s": 0.04,
+  "e": 1.52,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "fazlası insanı yere seriyor.",
+  "s": 1.79,
+  "e": 3.26,
+  "w0": 4,
+  "w1": 7
+ },
+ {
+  "text": "Adı deli bal.",
+  "s": 3.69,
+  "e": 4.42,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Arılar onu zehirli bir orman gülünün çiçeğinden yapıyor.",
+  "s": 4.76,
+  "e": 7.62,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "Milattan önce dört yüz birde,",
+  "s": 8.71,
+  "e": 10.4,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Trabzon yakınlarında bir Yunan ordusu bu balı yedi.",
+  "s": 10.63,
+  "e": 13.48,
+  "w0": 24,
+  "w1": 31
+ },
+ {
+  "text": "Askerler kustu,",
+  "s": 13.84,
+  "e": 14.96,
+  "w0": 32,
+  "w1": 33
+ },
+ {
+  "text": "ayakta duramadı,",
+  "s": 15.42,
+  "e": 16.32,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "sarhoş gibi yere yığıldı.",
+  "s": 16.76,
+  "e": 18.16,
+  "w0": 36,
+  "w1": 39
+ },
+ {
+  "text": "Ertesi gün kendilerine geldiler.",
+  "s": 18.46,
+  "e": 20.44,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "Bugün hâlâ satılıyor ve dünyanın en pahalı ballarından biri.",
+  "s": 20.82,
+  "e": 24.9,
+  "w0": 44,
+  "w1": 52
+ },
+ {
+  "text": "Az yersen baş döndürür.",
+  "s": 25.26,
+  "e": 26.46,
+  "w0": 53,
+  "w1": 56
+ },
+ {
+  "text": "Çok yersen hastanelik eder.",
+  "s": 26.8,
+  "e": 28.3,
+  "w0": 57,
+  "w1": 60
+ }
+]

@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.66 sn · 61 kelime · 13 parça · Whisper eşleşen 61/61
+  P00   0.04-  1.52  kare    1-  46  w0-3  Karadeniz'de bir bal var;
+  P01   1.79-  3.26  kare   54-  98  w4-7  fazlası insanı yere seriyor.
+  P02   3.69-  4.42  kare  111- 133  w8-10  Adı deli bal.
+  P03   4.76-  7.62  kare  143- 229  w11-18  Arılar onu zehirli bir orman gülünün çiçeğinden yapıyor.
+  P04   8.71- 10.40  kare  261- 312  w19-23  Milattan önce dört yüz birde,
+  P05  10.63- 13.48  kare  319- 404  w24-31  Trabzon yakınlarında bir Yunan ordusu bu balı yedi.
+  P06  13.84- 14.96  kare  415- 449  w32-33  Askerler kustu,
+  P07  15.42- 16.32  kare  463- 490  w34-35  ayakta duramadı,
+  P08  16.76- 18.16  kare  503- 545  w36-39  sarhoş gibi yere yığıldı.
+  P09  18.46- 20.44  kare  554- 613  w40-43  Ertesi gün kendilerine geldiler.
+  P10  20.82- 24.90  kare  625- 747  w44-52  Bugün hâlâ satılıyor ve dünyanın en pahalı ballarından biri.
+  P11  25.26- 26.46  kare  758- 794  w53-56  Az yersen baş döndürür.
+  P12  26.80- 28.30  kare  804- 849  w57-60  Çok yersen hastanelik eder.
+toplam kare (30 fps): 890
