@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Şu an yüzünde minik hayvanlar yaşıyor.",
+  "s": 0.06,
+  "e": 2.1,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Adları yüz akarı.",
+  "s": 2.48,
+  "e": 3.5,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "Boyları üçte bir milimetre.",
+  "s": 5.36,
+  "e": 6.72,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "Gözeneklerinde baş aşağı yaşıyor ve yüzündeki yağla besleniyorlar.",
+  "s": 11.13,
+  "e": 14.78,
+  "w0": 13,
+  "w1": 20
+ },
+ {
+  "text": "Gündüz saklanıyorlar.",
+  "s": 15.14,
+  "e": 16.18,
+  "w0": 21,
+  "w1": 22
+ },
+ {
+  "text": "Gece ışıklar sönünce dışarı çıkıyor,",
+  "s": 16.67,
+  "e": 18.66,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "yüzünde dolaşıp çiftleşiyorlar.",
+  "s": 18.89,
+  "e": 20.52,
+  "w0": 28,
+  "w1": 30
+ },
+ {
+  "text": "Hatta senin cildinin akşam salgıladığı uyku hormonunu kullanıyorlar.",
+  "s": 21.08,
+  "e": 24.6,
+  "w0": 31,
+  "w1": 38
+ },
+ {
+  "text": "Neredeyse herkeste var ve çoğu zaman zararsız.",
+  "s": 25.05,
+  "e": 28.04,
+  "w0": 39,
+  "w1": 45
+ },
+ {
+  "text": "Yani bu gece uyurken yüzünde yalnız değilsin.",
+  "s": 28.43,
+  "e": 32.879,
+  "w0": 46,
+  "w1": 52
+ }
+]

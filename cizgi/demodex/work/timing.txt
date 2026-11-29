@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.88 sn · 53 kelime · 10 parça · Whisper eşleşen 52/53
+  P00   0.06-  2.10  kare    2-  63  w0-5  Şu an yüzünde minik hayvanlar yaşıyor.
+  P01   2.48-  3.50  kare   74- 105  w6-8  Adları yüz akarı.
+  P02   5.36-  6.72  kare  161- 202  w9-12  Boyları üçte bir milimetre.
+  P03  11.13- 14.78  kare  334- 443  w13-20  Gözeneklerinde baş aşağı yaşıyor ve yüzündeki yağla besleniyorlar.
+  P04  15.14- 16.18  kare  454- 485  w21-22  Gündüz saklanıyorlar.
+  P05  16.67- 18.66  kare  500- 560  w23-27  Gece ışıklar sönünce dışarı çıkıyor,
+  P06  18.89- 20.52  kare  567- 616  w28-30  yüzünde dolaşıp çiftleşiyorlar.
+  P07  21.08- 24.60  kare  632- 738  w31-38  Hatta senin cildinin akşam salgıladığı uyku hormonunu kullanıyorlar.
+  P08  25.05- 28.04  kare  752- 841  w39-45  Neredeyse herkeste var ve çoğu zaman zararsız.
+  P09  28.43- 32.88  kare  853- 986  w46-52  Yani bu gece uyurken yüzünde yalnız değilsin.
+toplam kare (30 fps): 1017
