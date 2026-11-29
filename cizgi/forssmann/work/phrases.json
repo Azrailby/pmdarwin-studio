@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Bu doktor kendi kalbine tüp soktu ve Nobel aldı.",
+  "s": 0.04,
+  "e": 3.12,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Bin dokuz yüz yirmi dokuz,",
+  "s": 5.44,
+  "e": 6.9,
+  "w0": 9,
+  "w1": 13
+ },
+ {
+  "text": "Almanya.",
+  "s": 7.23,
+  "e": 7.74,
+  "w0": 14,
+  "w1": 14
+ },
+ {
+  "text": "Genç doktor Werner Forssmann,",
+  "s": 8.12,
+  "e": 9.84,
+  "w0": 15,
+  "w1": 18
+ },
+ {
+  "text": "kalbe kolayca ulaşmanın yolunu arıyordu.",
+  "s": 10.11,
+  "e": 12.26,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Amirleri yasakladı.",
+  "s": 12.63,
+  "e": 13.74,
+  "w0": 24,
+  "w1": 25
+ },
+ {
+  "text": "O da kendi kolundaki damardan ince bir tüpü kalbine kadar itti.",
+  "s": 14.11,
+  "e": 17.44,
+  "w0": 26,
+  "w1": 36
+ },
+ {
+  "text": "Merdivenleri inip röntgen odasına yürüdü ve tüpün kalbine ulaştığını görüntüledi.",
+  "s": 18.87,
+  "e": 23.28,
+  "w0": 37,
+  "w1": 46
+ },
+ {
+  "text": "Cezalandırıldı.",
+  "s": 23.7,
+  "e": 24.62,
+  "w0": 47,
+  "w1": 47
+ },
+ {
+  "text": "Yirmi yedi yıl sonra bu deney ona Nobel kazandırdı.",
+  "s": 25.1,
+  "e": 27.66,
+  "w0": 48,
+  "w1": 56
+ }
+]

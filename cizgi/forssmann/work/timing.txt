@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.28 sn · 57 kelime · 10 parça · Whisper eşleşen 56/57
+  P00   0.04-  3.12  kare    1-  94  w0-8  Bu doktor kendi kalbine tüp soktu ve Nobel aldı.
+  P01   5.44-  6.90  kare  163- 207  w9-13  Bin dokuz yüz yirmi dokuz,
+  P02   7.23-  7.74  kare  217- 232  w14-14  Almanya.
+  P03   8.12-  9.84  kare  244- 295  w15-18  Genç doktor Werner Forssmann,
+  P04  10.11- 12.26  kare  303- 368  w19-23  kalbe kolayca ulaşmanın yolunu arıyordu.
+  P05  12.63- 13.74  kare  379- 412  w24-25  Amirleri yasakladı.
+  P06  14.11- 17.44  kare  423- 523  w26-36  O da kendi kolundaki damardan ince bir tüpü kalbine kadar itti.
+  P07  18.87- 23.28  kare  566- 698  w37-46  Merdivenleri inip röntgen odasına yürüdü ve tüpün kalbine ulaştığını görüntüledi.
+  P08  23.70- 24.62  kare  711- 739  w47-47  Cezalandırıldı.
+  P09  25.10- 27.66  kare  753- 830  w48-56  Yirmi yedi yıl sonra bu deney ona Nobel kazandırdı.
+toplam kare (30 fps): 879
