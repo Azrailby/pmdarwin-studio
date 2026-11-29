@@ -1,0 +1,7 @@
+C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/finish.py . Taslasmis Bebek başarısız:
+Traceback (most recent call last):
+  File "C:\Users\baris\OneDrive\Masa�st�\pmdarwin-studio\cizgi\taslasmis\tools\finish.py", line 25, in <module>
+    subprocess.run([ff(), "-v", "error", "-y", "-framerate", "30", "-i", os.path.join(proj, "frames", "f%05d.jpg"), "-i", mix,
+  File "C:\Users\baris\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe', '-v', 'error', '-y', '-framerate', '30', '-i', 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\taslasmis\\frames\\f%05d.jpg', '-i', 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\taslasmis\\out\\mix.wav', '-af', 'loudnorm=I=-14:TP=-1:LRA=11:measured_I=-16.83:measured_TP=-1.00:measured_LRA=2.50:measured_thresh=-27.23:offset=-0.10:linear=true', '-ar', '48000', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '192k', '-shortest', 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\taslasmis\\out\\Taslasmis_Bebek.mp4']' returned non-zero exit status 3221225786.
