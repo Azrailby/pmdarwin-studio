@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.27 sn · 62 kelime · 9 parça · Whisper eşleşen 62/62
+  P00   0.04-  3.44  kare    1- 103  w0-8  Bu kadın karnında altmış yıl taşlaşmış bir bebek taşıdı.
+  P01   3.80-  7.40  kare  114- 222  w9-18  Bin dokuz yüz kırk sekizde Çinli Huang Yijun hamile kaldı.
+  P02   7.70-  8.96  kare  231- 269  w19-22  Ama bebek rahimde değil,
+  P03   9.20- 11.56  kare  276- 347  w23-27  karın boşluğunda büyüyordu ve yaşayamadı.
+  P04  11.89- 13.14  kare  357- 394  w28-30  Ameliyat parası yoktu.
+  P05  13.50- 17.62  kare  405- 529  w31-40  Vücudu bebeği dışarı atamayınca onu kireçle kapladı ve taşa çevirdi.
+  P06  19.15- 20.60  kare  574- 618  w41-45  Altmış yıl boyunca öyle yaşadı.
+  P07  20.96- 23.14  kare  629- 694  w46-51  Doksan iki yaşında doktorlar onu çıkardı.
+  P08  23.54- 26.90  kare  706- 807  w52-61  Tıp tarihinde bilinen yalnızca üç yüz kadar böyle vaka var.
+toplam kare (30 fps): 849

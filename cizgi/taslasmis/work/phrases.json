@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bu kadın karnında altmış yıl taşlaşmış bir bebek taşıdı.",
+  "s": 0.04,
+  "e": 3.44,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Bin dokuz yüz kırk sekizde Çinli Huang Yijun hamile kaldı.",
+  "s": 3.8,
+  "e": 7.4,
+  "w0": 9,
+  "w1": 18
+ },
+ {
+  "text": "Ama bebek rahimde değil,",
+  "s": 7.7,
+  "e": 8.96,
+  "w0": 19,
+  "w1": 22
+ },
+ {
+  "text": "karın boşluğunda büyüyordu ve yaşayamadı.",
+  "s": 9.2,
+  "e": 11.56,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Ameliyat parası yoktu.",
+  "s": 11.89,
+  "e": 13.14,
+  "w0": 28,
+  "w1": 30
+ },
+ {
+  "text": "Vücudu bebeği dışarı atamayınca onu kireçle kapladı ve taşa çevirdi.",
+  "s": 13.5,
+  "e": 17.62,
+  "w0": 31,
+  "w1": 40
+ },
+ {
+  "text": "Altmış yıl boyunca öyle yaşadı.",
+  "s": 19.15,
+  "e": 20.6,
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "text": "Doksan iki yaşında doktorlar onu çıkardı.",
+  "s": 20.96,
+  "e": 23.14,
+  "w0": 46,
+  "w1": 51
+ },
+ {
+  "text": "Tıp tarihinde bilinen yalnızca üç yüz kadar böyle vaka var.",
+  "s": 23.54,
+  "e": 26.9,
+  "w0": 52,
+  "w1": 61
+ }
+]
