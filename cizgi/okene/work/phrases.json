@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Batık bir geminin içinde,",
+  "s": 0.05,
+  "e": 1.3,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "deniz dibinde,",
+  "s": 1.58,
+  "e": 2.32,
+  "w0": 4,
+  "w1": 5
+ },
+ {
+  "text": "altmış saat yaşadı.",
+  "s": 2.6,
+  "e": 3.54,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "İki bin on üç,",
+  "s": 4.57,
+  "e": 5.34,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "Nijerya açıkları.",
+  "s": 5.53,
+  "e": 6.36,
+  "w0": 13,
+  "w1": 14
+ },
+ {
+  "text": "Bir römorkör alabora oldu ve otuz metre dibe battı.",
+  "s": 6.73,
+  "e": 9.72,
+  "w0": 15,
+  "w1": 23
+ },
+ {
+  "text": "Aşçı Harrison Okene o sırada tuvaletteydi.",
+  "s": 10.06,
+  "e": 12.9,
+  "w0": 24,
+  "w1": 29
+ },
+ {
+  "text": "Karanlıkta bir kamarada küçük bir hava cebi buldu.",
+  "s": 13.28,
+  "e": 16.06,
+  "w0": 30,
+  "w1": 37
+ },
+ {
+  "text": "Su yavaş yavaş yükseliyordu.",
+  "s": 18.41,
+  "e": 19.9,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Yanında sadece bir şişe kola vardı.",
+  "s": 20.27,
+  "e": 22.58,
+  "w0": 42,
+  "w1": 47
+ },
+ {
+  "text": "Altmış saat sonra dalgıçlar geldi.",
+  "s": 23.0,
+  "e": 25.02,
+  "w0": 48,
+  "w1": 52
+ },
+ {
+  "text": "Cesetleri aramaya gelmişlerdi.",
+  "s": 27.73,
+  "e": 29.4,
+  "w0": 53,
+  "w1": 55
+ },
+ {
+  "text": "Ama bir el onlara uzandı.",
+  "s": 32.29,
+  "e": 33.96,
+  "w0": 56,
+  "w1": 60
+ },
+ {
+  "text": "Hayatta kalan tek kişi oydu.",
+  "s": 34.28,
+  "e": 35.84,
+  "w0": 61,
+  "w1": 65
+ }
+]

@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 36.15 sn · 66 kelime · 14 parça · Whisper eşleşen 65/66
+  P00   0.05-  1.30  kare    2-  39  w0-3  Batık bir geminin içinde,
+  P01   1.58-  2.32  kare   47-  70  w4-5  deniz dibinde,
+  P02   2.60-  3.54  kare   78- 106  w6-8  altmış saat yaşadı.
+  P03   4.57-  5.34  kare  137- 160  w9-12  İki bin on üç,
+  P04   5.53-  6.36  kare  166- 191  w13-14  Nijerya açıkları.
+  P05   6.73-  9.72  kare  202- 292  w15-23  Bir römorkör alabora oldu ve otuz metre dibe battı.
+  P06  10.06- 12.90  kare  302- 387  w24-29  Aşçı Harrison Okene o sırada tuvaletteydi.
+  P07  13.28- 16.06  kare  398- 482  w30-37  Karanlıkta bir kamarada küçük bir hava cebi buldu.
+  P08  18.41- 19.90  kare  552- 597  w38-41  Su yavaş yavaş yükseliyordu.
+  P09  20.27- 22.58  kare  608- 677  w42-47  Yanında sadece bir şişe kola vardı.
+  P10  23.00- 25.02  kare  690- 751  w48-52  Altmış saat sonra dalgıçlar geldi.
+  P11  27.73- 29.40  kare  832- 882  w53-55  Cesetleri aramaya gelmişlerdi.
+  P12  32.29- 33.96  kare  969-1019  w56-60  Ama bir el onlara uzandı.
+  P13  34.28- 35.84  kare 1028-1075  w61-65  Hayatta kalan tek kişi oydu.
+toplam kare (30 fps): 1115
