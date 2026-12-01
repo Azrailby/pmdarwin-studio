@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.54 sn · 53 kelime · 11 parça · Whisper eşleşen 51/53
+  P00   0.07-  3.18  kare    2-  95  w0-6  Filmlerde bataklık kumu insanı başına kadar yutar.
+  P01   3.63-  4.86  kare  109- 146  w7-10  Gerçekte seni yutar mı?
+  P02   7.78-  7.96  kare  233- 239  w11-11  Hayır.
+  P03  11.11- 13.66  kare  333- 410  w12-18  Bataklık kumu sudan yaklaşık iki kat yoğun.
+  P04  17.26- 19.64  kare  518- 589  w19-24  İnsan vücudu ise sudan biraz hafif.
+  P05  19.95- 22.38  kare  598- 671  w25-32  Bu yüzden en fazla beline kadar batıp kalırsın.
+  P06  22.71- 24.04  kare  681- 721  w33-35  Asıl tehlike çıkamamak.
+  P07  24.34- 26.66  kare  730- 800  w36-40  Ayağını çekmeye çalıştıkça kum sıkışıyor.
+  P08  27.02- 27.68  kare  811- 830  w41-42  Çözüm şu:
+  P09  27.68- 28.78  kare  830- 863  w43-44  Sırtüstü yat,
+  P10  28.95- 32.18  kare  868- 965  w45-52  ağırlığını yay ve bacaklarını yavaş yavaş oynatarak kurtar.
+toplam kare (30 fps): 1007

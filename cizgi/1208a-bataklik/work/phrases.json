@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Filmlerde bataklık kumu insanı başına kadar yutar.",
+  "s": 0.07,
+  "e": 3.18,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Gerçekte seni yutar mı?",
+  "s": 3.63,
+  "e": 4.86,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Hayır.",
+  "s": 7.78,
+  "e": 7.96,
+  "w0": 11,
+  "w1": 11
+ },
+ {
+  "text": "Bataklık kumu sudan yaklaşık iki kat yoğun.",
+  "s": 11.11,
+  "e": 13.66,
+  "w0": 12,
+  "w1": 18
+ },
+ {
+  "text": "İnsan vücudu ise sudan biraz hafif.",
+  "s": 17.26,
+  "e": 19.64,
+  "w0": 19,
+  "w1": 24
+ },
+ {
+  "text": "Bu yüzden en fazla beline kadar batıp kalırsın.",
+  "s": 19.95,
+  "e": 22.38,
+  "w0": 25,
+  "w1": 32
+ },
+ {
+  "text": "Asıl tehlike çıkamamak.",
+  "s": 22.71,
+  "e": 24.04,
+  "w0": 33,
+  "w1": 35
+ },
+ {
+  "text": "Ayağını çekmeye çalıştıkça kum sıkışıyor.",
+  "s": 24.34,
+  "e": 26.66,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "Çözüm şu:",
+  "s": 27.02,
+  "e": 27.68,
+  "w0": 41,
+  "w1": 42
+ },
+ {
+  "text": "Sırtüstü yat,",
+  "s": 27.68,
+  "e": 28.78,
+  "w0": 43,
+  "w1": 44
+ },
+ {
+  "text": "ağırlığını yay ve bacaklarını yavaş yavaş oynatarak kurtar.",
+  "s": 28.95,
+  "e": 32.18,
+  "w0": 45,
+  "w1": 52
+ }
+]
