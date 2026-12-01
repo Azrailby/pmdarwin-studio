@@ -300,3 +300,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 01:59:38  1207c-titanik: bitti (132 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 02:00:01  1208a-bataklik: başladı
 2026-12-02 02:02:50  1208a-bataklik: bitti (169 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 02:03:22  1208b-aci: başladı
+2026-12-02 02:05:45  1208b-aci: bitti (143 sn) |   QA sayfas�: out/qa_sheet.jpg
