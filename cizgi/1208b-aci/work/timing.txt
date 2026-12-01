@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.03 sn · 54 kelime · 12 parça · Whisper eşleşen 54/54
+  P00   0.06-  1.54  kare    2-  46  w0-3  Hiç acı hissetmediğini düşün.
+  P01   3.41-  4.68  kare  102- 140  w4-7  Süper güç gibi geliyor,
+  P02   5.03-  5.34  kare  151- 160  w8-9  değil mi?
+  P03   5.69-  7.52  kare  171- 226  w10-15  Ama bu durumla doğan insanlar var.
+  P04   7.90- 11.20  kare  237- 336  w16-22  Bu hastalıkta çocuklar farkında olmadan dillerini ısırıyor,
+  P05  11.57- 12.74  kare  347- 382  w23-25  yanan sobaya dokunuyor,
+  P06  13.23- 14.92  kare  397- 448  w26-30  kırık kemikle yürümeye devam ediyor.
+  P07  15.34- 16.72  kare  460- 502  w31-34  Çünkü vücut onları uyarmıyor.
+  P08  17.06- 18.30  kare  512- 549  w35-38  Acı aslında bir alarm.
+  P09  18.71- 21.40  kare  561- 642  w39-45  Bir şey yanlış gittiğinde seni durduran sinyal.
+  P10  21.75- 23.20  kare  652- 696  w46-49  Acı hissetmek can sıkıcı,
+  P11  23.40- 24.50  kare  702- 735  w50-53  ama seni hayatta tutuyor.
+toplam kare (30 fps): 811

@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Hiç acı hissetmediğini düşün. | KANCA (kare 0 dolu):  |
-| Süper güç gibi geliyor, değil mi? |  |
-| Ama bu durumla doğan insanlar var. |  |
-| Bu hastalıkta çocuklar farkında olmadan dillerini ısırıyor, yanan sobaya dokunuyor, kırık kemikle yürümeye devam ediyor. |  |
-| Çünkü vücut onları uyarmıyor. |  |
-| Acı aslında bir alarm. |  |
-| Bir şey yanlış gittiğinde seni durduran sinyal. |  |
-| Acı hissetmek can sıkıcı, ama seni hayatta tutuyor. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Hiç acı hissetmediğini düşün. | KANCA: oturma odasında gururla kollarını açan çocuk, ışıltılar; sağda ACI göstergesi 0'da; 'HİÇ ACI HİSSETMESEN?' |
+| Süper güç gibi geliyor, değil mi? | Alttan kahraman açısı, çocuk elleri belinde, yıldızlar; 'SÜPER GÜÇ?' |
+| Ama bu durumla doğan insanlar var. | Beşikte gülen bebek; 'DOĞUŞTAN' + kart CIPA |
+| Bu hastalıkta çocuklar farkında olmadan dillerini ısırıyor, yanan sobaya dokunuyor, kırık kemikle yürümeye devam ediyor. | Üç hızlı sahne: yemek yerken 'DİLİNİ ISIRIR' (sessiz alarm zili), mutfakta kızgın sobaya uzanan el 'SICAK SOBA', röntgen kartında çatlak kemikle yürüyen çocuk 'KIRIK KEMİKLE YÜRÜR' |
+| Çünkü vücut onları uyarmıyor. | Karanlık ton, elden beyne giden sinyal yarıda kalır, zil üstü çizik; 'VÜCUT UYARMIYOR' |
+| Acı aslında bir alarm. | Dev altın zil sallanır, kırmızı flaş; 'ACI = ALARM' |
+| Bir şey yanlış gittiğinde seni durduran sinyal. | Çocuk sobaya uzanır, sinyal eldan beyne koşar, eli geri çeker; 'SİNYAL' + 'DUR!' damgası |
+| Acı hissetmek can sıkıcı, ama seni hayatta tutuyor. | Çocuk önce yüzünü buruşturur sonra kollarını açar, kalpler, gösterge 3'te; 'CAN SIKICI AMA SENİ KORUYOR'; son 0,7 sn kanca kompozisyonuna dönüş |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Hiç Acı Hissetmesen Ne Olurdu?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Doğuştan ağrıya duyarsızlık (CIPA) olan çocuklar dillerini ısırıyor, kırık kemikle yürüyor; acı aslında bizi koruyan bir alarm. Kaynak: NIH Genetic and Rare Diseases (CIPA)
