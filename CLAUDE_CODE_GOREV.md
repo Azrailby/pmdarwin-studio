@@ -136,6 +136,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1208b-aci: hazır (02.12 00:51)
 - 1208c-yazsiz: hazır (02.12 00:54)
 - 1209a-asansor: hazır (02.12 00:57)
+- 1209b-dalis: hazır (02.12 01:01)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

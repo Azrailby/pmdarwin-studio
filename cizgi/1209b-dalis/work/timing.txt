@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.19 sn · 52 kelime · 9 parça · Whisper eşleşen 52/52
+  P00   0.05-  1.58  kare    2-  47  w0-4  Yüzünü buz gibi suya sok.
+  P01   1.97-  3.38  kare   59- 101  w5-8  Kalbin bir anda yavaşlıyor.
+  P02   5.93-  7.32  kare  178- 220  w9-12  Buna dalış refleksi deniyor.
+  P03   7.71- 11.64  kare  231- 349  w13-22  Yüzün soğuk suya değdiği an vücudun su altına girdiğini sanıyor.
+  P04  12.09- 12.96  kare  363- 389  w23-24  Kalp yavaşlıyor,
+  P05  13.20- 17.04  kare  396- 511  w25-33  kan kollardan ve bacaklardan çekilip beyne ve kalbe toplanıyor.
+  P06  17.41- 19.24  kare  522- 577  w34-38  Böylece oksijen daha uzun yetiyor.
+  P07  19.71- 22.72  kare  591- 682  w39-45  Foklar ve balinalar bunu her dalışta kullanıyor.
+  P08  23.10- 24.90  kare  693- 747  w46-51  Sen de içinde bir dalgıçla doğdun.
+toplam kare (30 fps): 786
