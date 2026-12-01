@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Filmlerde yılan ısırınca zehri ağızla emip tükürürler.",
+  "s": 0.08,
+  "e": 3.42,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Sen de yapar mısın?",
+  "s": 3.79,
+  "e": 4.64,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Yapma.",
+  "s": 4.99,
+  "e": 5.44,
+  "w0": 11,
+  "w1": 11
+ },
+ {
+  "text": "Zehir saniyeler içinde dokulara yayılıyor ve emerek çıkmıyor.",
+  "s": 6.41,
+  "e": 10.26,
+  "w0": 12,
+  "w1": 19
+ },
+ {
+  "text": "Üstelik ağzındaki bakteriler yaraya geçiyor.",
+  "s": 10.88,
+  "e": 13.22,
+  "w0": 20,
+  "w1": 24
+ },
+ {
+  "text": "Kolu sıkıca bağlamak da önerilmiyor.",
+  "s": 13.63,
+  "e": 15.5,
+  "w0": 25,
+  "w1": 29
+ },
+ {
+  "text": "Doğrusu çok daha basit.",
+  "s": 15.92,
+  "e": 17.26,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Sakin kal,",
+  "s": 18.36,
+  "e": 19.08,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "ısırılan yeri kalp hizasında tut,",
+  "s": 19.26,
+  "e": 20.92,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "kıpırdama ve hemen tıbbi yardım çağır.",
+  "s": 21.31,
+  "e": 23.24,
+  "w0": 41,
+  "w1": 46
+ },
+ {
+  "text": "Kurtaran şey film sahnesi değil,",
+  "s": 23.59,
+  "e": 25.48,
+  "w0": 47,
+  "w1": 51
+ },
+ {
+  "text": "panzehir.",
+  "s": 25.73,
+  "e": 26.24,
+  "w0": 52,
+  "w1": 52
+ }
+]

@@ -124,6 +124,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1206a-ayi: hazır (02.12 00:36)
 - 1206b-gidiklama: hazır (02.12 00:38)
 - 1206c-dunyadursa: hazır (02.12 00:40)
+- 1207a-yilan: hazır (02.12 00:41)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
