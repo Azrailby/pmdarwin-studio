@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Okyanusun en dibine, on bir kilometre aşağıya iniyorsun. | KANCA (kare 0 dolu):  |
-| Vücuduna ne olur? |  |
-| Mariana Çukuru'nda basınç yüzeyin bin katından fazla. |  |
-| Başparmağının üstünde bir fil duruyormuş gibi. |  |
-| Akciğerlerin ve kulakların anında ezilirdi. |  |
-| Oraya sadece kalın çelik denizaltılarla inilebiliyor. |  |
-| Bugüne kadar Ay'a giden insan sayısı on iki. |  |
-| Okyanusun en dibine inen ise sadece birkaç düzine kişi. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Okyanusun en dibine, on bir kilometre aşağıya iniyorsun. | KANCA: zifiri karanlık okyanus dibinde süzülen, korkmuş genç, kar gibi tanecikler, derinlik −11.000 m; 'OKYANUSUN DİBİ VÜCUDUNA NE OLUR?' |
+| Vücuduna ne olur? | Yakın plan, her yandan bastıran mavi oklar, '?'; 'NE OLUR?' |
+| Mariana Çukuru'nda basınç yüzeyin bin katından fazla. | Basınç göstergesi 1×'ten 1.000×'e döner; 'MARİANA ÇUKURU' + kart |
+| Başparmağının üstünde bir fil duruyormuş gibi. | Dev başparmağın üstüne fil düşüp oturur, sarsıntı; 'BAŞPARMAĞINDA BİR FİL!' |
+| Akciğerlerin ve kulakların anında ezilirdi. | Sembolik: balon ve köpük bardak basınçla büzülür, oklar; 'AKCİĞER VE KULAK ANINDA EZİLİRDİ' |
+| Oraya sadece kalın çelik denizaltılarla inilebiliyor. | Işıklı kalın çelik denizaltı karanlıkta iner; 'SADECE ÇELİK DENİZALTI' |
+| Bugüne kadar Ay'a giden insan sayısı on iki. | Uzayda Ay, 12 insan simgesi belirir; 'AY'A GİDEN 12 KİŞİ' |
+| Okyanusun en dibine inen ise sadece birkaç düzine kişi. | Dipte denizaltı, derinlik −11.000 m; 'OKYANUSUN DİBİ BİRKAÇ DÜZİNE'; son 0,7 sn kanca kompozisyonuna dönüş |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Okyanusun En Dibine İnsen Vücuduna Ne Olur?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Mariana Çukuru'nda basınç yaklaşık 1.000 atmosfer: başparmağına bir fil basıyor gibi. Oraya sadece çelik denizaltılarla inilebiliyor. Kaynak: NOAA Ocean Explorer – Challenger Deep

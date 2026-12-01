@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.38 sn · 52 kelime · 9 parça · Whisper eşleşen 50/52
+  P00   0.05-  1.26  kare    2-  38  w0-2  Okyanusun en dibine,
+  P01   1.74-  3.56  kare   52- 107  w3-7  on bir kilometre aşağıya iniyorsun.
+  P02   5.42-  6.30  kare  163- 189  w8-10  Vücuduna ne olur?
+  P03   6.78-  9.58  kare  203- 287  w11-17  Mariana Çukuru'nda basınç yüzeyin bin katından fazla.
+  P04  10.03- 12.64  kare  301- 379  w18-23  Başparmağının üstünde bir fil duruyormuş gibi.
+  P05  13.01- 15.80  kare  390- 474  w24-28  Akciğerlerin ve kulakların anında ezilirdi.
+  P06  17.38- 20.38  kare  521- 611  w29-34  Oraya sadece kalın çelik denizaltılarla inilebiliyor.
+  P07  20.85- 23.58  kare  626- 707  w35-42  Bugüne kadar Ay'a giden insan sayısı on iki.
+  P08  23.99- 27.00  kare  720- 810  w43-51  Okyanusun en dibine inen ise sadece birkaç düzine kişi.
+toplam kare (30 fps): 852

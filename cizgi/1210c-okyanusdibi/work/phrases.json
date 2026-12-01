@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Okyanusun en dibine,",
+  "s": 0.05,
+  "e": 1.26,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "on bir kilometre aşağıya iniyorsun.",
+  "s": 1.74,
+  "e": 3.56,
+  "w0": 3,
+  "w1": 7
+ },
+ {
+  "text": "Vücuduna ne olur?",
+  "s": 5.42,
+  "e": 6.3,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Mariana Çukuru'nda basınç yüzeyin bin katından fazla.",
+  "s": 6.78,
+  "e": 9.58,
+  "w0": 11,
+  "w1": 17
+ },
+ {
+  "text": "Başparmağının üstünde bir fil duruyormuş gibi.",
+  "s": 10.03,
+  "e": 12.64,
+  "w0": 18,
+  "w1": 23
+ },
+ {
+  "text": "Akciğerlerin ve kulakların anında ezilirdi.",
+  "s": 13.01,
+  "e": 15.8,
+  "w0": 24,
+  "w1": 28
+ },
+ {
+  "text": "Oraya sadece kalın çelik denizaltılarla inilebiliyor.",
+  "s": 17.38,
+  "e": 20.38,
+  "w0": 29,
+  "w1": 34
+ },
+ {
+  "text": "Bugüne kadar Ay'a giden insan sayısı on iki.",
+  "s": 20.85,
+  "e": 23.58,
+  "w0": 35,
+  "w1": 42
+ },
+ {
+  "text": "Okyanusun en dibine inen ise sadece birkaç düzine kişi.",
+  "s": 23.99,
+  "e": 27.0,
+  "w0": 43,
+  "w1": 51
+ }
+]
