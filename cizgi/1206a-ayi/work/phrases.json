@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Ayı sana doğru koşuyor.",
+  "s": 0.05,
+  "e": 1.26,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Yere yatıp ölü taklidi yapmak seni kurtarır mı?",
+  "s": 1.63,
+  "e": 4.04,
+  "w0": 4,
+  "w1": 11
+ },
+ {
+  "text": "Cevap,",
+  "s": 4.4,
+  "e": 4.7,
+  "w0": 12,
+  "w1": 12
+ },
+ {
+  "text": "karşındaki ayıya bağlı.",
+  "s": 4.75,
+  "e": 6.0,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Boz ayı genelde tehdidi savuşturmak için saldırır.",
+  "s": 6.33,
+  "e": 9.38,
+  "w0": 16,
+  "w1": 22
+ },
+ {
+  "text": "Yüzüstü yat,",
+  "s": 9.76,
+  "e": 10.48,
+  "w0": 23,
+  "w1": 24
+ },
+ {
+  "text": "ellerinle enseni koru ve kıpırdama.",
+  "s": 10.72,
+  "e": 12.7,
+  "w0": 25,
+  "w1": 29
+ },
+ {
+  "text": "Ama kara ayı farklı.",
+  "s": 13.06,
+  "e": 14.24,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Ondan ölü taklidi yaparsan seni av sanabilir.",
+  "s": 14.64,
+  "e": 17.22,
+  "w0": 34,
+  "w1": 40
+ },
+ {
+  "text": "Ona karşı büyük görün,",
+  "s": 17.64,
+  "e": 18.8,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "bağır ve gerekirse savaş.",
+  "s": 19.17,
+  "e": 20.58,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yani aynı hareket bir ayıda hayat kurtarır,",
+  "s": 20.95,
+  "e": 23.3,
+  "w0": 49,
+  "w1": 55
+ },
+ {
+  "text": "diğerinde hayatına mal olur.",
+  "s": 23.51,
+  "e": 25.04,
+  "w0": 56,
+  "w1": 59
+ }
+]

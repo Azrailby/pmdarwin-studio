@@ -34,6 +34,34 @@ def syl(w):
     return max(1, sum(c in VOWELS for c in w))
 
 
+TAIL_MAX = 0.8     # cümle sonunda izin verilen kısık kuyruk (sn)
+
+
+def _ends(y, sr):
+    """(son net konuşma sonu, son kısık ses sonu) örnek indeksi. Net = 100 ms ortalama zarf > %5 tepe;
+    kısık = 20 ms zarf > %2 tepe (eski kırpma eşiği)."""
+    win = max(1, int(sr * 0.02))
+    env = np.convolve(np.abs(y), np.ones(win) / win, "same")
+    mx = float(env.max()) or 1.0
+    weak = np.where(env > 0.02 * mx)[0]
+    hop = int(sr * 0.1)
+    means = np.array([env[i:i + hop].mean() for i in range(0, len(env), hop)])
+    strong = np.where(means > 0.05 * mx)[0]
+    if not len(weak) or not len(strong):
+        return len(y), len(y)
+    return min(len(y), (strong[-1] + 1) * hop), weak[-1]
+
+
+def junk_tail(y, sr):
+    s, w = _ends(y, sr)
+    return max(0.0, (w - s) / sr)
+
+
+def cut_tail(y, sr):
+    s, _ = _ends(y, sr)
+    return y[: min(len(y), s + int(0.25 * sr))]
+
+
 def split_sentences(text):
     return [p.strip() for p in re.split(r"(?<=[.!?…])\s+", text.strip()) if p.strip()]
 
@@ -56,16 +84,22 @@ def main():
     out, words, phr = [], [], []
     cur = 0.0
     for si, s in enumerate(split_sentences(text)):
-        best = None
-        for attempt in range(1 + RETRIES):
+        cands = []
+        for attempt in range(1 + RETRIES + 2):
             w = m.generate(s, language_id="tr", audio_prompt_path=REF,
                            exaggeration=EXAG, cfg_weight=CFG).detach().cpu().numpy().reshape(-1).astype(np.float32)
-            if best is None or len(w) > len(best):
-                best = w
-            if len(w) / sr >= len(s) * MIN_SEC_PER_CHAR:
+            # Aralık 2026 (1206a-ayi): bazı cümlelerin sonunda ~3 sn kısık hışırtı/nefes çıkıyor; eski
+            # kırpma eşiği bunu konuşma sayıyordu → böyle çıktıyı tekrar üret, hepsi öyleyse kuyruğu kes.
+            tail = junk_tail(w, sr)
+            if tail > TAIL_MAX:
+                w = cut_tail(w, sr)
+            good_len = len(w) / sr >= len(s) * MIN_SEC_PER_CHAR
+            cands.append((good_len and tail <= TAIL_MAX, good_len, len(w), w))
+            if good_len and tail <= TAIL_MAX:
                 break
-            print(f"  cümle {si + 1} kısa çıktı, tekrar ({attempt + 1})", flush=True)
-        y = best
+            why = "kısa çıktı" if not good_len else f"sonunda {tail:.1f}s hışırtı"
+            print(f"  cümle {si + 1} {why}, tekrar ({attempt + 1})", flush=True)
+        y = max(cands, key=lambda c: (c[0], c[1], c[2]))[3]
         # baş/son sessizliği kırp (konuşma başlangıcı zamanlamayı kaydırmasın)
         win = max(1, int(sr * 0.02))
         env = np.convolve(np.abs(y), np.ones(win) / win, "same")

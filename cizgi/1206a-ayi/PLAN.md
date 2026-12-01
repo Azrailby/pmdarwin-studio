@@ -6,15 +6,15 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Ayı sana doğru koşuyor. | KANCA (kare 0 dolu):  |
-| Yere yatıp ölü taklidi yapmak seni kurtarır mı? |  |
-| Cevap, karşındaki ayıya bağlı. |  |
-| Boz ayı genelde tehdidi savuşturmak için saldırır. |  |
-| Yüzüstü yat, ellerinle enseni koru ve kıpırdama. |  |
-| Ama kara ayı farklı. |  |
-| Ondan ölü taklidi yaparsan seni av sanabilir. |  |
-| Ona karşı büyük görün, bağır ve gerekirse savaş. |  |
-| Yani aynı hareket bir ayıda hayat kurtarır, diğerinde hayatına mal olur. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Ayı sana doğru koşuyor. | KANCA: orman patikası, boz ayı koşarak yaklaşıyor, korkmuş yürüyüşçü ön planda; 'AYI SALDIRIRSA ÖLÜ TAKLİDİ?' + titreme |
+| Yere yatıp ölü taklidi yapmak seni kurtarır mı? | Kuş bakışı: yüzüstü yatan yürüyüşçü, ayı yaklaşıyor, '?' + 'KURTARIR MI?' |
+| Cevap, karşındaki ayıya bağlı. | Boz ayı ve kara ayı yan yana, etiketler + 'HANGİ AYI?' |
+| Boz ayı genelde tehdidi savuşturmak için saldırır. | Boz ayı yavrusunun önünde şaha kalkar (savunma), kart: saldırı çoğunlukla savunma |
+| Yüzüstü yat, ellerinle enseni koru ve kıpırdama. | Kuş bakışı: yüzüstü yatış, ayı uzaklaşır; maddeler YÜZÜSTÜ YAT · ENSENİ KORU · KIPIRDAMA |
+| Ama kara ayı farklı. | Kara ayı yaklaşır, 'KARA AYI' + 'FARKLI' damgası |
+| Ondan ölü taklidi yaparsan seni av sanabilir. | Kuş bakışı: yatan kişiye kara ayı yaklaşır, kırmızı ton, X + 'SENİ AV SANABİLİR', not ÖLÜ TAKLİDİ YAPMA |
+| Ona karşı büyük görün, bağır ve gerekirse savaş. | Yürüyüşçü kollarını kaldırıp büyür ve bağırır, kara ayı geri çekilir; BÜYÜK GÖRÜN · BAĞIR · GEREKİRSE SAVAŞ |
+| Yani aynı hareket bir ayıda hayat kurtarır, diğerinde hayatına mal olur. | İki ayı yan yana: boz ayıda ✓ YAT, kara ayıda ✗ SAVAŞ; son 0,7 sn kanca kompozisyonuna dönüş (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Ayı Saldırırsa Ölü Taklidi Yapmak Seni Kurtarır mı?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Cevap ayının türüne göre değişiyor: boz ayıda yüzüstü yatıp ensesini korumak, kara ayıda ise karşı koymak öneriliyor. Kaynak: ABD Milli Parklar Servisi (NPS) – Bear Attacks

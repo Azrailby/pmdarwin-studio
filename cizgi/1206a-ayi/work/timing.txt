@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.37 sn · 60 kelime · 13 parça · Whisper eşleşen 60/60
+  P00   0.05-  1.26  kare    2-  38  w0-3  Ayı sana doğru koşuyor.
+  P01   1.63-  4.04  kare   49- 121  w4-11  Yere yatıp ölü taklidi yapmak seni kurtarır mı?
+  P02   4.40-  4.70  kare  132- 141  w12-12  Cevap,
+  P03   4.75-  6.00  kare  142- 180  w13-15  karşındaki ayıya bağlı.
+  P04   6.33-  9.38  kare  190- 281  w16-22  Boz ayı genelde tehdidi savuşturmak için saldırır.
+  P05   9.76- 10.48  kare  293- 314  w23-24  Yüzüstü yat,
+  P06  10.72- 12.70  kare  322- 381  w25-29  ellerinle enseni koru ve kıpırdama.
+  P07  13.06- 14.24  kare  392- 427  w30-33  Ama kara ayı farklı.
+  P08  14.64- 17.22  kare  439- 517  w34-40  Ondan ölü taklidi yaparsan seni av sanabilir.
+  P09  17.64- 18.80  kare  529- 564  w41-44  Ona karşı büyük görün,
+  P10  19.17- 20.58  kare  575- 617  w45-48  bağır ve gerekirse savaş.
+  P11  20.95- 23.30  kare  628- 699  w49-55  Yani aynı hareket bir ayıda hayat kurtarır,
+  P12  23.51- 25.04  kare  705- 751  w56-59  diğerinde hayatına mal olur.
+toplam kare (30 fps): 792
