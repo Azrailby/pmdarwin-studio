@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.09 sn · 55 kelime · 9 parça · Whisper eşleşen 55/55
+  P00   0.04-  3.00  kare    1-  90  w0-5  Köpekbalığı saldırırsa burnuna yumruk at derler.
+  P01   3.38-  4.76  kare  101- 143  w6-9  Gerçekten işe yarar mı?
+  P02   5.10-  9.32  kare  153- 280  w10-21  Uzmanlara göre burun küçük bir hedef ve su içinde ıskalamak çok kolay.
+  P03   9.69- 12.60  kare  291- 378  w22-27  Daha hassas yerler gözler ve solungaçlar.
+  P04  12.96- 15.08  kare  389- 452  w28-31  Oraya vurmak köpekbalığını kaçırabilir.
+  P05  15.52- 18.74  kare  466- 562  w32-41  Sırtını bir kayaya ya da mercana ver ki arkadan gelemesin.
+  P06  19.08- 19.96  kare  572- 599  w42-44  Ama şunu unutma.
+  P07  20.30- 22.44  kare  609- 673  w45-48  Köpekbalığı saldırısı çok nadir.
+  P08  22.81- 24.68  kare  684- 740  w49-54  Denizde boğulma riski çok daha büyük.
+toplam kare (30 fps): 783

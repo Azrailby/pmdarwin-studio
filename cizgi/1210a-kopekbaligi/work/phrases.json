@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Köpekbalığı saldırırsa burnuna yumruk at derler.",
+  "s": 0.04,
+  "e": 3.0,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Gerçekten işe yarar mı?",
+  "s": 3.38,
+  "e": 4.76,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "Uzmanlara göre burun küçük bir hedef ve su içinde ıskalamak çok kolay.",
+  "s": 5.1,
+  "e": 9.32,
+  "w0": 10,
+  "w1": 21
+ },
+ {
+  "text": "Daha hassas yerler gözler ve solungaçlar.",
+  "s": 9.69,
+  "e": 12.6,
+  "w0": 22,
+  "w1": 27
+ },
+ {
+  "text": "Oraya vurmak köpekbalığını kaçırabilir.",
+  "s": 12.96,
+  "e": 15.08,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "Sırtını bir kayaya ya da mercana ver ki arkadan gelemesin.",
+  "s": 15.52,
+  "e": 18.74,
+  "w0": 32,
+  "w1": 41
+ },
+ {
+  "text": "Ama şunu unutma.",
+  "s": 19.08,
+  "e": 19.96,
+  "w0": 42,
+  "w1": 44
+ },
+ {
+  "text": "Köpekbalığı saldırısı çok nadir.",
+  "s": 20.3,
+  "e": 22.44,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Denizde boğulma riski çok daha büyük.",
+  "s": 22.81,
+  "e": 24.68,
+  "w0": 49,
+  "w1": 54
+ }
+]

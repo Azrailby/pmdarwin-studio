@@ -6,15 +6,15 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Köpekbalığı saldırırsa burnuna yumruk at derler. | KANCA (kare 0 dolu):  |
-| Gerçekten işe yarar mı? |  |
-| Uzmanlara göre burun küçük bir hedef ve su içinde ıskalamak çok kolay. |  |
-| Daha hassas yerler gözler ve solungaçlar. |  |
-| Oraya vurmak köpekbalığını kaçırabilir. |  |
-| Sırtını bir kayaya ya da mercana ver ki arkadan gelemesin. |  |
-| Ama şunu unutma. |  |
-| Köpekbalığı saldırısı çok nadir. |  |
-| Denizde boğulma riski çok daha büyük. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Köpekbalığı saldırırsa burnuna yumruk at derler. | KANCA: su altında üstüne gelen köpekbalığı, dalgıç burnuna yumruk sallıyor, hız çizgileri; 'KÖPEKBALIĞI SALDIRIRSA BURNUNA YUMRUK?' |
+| Gerçekten işe yarar mı? | Yakın plan: yumruk ve burun arasında an donar, '?'; 'İŞE YARAR MI?' |
+| Uzmanlara göre burun küçük bir hedef ve su içinde ıskalamak çok kolay. | Nişangâh küçük burnu gösterir, yumruk suda yavaşlar ve ıskalar; 'BURUN KÜÇÜK HEDEF' + 'ISKA!' + kart |
+| Daha hassas yerler gözler ve solungaçlar. | Köpekbalığı yandan: göz ve solungaçlarda sarı işaretler, 'GÖZLER' / 'SOLUNGAÇLAR' etiketleri; 'HASSAS YERLER' |
+| Oraya vurmak köpekbalığını kaçırabilir. | Köpekbalığı dönüp uzaklaşır, dalgıç rahatlar; 'KAÇABİLİR' + not SON ÇARE |
+| Sırtını bir kayaya ya da mercana ver ki arkadan gelemesin. | Dalgıç sırtını mercan duvarına verir, köpekbalığı önünde daire çizer; maddeler SIRTINI MERCANA VER · ARKADAN GELEMESİN |
+| Ama şunu unutma. | Dalgıç yüzeye doğru yükselir, ışık; 'AMA UNUTMA' |
+| Köpekbalığı saldırısı çok nadir. | Güneşli plaj, gülen yüzücüler; 'SALDIRI ÇOK NADİR' + kart ISAF |
+| Denizde boğulma riski çok daha büyük. | Cankurtaran kulesi, risk çubukları: BOĞULMA uzun, KÖPEKBALIĞI minicik; 'ASIL RİSK'; son 0,7 sn kanca kompozisyonuna dönüş |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Köpekbalığı Saldırırsa Burnuna Vurmak İşe Yarar mı?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Uzmanlar burun yerine gözlere ve solungaçlara vurmayı, sırtını mercana verip savunmayı öneriyor; saldırılar zaten çok nadir. Kaynak: Florida Doğa Tarihi Müzesi – International Shark Attack File
