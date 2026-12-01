@@ -45,6 +45,11 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Karakter kartı `yaw: ±π/2` ile ince bir çizgiye döner; yürüyüşte yaw verme (gobeklitepe).
 - Korkuluk/çubuk gibi ince nesneler yüzün önünden geçmesin; karakterin arkasına koy ya da kaldır (forssmann merdiveni).
 - Harita/şema düzlemleri: dikey görüş ≈ 0,85·d (fov 46), yatay ≈ ±0,24·d; düzlem kadrajı doldursun, etiketler bu aralıkta kalsın (onoda, vangolu, dyatlov haritaları).
+- Uzay/gökyüzü küresi zemin yüksekliğinde kalırsa çimen ve ufuk görünür → uzay sahnesini y≈200'e taşı (1206c-dunyadursa).
+- E.cyl merkezden konumlanır: uzun halat/kablo için position.y = taban + uzunluk/2, yoksa kabinin içinden geçer (1209a-asansor).
+- Karakter kartı `roll` ile merkez etrafında döner; sırtüstü yatırırken x/y'yi telafi et, yoksa kadrajdan/zeminden kaybolur (1208a-bataklik).
+- Bazı Aralık seslerinde cümle arasında 3–6 sn sessizlik var (1208a, 1208c); o çekimi alt vuruşlara böl (yakın plan/ikinci açı) ki görüntü donmasın.
+- Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
