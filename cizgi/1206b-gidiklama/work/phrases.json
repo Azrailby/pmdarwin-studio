@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Kendi koltuk altını gıdıkla.",
+  "s": 0.1,
+  "e": 1.84,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Hiçbir şey hissetmiyorsun,",
+  "s": 2.19,
+  "e": 3.51,
+  "w0": 4,
+  "w1": 6
+ },
+ {
+  "text": "değil mi?",
+  "s": 3.51,
+  "e": 3.98,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Çünkü beynin seni önceden yakalıyor.",
+  "s": 5.41,
+  "e": 7.14,
+  "w0": 9,
+  "w1": 13
+ },
+ {
+  "text": "Elini hareket ettirdiğin an beyincik dokunuşun nasıl olacağını tahmin ediyor ve hissi kısıyor.",
+  "s": 10.02,
+  "e": 15.64,
+  "w0": 14,
+  "w1": 26
+ },
+ {
+  "text": "Bilim insanları bunu bir robotla test etti.",
+  "s": 16.01,
+  "e": 18.28,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "Kişi kendi elini oynattı ama robot dokunuşu biraz geciktirdi.",
+  "s": 18.67,
+  "e": 22.22,
+  "w0": 34,
+  "w1": 42
+ },
+ {
+  "text": "Ve insanlar kendini gıdıklayabildi.",
+  "s": 22.58,
+  "e": 24.46,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Yani gıdıklanmak için sürpriz şart.",
+  "s": 24.75,
+  "e": 26.84,
+  "w0": 47,
+  "w1": 51
+ },
+ {
+  "text": "Beynini kandıramazsın.",
+  "s": 27.21,
+  "e": 28.02,
+  "w0": 52,
+  "w1": 53
+ }
+]

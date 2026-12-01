@@ -6,15 +6,15 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Kendi koltuk altını gıdıkla. | KANCA (kare 0 dolu):  |
-| Hiçbir şey hissetmiyorsun, değil mi? |  |
-| Çünkü beynin seni önceden yakalıyor. |  |
-| Elini hareket ettirdiğin an beyincik dokunuşun nasıl olacağını tahmin ediyor ve hissi kısıyor. |  |
-| Bilim insanları bunu bir robotla test etti. |  |
-| Kişi kendi elini oynattı ama robot dokunuşu biraz geciktirdi. |  |
-| Ve insanlar kendini gıdıklayabildi. |  |
-| Yani gıdıklanmak için sürpriz şart. |  |
-| Beynini kandıramazsın. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Kendi koltuk altını gıdıkla. | KANCA: oturma odası, Ali kendi koltuk altını gıdıklıyor, GIDIK ölçeri boş; 'KENDİNİ GIDIKLAYABİLİR MİSİN?' |
+| Hiçbir şey hissetmiyorsun, değil mi? | Ali'nin yakın planı, ifadesiz yüz, ölçer sıfır; 'HİÇBİR ŞEY?' |
+| Çünkü beynin seni önceden yakalıyor. | Beyin modeli döner, 'BEYNİN ÖNCEDEN BİLİYOR!' |
+| Elini hareket ettirdiğin an beyincik dokunuşun nasıl olacağını tahmin ediyor ve hissi kısıyor. | Beyincik vurgulu yakın plan; maddeler EL HAREKET EDER · BEYİNCİK TAHMİN EDER · HİS KISILIR |
+| Bilim insanları bunu bir robotla test etti. | Laboratuvar: robot kol ve bilim insanı; kart Blakemore ve ekibi, UCL |
+| Kişi kendi elini oynattı ama robot dokunuşu biraz geciktirdi. | Gönüllü kolu oynatır, robot gecikmeli dokunur; kart gecikme |
+| Ve insanlar kendini gıdıklayabildi. | Gönüllü gülüyor, ölçer dolu, HA HA patlaması; 'GIDIKLANDILAR!' |
+| Yani gıdıklanmak için sürpriz şart. | Arkadaşı sürpriz gıdıklıyor, ölçer tavan; 'SÜRPRİZ ŞART' damgası |
+| Beynini kandıramazsın. | Ali tekrar dener, yanında beyin + X; 'BEYNİNİ KANDIRAMAZSIN'; son 0,7 sn kanca kompozisyonuna dönüş |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Neden Kendini Gıdıklayamazsın?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Beyincik kendi hareketinin sonucunu önceden tahmin edip hissi bastırıyor; dokunuşu robot geciktirince insanlar kendini gıdıklayabildi. Kaynak: Blakemore ve ark., UCL 1998–2000 (Nature Neuroscience)
