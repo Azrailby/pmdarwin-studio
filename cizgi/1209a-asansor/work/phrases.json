@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Asansörün halatı koptu ve aşağı düşüyorsun.",
+  "s": 0.04,
+  "e": 2.42,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Son saniyede zıplasan kurtulur musun?",
+  "s": 2.89,
+  "e": 4.68,
+  "w0": 6,
+  "w1": 10
+ },
+ {
+  "text": "Hayır.",
+  "s": 6.14,
+  "e": 7.14,
+  "w0": 11,
+  "w1": 11
+ },
+ {
+  "text": "Zıplayarak hızını sadece birkaç kilometre azaltabilirsin,",
+  "s": 7.65,
+  "e": 10.96,
+  "w0": 12,
+  "w1": 17
+ },
+ {
+  "text": "düşüş hızının yanında hiçbir şey.",
+  "s": 11.42,
+  "e": 12.98,
+  "w0": 18,
+  "w1": 22
+ },
+ {
+  "text": "Üstelik ne zaman zıplayacağını bilemezsin.",
+  "s": 13.58,
+  "e": 15.6,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Ama iyi haber şu.",
+  "s": 15.94,
+  "e": 17.22,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "Bin sekiz yüz elli üçten beri asansörlerde güvenlik freni var.",
+  "s": 17.58,
+  "e": 21.24,
+  "w0": 32,
+  "w1": 41
+ },
+ {
+  "text": "Halat kopsa bile frenler rayı kavrıyor.",
+  "s": 21.63,
+  "e": 23.82,
+  "w0": 42,
+  "w1": 47
+ },
+ {
+  "text": "Asansörde düşmek neredeyse imkânsız.",
+  "s": 24.26,
+  "e": 26.6,
+  "w0": 48,
+  "w1": 51
+ }
+]

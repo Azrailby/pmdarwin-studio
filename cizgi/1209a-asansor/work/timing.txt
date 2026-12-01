@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.93 sn · 52 kelime · 10 parça · Whisper eşleşen 52/52
+  P00   0.04-  2.42  kare    1-  73  w0-5  Asansörün halatı koptu ve aşağı düşüyorsun.
+  P01   2.89-  4.68  kare   87- 140  w6-10  Son saniyede zıplasan kurtulur musun?
+  P02   6.14-  7.14  kare  184- 214  w11-11  Hayır.
+  P03   7.65- 10.96  kare  230- 329  w12-17  Zıplayarak hızını sadece birkaç kilometre azaltabilirsin,
+  P04  11.42- 12.98  kare  343- 389  w18-22  düşüş hızının yanında hiçbir şey.
+  P05  13.58- 15.60  kare  407- 468  w23-27  Üstelik ne zaman zıplayacağını bilemezsin.
+  P06  15.94- 17.22  kare  478- 517  w28-31  Ama iyi haber şu.
+  P07  17.58- 21.24  kare  527- 637  w32-41  Bin sekiz yüz elli üçten beri asansörlerde güvenlik freni var.
+  P08  21.63- 23.82  kare  649- 715  w42-47  Halat kopsa bile frenler rayı kavrıyor.
+  P09  24.26- 26.60  kare  728- 798  w48-51  Asansörde düşmek neredeyse imkânsız.
+toplam kare (30 fps): 838
