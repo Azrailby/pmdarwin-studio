@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.36 sn · 52 kelime · 8 parça · Whisper eşleşen 52/52
+  P00   0.04-  2.82  kare    1-  85  w0-8  Kendi sesini kayıtta duyunca neden bu ben miyim dersin?
+  P01   3.16-  5.36  kare   95- 161  w9-14  Çünkü konuşurken sesini iki yoldan duyuyorsun.
+  P02   6.24-  7.70  kare  187- 231  w15-18  Biri havadan kulağına geliyor.
+  P03   8.13- 10.58  kare  244- 317  w19-23  Diğeri kafatası kemiklerinden titreşim olarak.
+  P04  11.26- 13.30  kare  338- 399  w24-30  Kemikler sesi daha kalın ve dolgun yapıyor.
+  P05  13.82- 16.54  kare  415- 496  w31-37  Kayıtta ise sadece havadan gelen ses var.
+  P06  16.88- 20.00  kare  506- 600  w38-46  Yani kayıtta duyduğun ses tuhaf ama gerçek sesin o.
+  P07  20.34- 22.04  kare  610- 661  w47-51  Herkes seni hep böyle duyuyordu.
+toplam kare (30 fps): 701

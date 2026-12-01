@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Kendi sesini kayıtta duyunca neden bu ben miyim dersin?",
+  "s": 0.04,
+  "e": 2.82,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Çünkü konuşurken sesini iki yoldan duyuyorsun.",
+  "s": 3.16,
+  "e": 5.36,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Biri havadan kulağına geliyor.",
+  "s": 6.24,
+  "e": 7.7,
+  "w0": 15,
+  "w1": 18
+ },
+ {
+  "text": "Diğeri kafatası kemiklerinden titreşim olarak.",
+  "s": 8.13,
+  "e": 10.58,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Kemikler sesi daha kalın ve dolgun yapıyor.",
+  "s": 11.26,
+  "e": 13.3,
+  "w0": 24,
+  "w1": 30
+ },
+ {
+  "text": "Kayıtta ise sadece havadan gelen ses var.",
+  "s": 13.82,
+  "e": 16.54,
+  "w0": 31,
+  "w1": 37
+ },
+ {
+  "text": "Yani kayıtta duyduğun ses tuhaf ama gerçek sesin o.",
+  "s": 16.88,
+  "e": 20.0,
+  "w0": 38,
+  "w1": 46
+ },
+ {
+  "text": "Herkes seni hep böyle duyuyordu.",
+  "s": 20.34,
+  "e": 22.04,
+  "w0": 47,
+  "w1": 51
+ }
+]
