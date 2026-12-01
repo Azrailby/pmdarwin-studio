@@ -47,28 +47,19 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Harita/şema düzlemleri: dikey görüş ≈ 0,85·d (fov 46), yatay ≈ ±0,24·d; düzlem kadrajı doldursun, etiketler bu aralıkta kalsın (onoda, vangolu, dyatlov haritaları).
 
 ## Sıra (yayın tarihine göre)
-(amip, mermi, einstein tamam — dokunma.) 30 Kas–5 Ara haftası, 18 video, bu sırayla:
-1. delibal (Pzt 30 Kas 09:30) 2. ari (Pzt 13:30) 3. okene (Pzt 20:30)
-4. taslasmis (Sal 1 Ara 09:30) 5. oludeniz (Sal 13:30) 6. onoda (Sal 20:30)
-7. yabanciel (Çar 2 Ara 09:30) 8. pamukkale (Çar 13:30) 9. vulovic (Çar 20:30)
-10. demodex (Per 3 Ara 09:30) 11. karadeniz (Per 13:30) 12. liston (Per 20:30)
-13. derinkuyu (Cum 4 Ara 09:30) 14. vangolu (Cum 13:30) 15. dyatlov (Cum 20:30)
-16. olumbeyin (Cmt 5 Ara 09:30) 17. gobeklitepe (Cmt 13:30) 18. forssmann (Cmt 20:30)
-Bu haftanın HER videosunda yeni kurallar geçerli: döngü sonu + güncel cta_katmani.js (büyük Beğen rozeti). Eski story.js'den CTA kopyalama.
-Hassas olanlar (taslasmis, okene, vulovic, dyatlov, liston, olumbeyin, forssmann): beden/kan/kesik/iğne yok, saygılı ton; PLAN.md'deki sembolik çekimlere uy.
+30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
+ARALIK AYI: 78 video, klasör adları `MMDD` + `a/b/c` (09:30/13:30/20:30) + `-konu` (ör. `1206a-ayi`).
+Klasör ADINA GÖRE alfabetik sırayla yap: önce 1206a, 1206b, 1206c, sonra 1207a… en son 1231c.
+Kullanım limitin dolarsa sorun değil: bot sıfırlanınca seni yeniden başlatır, kaldığın yerden (READY olmayan ilk klasör) devam et.
+Bitmiş bir klasörü (READY var) asla yeniden yapma.
 
-Her videoyu bitirip push ettikten sonra sıradakine geç; böylece bot sen çalışırken bitenleri render eder.
-Hassas konular (radyum, nyos, filayagi, cambeyin): ceset/hastalık/yanık detayı yok, saygılı ton.
-- Büyük overlay yazısı ekran genişliğini aşmasın: uzun başlıkta fontu küçült ya da `g.measureText` ile ölçüp sığdır (örn. "KARANLIKTA PARLAR" iki yandan kesildi).
-- Hiçbir çekim boş/karanlık duvar olarak kalmasın; her karede kadrajda bir özne (karakter/nesne) olsun. Açılış (kare 0-90) özellikle dolu ve dikkat çekici olsun.
-- Karanlık sahnede ya da parlama efektinde yüzler okunabilir kalsın; karakteri siyaha boyama.
-- Yüzün önüne düz kutu/kare koyma (havlu gibi); hata gibi görünür. Nesneyi elde ya da yüzün yanında göster.
-- Yakın planda kafanın üstü kesilmesin.
-- Altyazı–ses kayması (amip, 28.11): ses_uret.py kelime zamanlarını hece sayısından TAHMİN ediyordu; cümle başları doğru ama cümle içi kelimeler 0,3–0,7 sn kayıyordu. Çözüm: scripts/zamanla.py (Whisper + ses enerjisi) gerçek zamanları çıkarır; ses_uret.py sonunda otomatik çağırır. timing.txt'deki "Whisper eşleşen x/y" %80'in altındaysa incele. Whisper duraklama sonrası kelimeyi sessizlikte ya da nefesin içinde başlatabiliyor; zamanla.py bunu nefes reddi + cümle arası dijital sessizlik çapasıyla düzeltir (sesi yeniden üretmeden yeniden hizalamak için: `zamanla.py cizgi/<ad>`).
-- Zamanlama değişince sound.json'u da güncelle: kelimeyle tetiklenen efekt o kelimenin yeni başlangıcına; görseli `sh.f0 + N` ile çekim başına bağlı efekt (sıçrama, KLİK, tik-tak serisi) çekim başına göre kalsın, seri efektlerin aralığı bozulmasın.
-- Render botu arka planda `git pull --rebase --autostash` yapar; yerelde push edilmemiş commit varken rebase kilitli teslim/claude.log yüzünden düşer ve commit'lenmemiş değişikliklerin `git stash`'te kalır. Ara adımlarda sık commit + push et; dosyaların aniden eski haline döndüyse `git stash list`e bak.
-- ffmpeg PATH'te yok: Whisper için `%USERPROFILE%\pmdarwin_tts\ffbin` (imageio_ffmpeg kopyası) PATH'e eklenir.
-- Render/kare araçları `py -3.12` ile çalışır (varsayılan python'da Playwright yok); repoda node yok.
+## Çekim tasarımı (Aralık klasörlerinde PLAN.md'deki "Çekim" sütunu boş)
+- Senaryoyu ve doğrulanmış bilgiyi oku, konuya uygun bir tema/mekân seç (gerçekçi renkler, sinematik ışık, cizgi-short tarzı karakterler).
+- Her cümle için ayrı, somut, hareketli bir çekim tasarla; 2–3 sn'de bir yeni görüntü. Soyut arka plan + yazı ile geçiştirme.
+- KANCA: Kare 0'da büyük soru yazısı + hareket. 29 Kas–1 Ara verisi: ilk 1 sn'de izleyicinin %55+'ı kalırsa video akışa çıkıyor, %45 altıysa ölüyor. Bu yüzden ilk karede konunun en çarpıcı görüntüsü olsun.
+- "Efsane mi?" konularında: önce efsaneyi kısa göster, sonra büyük "GERÇEK" / "EFSANE" damgası, sonra doğrusunu net göster.
+- Güvenlik konularında doğru davranış ekranda kısa maddelerle görünsün (ör. "SAKİN KAL · KIMILDAMA · 112").
+- Çekim planını PLAN.md'deki tabloya yaz (commit'e dahil et) ki sonradan kontrol edilebilsin.
 
 ## Döngü sonu (kanal sahibinin kuralı, 28.11 akşam) — HER videoda zorunlu
 **Her video döngü sonuyla biter: son kare kare 0'a görsel olarak bağlanır. Beğen ve Takip et rozetleri aynı boyutta ve belirgin.**
