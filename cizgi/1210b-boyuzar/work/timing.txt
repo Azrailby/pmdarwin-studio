@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.74 sn · 49 kelime · 8 parça · Whisper eşleşen 47/49
+  P00   0.04-  1.32  kare    1-  40  w0-3  Uzayda bir yıl kalsan,
+  P01   1.32-  2.94  kare   40-  88  w4-7  Dünya'ya daha uzun dönersin.
+  P02   3.27-  6.82  kare   98- 205  w8-15  Astronot Scott Kelly uzay istasyonunda bir yıl kaldı.
+  P03   7.12-  9.30  kare  214- 279  w16-20  Döndüğünde yaklaşık beş santim uzamıştı.
+  P04   9.65- 14.36  kare  290- 431  w21-29  Çünkü yerçekimi olmayınca omurgadaki diskler açılıyor ve omurga uzuyor.
+  P05  14.72- 16.08  kare  442- 482  w30-33  Ama sevinç kısa sürdü.
+  P06  19.55- 23.48  kare  586- 704  w34-42  Dünya'ya döndükten birkaç gün sonra yerçekimi diskleri yeniden sıkıştırdı.
+  P07  23.82- 25.86  kare  715- 776  w43-48  Ve Kelly eski boyuna geri indi.
+toplam kare (30 fps): 833
