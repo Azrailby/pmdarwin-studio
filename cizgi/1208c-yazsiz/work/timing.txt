@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.29 sn · 51 kelime · 9 parça · Whisper eşleşen 51/51
+  P00   0.04-  1.82  kare    1-  55  w0-5  Bin sekiz yüz on altıda yaşasaydın,
+  P01   2.21-  3.94  kare   66- 118  w6-9  haziranda kar yağdığını görecektin.
+  P02  10.11- 13.08  kare  303- 392  w10-16  Bir yıl önce Endonezya'da Tambora yanardağı patladı.
+  P03  13.44- 16.90  kare  403- 507  w17-26  Gökyüzüne o kadar çok kül saçıldı ki güneş ışığı perdelendi.
+  P04  17.26- 19.94  kare  518- 598  w27-33  Avrupa'da ve Kuzey Amerika'da yaz hiç gelmedi.
+  P05  20.29- 21.24  kare  609- 637  w34-35  Ekinler dondu,
+  P06  21.44- 22.26  kare  643- 668  w36-37  kıtlık başladı.
+  P07  22.62- 24.40  kare  679- 732  w38-43  İnsanlar o yıla yazsız yıl dedi.
+  P08  27.01- 30.00  kare  810- 900  w44-50  Tek bir dağ bütün gezegenin havasını değiştirmişti.
+toplam kare (30 fps): 939

@@ -1,0 +1,108 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 30.7,
+ "music": {
+  "style": "epic",
+  "start": 0.0,
+  "stop": 30.4,
+  "sting": true,
+  "level_db": -16.0
+ },
+ "sfx": [
+  {
+   "t": 0.05,
+   "kind": "whoosh",
+   "gain_db": -10.0
+  },
+  {
+   "t": 2.21,
+   "kind": "bell",
+   "gain_db": -8.0
+  },
+  {
+   "t": 3.34,
+   "kind": "magic",
+   "gain_db": -9.0
+  },
+  {
+   "t": 10.07,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 12.18,
+   "kind": "crash",
+   "gain_db": -5.0
+  },
+  {
+   "t": 12.75,
+   "kind": "impact",
+   "gain_db": -3.0
+  },
+  {
+   "t": 13.4,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 14.24,
+   "kind": "whoosh",
+   "gain_db": -6.0
+  },
+  {
+   "t": 15.77,
+   "kind": "riser",
+   "gain_db": -10.0
+  },
+  {
+   "t": 17.23,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 19.44,
+   "kind": "thud",
+   "gain_db": -8.0
+  },
+  {
+   "t": 20.27,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 20.5,
+   "kind": "glass",
+   "gain_db": -9.0
+  },
+  {
+   "t": 21.66,
+   "kind": "stamp",
+   "gain_db": -5.0
+  },
+  {
+   "t": 22.6,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 24.02,
+   "kind": "stamp",
+   "gain_db": -5.0
+  },
+  {
+   "t": 26.97,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 27.27,
+   "kind": "riser",
+   "gain_db": -10.0
+  },
+  {
+   "t": 29.2,
+   "kind": "success",
+   "gain_db": -7.0
+  }
+ ]
+}

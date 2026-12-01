@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bin sekiz yüz on altıda yaşasaydın,",
+  "s": 0.04,
+  "e": 1.82,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "haziranda kar yağdığını görecektin.",
+  "s": 2.21,
+  "e": 3.94,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "Bir yıl önce Endonezya'da Tambora yanardağı patladı.",
+  "s": 10.11,
+  "e": 13.08,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Gökyüzüne o kadar çok kül saçıldı ki güneş ışığı perdelendi.",
+  "s": 13.44,
+  "e": 16.9,
+  "w0": 17,
+  "w1": 26
+ },
+ {
+  "text": "Avrupa'da ve Kuzey Amerika'da yaz hiç gelmedi.",
+  "s": 17.26,
+  "e": 19.94,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "Ekinler dondu,",
+  "s": 20.29,
+  "e": 21.24,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "kıtlık başladı.",
+  "s": 21.44,
+  "e": 22.26,
+  "w0": 36,
+  "w1": 37
+ },
+ {
+  "text": "İnsanlar o yıla yazsız yıl dedi.",
+  "s": 22.62,
+  "e": 24.4,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "Tek bir dağ bütün gezegenin havasını değiştirmişti.",
+  "s": 27.01,
+  "e": 30.0,
+  "w0": 44,
+  "w1": 50
+ }
+]
