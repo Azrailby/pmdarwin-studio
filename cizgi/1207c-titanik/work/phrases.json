@@ -1,0 +1,65 @@
+[
+ {
+  "text": "On beş Nisan bin dokuz yüz on iki.",
+  "s": 0.04,
+  "e": 1.94,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Titanik'ten buz gibi suya düştün.",
+  "s": 2.43,
+  "e": 4.34,
+  "w0": 8,
+  "w1": 12
+ },
+ {
+  "text": "Kaç dakikan var?",
+  "s": 4.74,
+  "e": 5.66,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Su eksi iki dereceydi.",
+  "s": 6.08,
+  "e": 7.22,
+  "w0": 16,
+  "w1": 19
+ },
+ {
+  "text": "İlk dakikada soğuk şok nefesini kesiyor ve istemeden su yutuyorsun.",
+  "s": 7.6,
+  "e": 11.12,
+  "w0": 20,
+  "w1": 29
+ },
+ {
+  "text": "Sonra kolların ve bacakların uyuşuyor.",
+  "s": 13.65,
+  "e": 15.96,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "Çoğu insan on beş ile otuz dakika içinde kaybedildi.",
+  "s": 16.38,
+  "e": 19.555,
+  "w0": 35,
+  "w1": 43
+ },
+ {
+  "text": "Filikalarda boş yer vardı.",
+  "s": 19.8,
+  "e": 21.18,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Ama geri dönen sadece bir tane oldu.",
+  "s": 21.52,
+  "e": 23.54,
+  "w0": 48,
+  "w1": 54
+ }
+]

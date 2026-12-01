@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.89 sn · 55 kelime · 9 parça · Whisper eşleşen 55/55
+  P00   0.04-  1.94  kare    1-  58  w0-7  On beş Nisan bin dokuz yüz on iki.
+  P01   2.43-  4.34  kare   73- 130  w8-12  Titanik'ten buz gibi suya düştün.
+  P02   4.74-  5.66  kare  142- 170  w13-15  Kaç dakikan var?
+  P03   6.08-  7.22  kare  182- 217  w16-19  Su eksi iki dereceydi.
+  P04   7.60- 11.12  kare  228- 334  w20-29  İlk dakikada soğuk şok nefesini kesiyor ve istemeden su yutuyorsun.
+  P05  13.65- 15.96  kare  410- 479  w30-34  Sonra kolların ve bacakların uyuşuyor.
+  P06  16.38- 19.55  kare  491- 587  w35-43  Çoğu insan on beş ile otuz dakika içinde kaybedildi.
+  P07  19.80- 21.18  kare  594- 635  w44-47  Filikalarda boş yer vardı.
+  P08  21.52- 23.54  kare  646- 706  w48-54  Ama geri dönen sadece bir tane oldu.
+toplam kare (30 fps): 747
