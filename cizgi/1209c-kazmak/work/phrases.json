@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bahçende bir çukur kazmaya başladın ve hiç durmadın.",
+  "s": 0.04,
+  "e": 2.8,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Ne kadar inebilirsin?",
+  "s": 3.13,
+  "e": 4.08,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "İnsanların açtığı en derin delik Rusya'da.",
+  "s": 7.04,
+  "e": 9.56,
+  "w0": 11,
+  "w1": 16
+ },
+ {
+  "text": "Adı Kola Süper Derin Sondajı.",
+  "s": 9.82,
+  "e": 11.8,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "Yirmi yıl kazdılar ve on iki kilometreye indiler.",
+  "s": 12.13,
+  "e": 15.18,
+  "w0": 22,
+  "w1": 29
+ },
+ {
+  "text": "Dipte sıcaklık yüz seksen dereceydi.",
+  "s": 15.55,
+  "e": 17.5,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "Kaya hamur gibi yumuşadı ve matkap ilerleyemedi.",
+  "s": 17.88,
+  "e": 20.84,
+  "w0": 35,
+  "w1": 41
+ },
+ {
+  "text": "Ama on iki kilometre,",
+  "s": 21.19,
+  "e": 22.48,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Dünya'nın merkezine giden yolun binde ikisi bile değil.",
+  "s": 22.48,
+  "e": 26.06,
+  "w0": 46,
+  "w1": 53
+ }
+]

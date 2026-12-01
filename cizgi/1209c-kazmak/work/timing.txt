@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.38 sn · 54 kelime · 9 parça · Whisper eşleşen 53/54
+  P00   0.04-  2.80  kare    1-  84  w0-7  Bahçende bir çukur kazmaya başladın ve hiç durmadın.
+  P01   3.13-  4.08  kare   94- 122  w8-10  Ne kadar inebilirsin?
+  P02   7.04-  9.56  kare  211- 287  w11-16  İnsanların açtığı en derin delik Rusya'da.
+  P03   9.82- 11.80  kare  295- 354  w17-21  Adı Kola Süper Derin Sondajı.
+  P04  12.13- 15.18  kare  364- 455  w22-29  Yirmi yıl kazdılar ve on iki kilometreye indiler.
+  P05  15.55- 17.50  kare  466- 525  w30-34  Dipte sıcaklık yüz seksen dereceydi.
+  P06  17.88- 20.84  kare  536- 625  w35-41  Kaya hamur gibi yumuşadı ve matkap ilerleyemedi.
+  P07  21.19- 22.48  kare  636- 674  w42-45  Ama on iki kilometre,
+  P08  22.48- 26.06  kare  674- 782  w46-53  Dünya'nın merkezine giden yolun binde ikisi bile değil.
+toplam kare (30 fps): 822
