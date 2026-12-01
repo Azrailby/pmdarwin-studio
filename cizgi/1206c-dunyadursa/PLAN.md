@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Dünya bir saniyeliğine dönmeyi bıraksa, sen olduğun yerde kalmazdın. | KANCA (kare 0 dolu):  |
-| Ekvatorda yer, saatte bin altı yüz yetmiş kilometre hızla dönüyor. |  |
-| Sen de onunla birlikte. |  |
-| Dünya aniden durursa, sen ve etrafındaki her şey o hızla doğuya fırlardı. |  |
-| Binalar, ağaçlar, okyanuslar. |  |
-| Rüzgâr bir saniyede kasırgadan güçlü olurdu. |  |
-| Neyse ki bu olamaz. |  |
-| Dünya'yı durduracak bir kuvvet yok. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Dünya bir saniyeliğine dönmeyi bıraksa, sen olduğun yerde kalmazdın. | KANCA: uzayda dönen Dünya, ekvator çizgisi parlıyor, tepesinde minik insan kollarını kaldırmış; 'DÜNYA 1 SANİYE DURSA?' |
+| Ekvatorda yer, saatte bin altı yüz yetmiş kilometre hızla dönüyor. | Ekvatora yakın plan, hız sayacı 0→1.670 km/sa; kart Dünya'nın dönüşü |
+| Sen de onunla birlikte. | Sokakta elinde bardakla sen; ok doğuya kayar 'SEN DE!' |
+| Dünya aniden durursa, sen ve etrafındaki her şey o hızla doğuya fırlardı. | 'DUR!' damgası + flaş + sarsıntı, sen ve bank doğuya fırlar |
+| Binalar, ağaçlar, okyanuslar. | Hızlı kesmeler: bina devrilir, ağaçlar sökülür, okyanus dalgası kıyıya yürür |
+| Rüzgâr bir saniyede kasırgadan güçlü olurdu. | Bulutlar hızla kayar, ağaçlar eğilir, rüzgâr çizgileri; 'KASIRGADAN GÜÇLÜ RÜZGÂR' |
+| Neyse ki bu olamaz. | Sen sakin, bardak elde, ✓; 'NEYSE Kİ OLAMAZ' |
+| Dünya'yı durduracak bir kuvvet yok. | Uzaydan Dünya, dönmeye devam; 'DURDURACAK KUVVET YOK'; son 0,7 sn kanca kompozisyonuna dönüş |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Dünya Bir Saniye Dursa Sana Ne Olur?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Ekvatorda yüzey saatte ~1.670 km dönüyor; ani duruşta atmosfer, okyanuslar ve sen o hızla doğuya savrulurdun. Kaynak: NASA / genel fizik (Dünya'nın dönüş hızı)

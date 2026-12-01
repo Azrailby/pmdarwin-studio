@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.62 sn · 53 kelime · 13 parça · Whisper eşleşen 52/53
+  P00   0.06-  2.50  kare    2-  75  w0-4  Dünya bir saniyeliğine dönmeyi bıraksa,
+  P01   2.76-  4.22  kare   83- 127  w5-8  sen olduğun yerde kalmazdın.
+  P02   4.55-  5.40  kare  136- 162  w9-10  Ekvatorda yer,
+  P03   5.69-  8.40  kare  171- 252  w11-18  saatte bin altı yüz yetmiş kilometre hızla dönüyor.
+  P04   8.80-  9.86  kare  264- 296  w19-22  Sen de onunla birlikte.
+  P05  10.34- 11.94  kare  310- 358  w23-25  Dünya aniden durursa,
+  P06  12.14- 15.08  kare  364- 452  w26-34  sen ve etrafındaki her şey o hızla doğuya fırlardı.
+  P07  15.46- 16.10  kare  464- 483  w35-35  Binalar,
+  P08  16.35- 16.94  kare  491- 508  w36-36  ağaçlar,
+  P09  17.20- 17.94  kare  516- 538  w37-37  okyanuslar.
+  P10  20.87- 23.44  kare  626- 703  w38-43  Rüzgâr bir saniyede kasırgadan güçlü olurdu.
+  P11  25.88- 26.96  kare  776- 809  w44-47  Neyse ki bu olamaz.
+  P12  27.36- 29.20  kare  821- 876  w48-52  Dünya'yı durduracak bir kuvvet yok.
+toplam kare (30 fps): 919

@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Dünya bir saniyeliğine dönmeyi bıraksa,",
+  "s": 0.06,
+  "e": 2.5,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "sen olduğun yerde kalmazdın.",
+  "s": 2.76,
+  "e": 4.22,
+  "w0": 5,
+  "w1": 8
+ },
+ {
+  "text": "Ekvatorda yer,",
+  "s": 4.55,
+  "e": 5.4,
+  "w0": 9,
+  "w1": 10
+ },
+ {
+  "text": "saatte bin altı yüz yetmiş kilometre hızla dönüyor.",
+  "s": 5.69,
+  "e": 8.4,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "Sen de onunla birlikte.",
+  "s": 8.8,
+  "e": 9.86,
+  "w0": 19,
+  "w1": 22
+ },
+ {
+  "text": "Dünya aniden durursa,",
+  "s": 10.34,
+  "e": 11.94,
+  "w0": 23,
+  "w1": 25
+ },
+ {
+  "text": "sen ve etrafındaki her şey o hızla doğuya fırlardı.",
+  "s": 12.14,
+  "e": 15.08,
+  "w0": 26,
+  "w1": 34
+ },
+ {
+  "text": "Binalar,",
+  "s": 15.46,
+  "e": 16.1,
+  "w0": 35,
+  "w1": 35
+ },
+ {
+  "text": "ağaçlar,",
+  "s": 16.35,
+  "e": 16.94,
+  "w0": 36,
+  "w1": 36
+ },
+ {
+  "text": "okyanuslar.",
+  "s": 17.2,
+  "e": 17.94,
+  "w0": 37,
+  "w1": 37
+ },
+ {
+  "text": "Rüzgâr bir saniyede kasırgadan güçlü olurdu.",
+  "s": 20.87,
+  "e": 23.44,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "Neyse ki bu olamaz.",
+  "s": 25.88,
+  "e": 26.96,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Dünya'yı durduracak bir kuvvet yok.",
+  "s": 27.36,
+  "e": 29.2,
+  "w0": 48,
+  "w1": 52
+ }
+]
