@@ -42,8 +42,10 @@ def cta(w):
         r = x["e"] / T
         if re.search(r"[.!?…]$", x["w"]) and 0.40 <= r <= 0.55 and abs(r - 0.47) < bd:
             best, bd = i, abs(r - 0.47)
-    if best is None:
-        best = int(len(w) * 0.47)
+    if best is None:  # aralıkta cümle sonu yok → en yakın cümle sonu (story.js'de BEGEN_KELIME olarak verilmeli)
+        ends = [i for i, x in enumerate(w[:-1]) if re.search(r"[.!?…]$", x["w"])]
+        best = min(ends, key=lambda i: abs(w[i]["e"] / T - 0.47)) if ends else int(len(w) * 0.47)
+        print("UYARI: yüzde 40-55 aralığında cümle sonu yok → story.js: BEGEN_KELIME = %d" % best)
     ls = round(w[best]["e"] * FPS) + 2
     return best, ls, round(w[-1]["e"] * FPS) - round(1.8 * FPS)
 
