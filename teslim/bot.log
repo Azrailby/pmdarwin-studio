@@ -292,3 +292,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 01:48:05  1206b-gidiklama: bitti (146 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 01:48:32  1206c-dunyadursa: başladı
 2026-12-02 01:51:11  1206c-dunyadursa: bitti (159 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 01:51:40  1207a-yilan: başladı
+2026-12-02 01:54:09  1207a-yilan: bitti (149 sn) |   QA sayfas�: out/qa_sheet.jpg
