@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.01 sn · 49 kelime · 11 parça · Whisper eşleşen 49/49
+  P00   0.04-  1.90  kare    1-  57  w0-3  Uzayda tuvalete gitmen gerekiyor.
+  P01   2.28-  3.18  kare   68-  95  w4-5  Yerçekimi yok.
+  P02   3.66-  5.00  kare  110- 150  w6-9  Her şey havada süzülür.
+  P03   5.36-  6.18  kare  161- 185  w10-12  Peki nasıl oluyor?
+  P04   6.63-  8.16  kare  199- 245  w13-16  Uzay tuvaletleri suyla değil,
+  P05   8.46-  9.60  kare  254- 288  w17-19  hava akımıyla çalışıyor.
+  P06   9.97- 11.74  kare  299- 352  w20-25  Bir vakum her şeyi içeri çekiyor.
+  P07  15.29- 17.70  kare  459- 531  w26-30  Astronotlar ayaklarını kancalara takıp oturuyor.
+  P08  20.11- 21.54  kare  603- 646  w31-36  Ve işin en tuhaf kısmı şu.
+  P09  24.45- 27.38  kare  734- 821  w37-42  İdrar arıtılıp yeniden içme suyuna dönüştürülüyor.
+  P10  28.58- 31.66  kare  857- 950  w43-48  Astronotlar dünkü kahvelerini bugün tekrar içiyor.
+toplam kare (30 fps): 991
