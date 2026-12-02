@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.87 sn · 57 kelime · 12 parça · Whisper eşleşen 57/57
+  P00   0.04-  3.62  kare    1- 109  w0-7  Ölünce saçların ve tırnakların uzamaya devam eder derler.
+  P01   3.92-  4.34  kare  118- 130  w8-9  Doğru mu?
+  P02   4.75-  4.94  kare  142- 148  w10-10  Hayır.
+  P03   5.39-  7.56  kare  162- 227  w11-15  Ölümden sonra hücreler bölünmeyi bırakıyor.
+  P04   7.97-  9.64  kare  239- 289  w16-20  Tırnak da saç da uzamıyor.
+  P05  10.09- 11.76  kare  303- 353  w21-25  Peki neden uzamış gibi görünüyor?
+  P06  12.22- 13.66  kare  367- 410  w26-29  Çünkü vücut su kaybediyor.
+  P07  14.03- 16.42  kare  421- 493  w30-35  Parmak uçlarındaki deri kuruyup geri çekiliyor.
+  P08  16.95- 18.58  kare  508- 557  w36-39  Tırnağın görünen kısmı artıyor.
+  P09  20.48- 23.02  kare  614- 691  w40-46  Çene derisi de çekilince sakal uzamış sanılıyor.
+  P10  23.48- 24.60  kare  704- 738  w47-50  Uzayan bir şey yok,
+  P11  24.97- 26.56  kare  749- 797  w51-56  sadece geri çekilen bir deri var.
+toplam kare (30 fps): 837

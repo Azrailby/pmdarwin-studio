@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Ölünce saçların ve tırnakların uzamaya devam eder derler.",
+  "s": 0.04,
+  "e": 3.62,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Doğru mu?",
+  "s": 3.92,
+  "e": 4.34,
+  "w0": 8,
+  "w1": 9
+ },
+ {
+  "text": "Hayır.",
+  "s": 4.75,
+  "e": 4.94,
+  "w0": 10,
+  "w1": 10
+ },
+ {
+  "text": "Ölümden sonra hücreler bölünmeyi bırakıyor.",
+  "s": 5.39,
+  "e": 7.56,
+  "w0": 11,
+  "w1": 15
+ },
+ {
+  "text": "Tırnak da saç da uzamıyor.",
+  "s": 7.97,
+  "e": 9.64,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "Peki neden uzamış gibi görünüyor?",
+  "s": 10.09,
+  "e": 11.76,
+  "w0": 21,
+  "w1": 25
+ },
+ {
+  "text": "Çünkü vücut su kaybediyor.",
+  "s": 12.22,
+  "e": 13.66,
+  "w0": 26,
+  "w1": 29
+ },
+ {
+  "text": "Parmak uçlarındaki deri kuruyup geri çekiliyor.",
+  "s": 14.03,
+  "e": 16.42,
+  "w0": 30,
+  "w1": 35
+ },
+ {
+  "text": "Tırnağın görünen kısmı artıyor.",
+  "s": 16.95,
+  "e": 18.58,
+  "w0": 36,
+  "w1": 39
+ },
+ {
+  "text": "Çene derisi de çekilince sakal uzamış sanılıyor.",
+  "s": 20.48,
+  "e": 23.02,
+  "w0": 40,
+  "w1": 46
+ },
+ {
+  "text": "Uzayan bir şey yok,",
+  "s": 23.48,
+  "e": 24.6,
+  "w0": 47,
+  "w1": 50
+ },
+ {
+  "text": "sadece geri çekilen bir deri var.",
+  "s": 24.97,
+  "e": 26.56,
+  "w0": 51,
+  "w1": 56
+ }
+]
