@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.02 sn · 51 kelime · 10 parça · Whisper eşleşen 51/51
+  P00   0.04-  2.18  kare    1-  65  w0-4  Uzay istasyonunda bir kibrit yaktın.
+  P01   4.84-  6.06  kare  145- 182  w5-7  Alev yukarı gitmiyor.
+  P02   9.95- 11.82  kare  298- 355  w8-12  Dünya'da alev uzun ve sarıdır,
+  P03  12.18- 15.38  kare  365- 461  w13-21  çünkü sıcak hava hafifleyip yukarı çıkar ve alevi çeker.
+  P04  16.24- 17.48  kare  487- 524  w22-24  Uzayda yerçekimi yok,
+  P05  17.88- 19.40  kare  536- 582  w25-29  sıcak hava hiçbir yere gitmiyor.
+  P06  19.79- 20.56  kare  594- 617  w30-31  Alev minik,
+  P07  20.96- 22.34  kare  629- 670  w32-36  mavi bir top gibi yanıyor.
+  P08  22.73- 24.86  kare  682- 746  w37-41  NASA bunu istasyonda deneylerle inceledi.
+  P09  25.52- 28.76  kare  766- 863  w42-50  Hatta bazı alevler görünmez hâle gelip yanmaya devam etti.
+toplam kare (30 fps): 901

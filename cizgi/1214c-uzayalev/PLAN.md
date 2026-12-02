@@ -6,13 +6,13 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Uzay istasyonunda bir kibrit yaktın. | KANCA (kare 0 dolu):  |
-| Alev yukarı gitmiyor. |  |
-| Dünya'da alev uzun ve sarıdır, çünkü sıcak hava hafifleyip yukarı çıkar ve alevi çeker. |  |
-| Uzayda yerçekimi yok, sıcak hava hiçbir yere gitmiyor. |  |
-| Alev minik, mavi bir top gibi yanıyor. |  |
-| NASA bunu istasyonda deneylerle inceledi. |  |
-| Hatta bazı alevler görünmez hâle gelip yanmaya devam etti. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Uzay istasyonunda bir kibrit yaktın. | KANCA: uzay istasyonu modülünde süzülen astronot, elindeki kibritte mavi top şeklinde alev; 'UZAYDA KİBRİT YAKSAN NE OLUR?'; sessizlikte kibrit ucuna yakın plan 'MAVİ BİR TOP!' |
+| Alev yukarı gitmiyor. | Alevin yakın planı 'ALEV YUKARI GİTMİYOR' damgası; ardından şaşkın astronot geniş plan, soru işareti 'NEDEN?' |
+| Dünya'da alev uzun ve sarıdır, çünkü sıcak hava hafifleyip yukarı çıkar ve alevi çeker. | Dünya mutfağı: masada mum, uzun sarı alev, yükselen sıcak hava okları; 'DÜNYA'DA: UZUN, SARI / SICAK HAVA YÜKSELİR' |
+| Uzayda yerçekimi yok, sıcak hava hiçbir yere gitmiyor. | İstasyonda alevin etrafında yönsüz dönen sıcak hava okları; 'YERÇEKİMİ YOK / SICAK HAVA KALIR' |
+| Alev minik, mavi bir top gibi yanıyor. | Mavi alev küresi makro, nabız gibi atar; 'MİNİK MAVİ TOP' |
+| NASA bunu istasyonda deneylerle inceledi. | Deney kutusunun penceresinde mavi alev, iki astronot inceler + 'NASA · FLEX deneyleri' kartı |
+| Hatta bazı alevler görünmez hâle gelip yanmaya devam etti. | Alev görünmez olur, yerinde kesikli halka ve ısı titreşimi; 'GÖRÜNMEZ AMA HÂLÂ YANIYOR'; son 0,7 sn kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Uzayda Kibrit Yaksan Alev Nasıl Olur?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Yerçekimi olmayınca sıcak hava yükselmiyor; alev mavi bir küre gibi yanıyor. NASA bunu istasyonda deneylerle inceledi. Kaynak: NASA FLEX deneyleri (Uluslararası Uzay İstasyonu)
