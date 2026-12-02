@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.78 sn · 50 kelime · 11 parça · Whisper eşleşen 50/50
+  P00   0.08-  2.30  kare    2-  69  w0-4  Hayatının ilk üç yılını hatırlamıyorsun.
+  P01   2.73-  3.76  kare   82- 113  w5-8  Ama o yılları yaşadın.
+  P02   4.10-  4.64  kare  123- 139  w9-9  Yürümeyi,
+  P03   4.91-  6.36  kare  147- 191  w10-12  konuşmayı orada öğrendin.
+  P04   6.69-  8.02  kare  201- 241  w13-16  Peki anılar nereye gitti?
+  P05   8.45- 13.12  kare  253- 394  w17-26  Anıları kalıcı yapan beyin bölgesi hipokampüs o yaşlarda hâlâ gelişiyor.
+  P06  14.19- 18.78  kare  426- 563  w27-36  Yeni sinir hücreleri sürekli eskilerin arasına giriyor ve bağlantıları karıştırıyor.
+  P07  20.72- 21.80  kare  622- 654  w37-40  Bir de dilin yoktu.
+  P08  22.12- 24.16  kare  664- 725  w41-43  Anıları kelimelere bağlayamadın.
+  P09  26.84- 27.86  kare  805- 836  w44-46  O yıllar silinmedi,
+  P10  28.23- 29.48  kare  847- 884  w47-49  belki sadece kilitli.
+toplam kare (30 fps): 924
