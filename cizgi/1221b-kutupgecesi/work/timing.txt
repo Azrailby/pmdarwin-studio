@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.40 sn · 54 kelime · 8 parça · Whisper eşleşen 54/54
+  P00   0.05-  4.62  kare    2- 139  w0-12  Alaska'da öyle bir şehir var ki kışın güneş altmış beş gün hiç doğmuyor.
+  P01   4.98-  5.94  kare  149- 178  w13-14  Adı Utqiağvik.
+  P02   6.30- 10.36  kare  189- 311  w15-25  Kasım sonunda güneş batıyor ve ocak sonuna kadar ufkun altında kalıyor.
+  P03  10.73- 13.26  kare  322- 398  w26-31  Öğlen bile gökyüzü sadece biraz aydınlanıyor.
+  P04  13.67- 14.62  kare  410- 439  w32-33  İnsanlar okula,
+  P05  14.87- 16.24  kare  446- 487  w34-37  işe karanlıkta gidip geliyor.
+  P06  16.75- 19.66  kare  502- 590  w38-44  Pek çoğu ışık lambalarıyla uykusunu düzene sokuyor.
+  P07  20.01- 23.10  kare  600- 693  w45-53  Ve güneş ilk kez doğduğunda bütün şehir dışarı çıkıyor.
+toplam kare (30 fps): 733

@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Alaska'da öyle bir şehir var ki kışın güneş altmış beş gün hiç doğmuyor.",
+  "s": 0.05,
+  "e": 4.62,
+  "w0": 0,
+  "w1": 12
+ },
+ {
+  "text": "Adı Utqiağvik.",
+  "s": 4.98,
+  "e": 5.94,
+  "w0": 13,
+  "w1": 14
+ },
+ {
+  "text": "Kasım sonunda güneş batıyor ve ocak sonuna kadar ufkun altında kalıyor.",
+  "s": 6.3,
+  "e": 10.36,
+  "w0": 15,
+  "w1": 25
+ },
+ {
+  "text": "Öğlen bile gökyüzü sadece biraz aydınlanıyor.",
+  "s": 10.73,
+  "e": 13.26,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "İnsanlar okula,",
+  "s": 13.67,
+  "e": 14.62,
+  "w0": 32,
+  "w1": 33
+ },
+ {
+  "text": "işe karanlıkta gidip geliyor.",
+  "s": 14.87,
+  "e": 16.24,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "Pek çoğu ışık lambalarıyla uykusunu düzene sokuyor.",
+  "s": 16.75,
+  "e": 19.66,
+  "w0": 38,
+  "w1": 44
+ },
+ {
+  "text": "Ve güneş ilk kez doğduğunda bütün şehir dışarı çıkıyor.",
+  "s": 20.01,
+  "e": 23.1,
+  "w0": 45,
+  "w1": 53
+ }
+]
