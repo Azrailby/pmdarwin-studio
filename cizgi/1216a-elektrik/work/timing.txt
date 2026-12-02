@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.50 sn · 51 kelime · 8 parça · Whisper eşleşen 51/51
+  P00   0.11-  2.42  kare    3-  73  w0-5  Elektrik çarptı ve elin kabloya yapıştı.
+  P01   2.76-  4.32  kare   83- 130  w6-9  Bırakmak istiyorsun ama olmuyor.
+  P02   4.70-  7.64  kare  141- 229  w10-16  Çünkü akım kaslarını senin yerine kontrol ediyor.
+  P03   9.30- 12.64  kare  279- 379  w17-22  Elindeki kavrama kasları açma kaslarından güçlü.
+  P04  15.23- 18.94  kare  457- 568  w23-32  Akım hepsini aynı anda kasınca elin kabloyu daha sıkı kavrıyor.
+  P05  19.86- 22.62  kare  596- 679  w33-40  Prizdeki akımın küçük bir kısmı bile buna yetiyor.
+  P06  23.02- 25.44  kare  691- 763  w41-47  Bu yüzden çarpılan birine çıplak elle dokunma.
+  P07  27.67- 29.18  kare  830- 875  w48-50  Önce sigortayı kapat.
+toplam kare (30 fps): 915

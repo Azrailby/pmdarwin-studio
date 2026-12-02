@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Elektrik çarptı ve elin kabloya yapıştı.",
+  "s": 0.11,
+  "e": 2.42,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Bırakmak istiyorsun ama olmuyor.",
+  "s": 2.76,
+  "e": 4.32,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "Çünkü akım kaslarını senin yerine kontrol ediyor.",
+  "s": 4.7,
+  "e": 7.64,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Elindeki kavrama kasları açma kaslarından güçlü.",
+  "s": 9.3,
+  "e": 12.64,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "Akım hepsini aynı anda kasınca elin kabloyu daha sıkı kavrıyor.",
+  "s": 15.23,
+  "e": 18.94,
+  "w0": 23,
+  "w1": 32
+ },
+ {
+  "text": "Prizdeki akımın küçük bir kısmı bile buna yetiyor.",
+  "s": 19.86,
+  "e": 22.62,
+  "w0": 33,
+  "w1": 40
+ },
+ {
+  "text": "Bu yüzden çarpılan birine çıplak elle dokunma.",
+  "s": 23.02,
+  "e": 25.44,
+  "w0": 41,
+  "w1": 47
+ },
+ {
+  "text": "Önce sigortayı kapat.",
+  "s": 27.67,
+  "e": 29.18,
+  "w0": 48,
+  "w1": 50
+ }
+]
