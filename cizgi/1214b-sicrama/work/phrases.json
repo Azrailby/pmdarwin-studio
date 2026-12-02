@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Tam uykuya dalarken bir anda düşüyormuş gibi sıçradın.",
+  "s": 0.04,
+  "e": 2.92,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Yalnız değilsin.",
+  "s": 3.24,
+  "e": 4.22,
+  "w0": 8,
+  "w1": 9
+ },
+ {
+  "text": "İnsanların çoğu bunu yaşıyor.",
+  "s": 4.54,
+  "e": 6.04,
+  "w0": 10,
+  "w1": 13
+ },
+ {
+  "text": "Adı hipnik sıçrama.",
+  "s": 6.37,
+  "e": 7.56,
+  "w0": 14,
+  "w1": 16
+ },
+ {
+  "text": "Uykuya geçerken kasların aniden kasılıyor.",
+  "s": 7.96,
+  "e": 10.54,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "Bazı bilim insanları beynin kasların gevşemesini düşmek sanıp seni uyandırdığını düşünüyor.",
+  "s": 12.9,
+  "e": 18.2,
+  "w0": 22,
+  "w1": 32
+ },
+ {
+  "text": "Ağaçta uyuyan atalarımızdan kalma bir alarm olabilir.",
+  "s": 18.56,
+  "e": 21.7,
+  "w0": 33,
+  "w1": 39
+ },
+ {
+  "text": "Zararsız.",
+  "s": 23.04,
+  "e": 23.62,
+  "w0": 40,
+  "w1": 40
+ },
+ {
+  "text": "Ama stres,",
+  "s": 23.97,
+  "e": 24.64,
+  "w0": 41,
+  "w1": 42
+ },
+ {
+  "text": "yorgunluk ve geç saatte kahve onu sıklaştırıyor.",
+  "s": 24.78,
+  "e": 27.44,
+  "w0": 43,
+  "w1": 49
+ }
+]

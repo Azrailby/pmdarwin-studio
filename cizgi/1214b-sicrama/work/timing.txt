@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.26 sn · 50 kelime · 10 parça · Whisper eşleşen 49/50
+  P00   0.04-  2.92  kare    1-  88  w0-7  Tam uykuya dalarken bir anda düşüyormuş gibi sıçradın.
+  P01   3.24-  4.22  kare   97- 127  w8-9  Yalnız değilsin.
+  P02   4.54-  6.04  kare  136- 181  w10-13  İnsanların çoğu bunu yaşıyor.
+  P03   6.37-  7.56  kare  191- 227  w14-16  Adı hipnik sıçrama.
+  P04   7.96- 10.54  kare  239- 316  w17-21  Uykuya geçerken kasların aniden kasılıyor.
+  P05  12.90- 18.20  kare  387- 546  w22-32  Bazı bilim insanları beynin kasların gevşemesini düşmek sanıp seni uyandırdığını düşünüyor.
+  P06  18.56- 21.70  kare  557- 651  w33-39  Ağaçta uyuyan atalarımızdan kalma bir alarm olabilir.
+  P07  23.04- 23.62  kare  691- 709  w40-40  Zararsız.
+  P08  23.97- 24.64  kare  719- 739  w41-42  Ama stres,
+  P09  24.78- 27.44  kare  743- 823  w43-49  yorgunluk ve geç saatte kahve onu sıklaştırıyor.
+toplam kare (30 fps): 908
