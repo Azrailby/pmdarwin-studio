@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.08 sn · 50 kelime · 10 parça · Whisper eşleşen 50/50
+  P00   0.08-  2.46  kare    2-  74  w0-5  Sekiz milyar insan aynı saniyede zıplıyor.
+  P01   2.83-  4.12  kare   85- 124  w6-9  Dünya yerinden oynar mı?
+  P02   4.54-  4.72  kare  136- 142  w10-10  Hayır.
+  P03   5.16-  5.54  kare  155- 166  w11-11  Dünya,
+  P04   5.93-  9.54  kare  178- 286  w12-18  bütün insanlığın toplam ağırlığından trilyonlarca kat ağır.
+  P05   9.89- 14.64  kare  297- 439  w19-29  Herkes aynı anda zıplasa Dünya bir atomun genişliğinden bile az kıpırdardı.
+  P06  15.71- 16.98  kare  471- 509  w30-33  Bunu ölçecek alet yok.
+  P07  17.38- 18.86  kare  521- 566  w34-38  Ama başka bir sorun çıkardı.
+  P08  19.22- 20.54  kare  577- 616  w39-42  Herkesi aynı yere toplamak.
+  P09  20.97- 23.76  kare  629- 713  w43-49  Sonra sekiz milyar insanın eve dönmeye çalışması.
+toplam kare (30 fps): 753
