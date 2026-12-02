@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.89 sn · 56 kelime · 10 parça · Whisper eşleşen 56/56
+  P00   0.04-  3.06  kare    1-  92  w0-7  Bu videoyu izlerken kalbin otuz kezden fazla attı.
+  P01   3.37-  4.66  kare  101- 140  w8-11  Peki bütün hayatın boyunca?
+  P02   5.04-  7.98  kare  151- 239  w12-17  Kalbin dakikada ortalama yetmiş kez atıyor.
+  P03   8.42-  9.66  kare  253- 290  w18-21  Günde yüz binden fazla.
+  P04  10.13- 12.24  kare  304- 367  w22-27  Bir ömürde yaklaşık üç milyar kez.
+  P05  12.61- 13.38  kare  378- 401  w28-29  Hiç durmadan,
+  P06  13.66- 14.54  kare  410- 436  w30-31  hiç dinlenmeden.
+  P07  17.44- 20.38  kare  523- 611  w32-41  Her gün yaklaşık yedi bin beş yüz litre kan pompalıyor.
+  P08  21.48- 24.10  kare  644- 723  w42-49  Bir ömür boyunca iki yüz milyon litreden fazla.
+  P09  24.57- 26.58  kare  737- 797  w50-55  Hem de yumruğun büyüklüğünde bir kasla.
+toplam kare (30 fps): 837
