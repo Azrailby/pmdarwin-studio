@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.34 sn · 49 kelime · 12 parça · Whisper eşleşen 48/49
+  P00   0.04-  1.58  kare    1-  47  w0-5  Bu gece Ay birden yok olsa,
+  P01   1.86-  2.92  kare   56-  88  w6-9  ilk neyi fark ederdin?
+  P02   4.42-  5.34  kare  133- 160  w10-11  Önce geceler.
+  P03   8.77- 11.50  kare  263- 345  w12-17  Ay ışığı olmadan karanlık zifiri olurdu.
+  P04  11.91- 12.72  kare  357- 382  w18-19  Sonra denizler.
+  P05  13.09- 14.50  kare  393- 435  w20-23  Gelgitlerin çoğunu Ay yapıyor.
+  P06  15.72- 17.68  kare  472- 530  w24-27  Dalgalar ve gelgitler küçülürdü.
+  P07  17.97- 19.94  kare  539- 598  w28-33  Ama asıl sorun binlerce yıl sonra.
+  P08  20.32- 20.54  kare  610- 616  w34-34  Ay,
+  P09  20.54- 22.82  kare  616- 685  w35-40  Dünya'nın eğimini sabit tutan bir çapa.
+  P10  23.19- 24.92  kare  696- 748  w41-44  O olmasa eksenimiz sallanır,
+  P11  25.36- 27.04  kare  761- 811  w45-48  mevsimler ve iklim çıldırırdı.
+toplam kare (30 fps): 851

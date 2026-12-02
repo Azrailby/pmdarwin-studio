@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Bu gece Ay birden yok olsa,",
+  "s": 0.04,
+  "e": 1.58,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "ilk neyi fark ederdin?",
+  "s": 1.86,
+  "e": 2.92,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "Önce geceler.",
+  "s": 4.42,
+  "e": 5.34,
+  "w0": 10,
+  "w1": 11
+ },
+ {
+  "text": "Ay ışığı olmadan karanlık zifiri olurdu.",
+  "s": 8.77,
+  "e": 11.5,
+  "w0": 12,
+  "w1": 17
+ },
+ {
+  "text": "Sonra denizler.",
+  "s": 11.91,
+  "e": 12.72,
+  "w0": 18,
+  "w1": 19
+ },
+ {
+  "text": "Gelgitlerin çoğunu Ay yapıyor.",
+  "s": 13.09,
+  "e": 14.5,
+  "w0": 20,
+  "w1": 23
+ },
+ {
+  "text": "Dalgalar ve gelgitler küçülürdü.",
+  "s": 15.72,
+  "e": 17.68,
+  "w0": 24,
+  "w1": 27
+ },
+ {
+  "text": "Ama asıl sorun binlerce yıl sonra.",
+  "s": 17.97,
+  "e": 19.94,
+  "w0": 28,
+  "w1": 33
+ },
+ {
+  "text": "Ay,",
+  "s": 20.32,
+  "e": 20.54,
+  "w0": 34,
+  "w1": 34
+ },
+ {
+  "text": "Dünya'nın eğimini sabit tutan bir çapa.",
+  "s": 20.54,
+  "e": 22.82,
+  "w0": 35,
+  "w1": 40
+ },
+ {
+  "text": "O olmasa eksenimiz sallanır,",
+  "s": 23.19,
+  "e": 24.92,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "mevsimler ve iklim çıldırırdı.",
+  "s": 25.36,
+  "e": 27.04,
+  "w0": 45,
+  "w1": 48
+ }
+]
