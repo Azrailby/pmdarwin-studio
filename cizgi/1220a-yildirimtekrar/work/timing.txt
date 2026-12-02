@@ -1,0 +1,9 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.66 sn · 56 kelime · 7 parça · Whisper eşleşen 56/56
+  P00   0.04-  2.62  kare    1-  79  w0-6  Yıldırım aynı yere iki kez düşmez derler.
+  P01   3.38-  5.22  kare  101- 157  w7-11  Empire State binası buna gülüyor.
+  P02   5.58-  8.82  kare  167- 265  w12-20  O binaya her yıl ortalama yirmi kez yıldırım çarpıyor.
+  P03   9.22- 11.32  kare  277- 340  w21-26  Bazen tek bir fırtınada birkaç kez.
+  P04  11.68- 14.38  kare  350- 431  w27-35  Çünkü yıldırım en yüksek ve en sivri noktayı arıyor.
+  P05  14.80- 18.98  kare  444- 569  w36-44  Bir yer bir kez seçildiyse büyük ihtimalle yine seçilecek.
+  P06  19.91- 24.32  kare  597- 730  w45-55  Yani fırtınada daha önce yıldırım düşmüş bir ağacın altı güvenli değil.
+toplam kare (30 fps): 770

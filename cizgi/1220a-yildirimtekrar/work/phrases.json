@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Yıldırım aynı yere iki kez düşmez derler.",
+  "s": 0.04,
+  "e": 2.62,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Empire State binası buna gülüyor.",
+  "s": 3.38,
+  "e": 5.22,
+  "w0": 7,
+  "w1": 11
+ },
+ {
+  "text": "O binaya her yıl ortalama yirmi kez yıldırım çarpıyor.",
+  "s": 5.58,
+  "e": 8.82,
+  "w0": 12,
+  "w1": 20
+ },
+ {
+  "text": "Bazen tek bir fırtınada birkaç kez.",
+  "s": 9.22,
+  "e": 11.32,
+  "w0": 21,
+  "w1": 26
+ },
+ {
+  "text": "Çünkü yıldırım en yüksek ve en sivri noktayı arıyor.",
+  "s": 11.68,
+  "e": 14.38,
+  "w0": 27,
+  "w1": 35
+ },
+ {
+  "text": "Bir yer bir kez seçildiyse büyük ihtimalle yine seçilecek.",
+  "s": 14.8,
+  "e": 18.98,
+  "w0": 36,
+  "w1": 44
+ },
+ {
+  "text": "Yani fırtınada daha önce yıldırım düşmüş bir ağacın altı güvenli değil.",
+  "s": 19.91,
+  "e": 24.32,
+  "w0": 45,
+  "w1": 55
+ }
+]
