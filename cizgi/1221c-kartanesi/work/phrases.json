@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Avucuna düşen her kar tanesinin altı kolu var.",
+  "s": 0.04,
+  "e": 2.64,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Neden beş ya da yedi değil?",
+  "s": 2.98,
+  "e": 4.32,
+  "w0": 8,
+  "w1": 13
+ },
+ {
+  "text": "Su molekülleri donarken birbirine belli açılarla bağlanıyor ve altıgen bir örgü oluşturuyor.",
+  "s": 4.79,
+  "e": 10.7,
+  "w0": 14,
+  "w1": 25
+ },
+ {
+  "text": "Kar tanesi bu altıgeni büyüterek oluşuyor.",
+  "s": 11.01,
+  "e": 13.44,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "Altı kol da aynı havadan geçtiği için birbirinin kopyası gibi.",
+  "s": 13.79,
+  "e": 17.38,
+  "w0": 32,
+  "w1": 41
+ },
+ {
+  "text": "Ama her tane farklı bir yoldan düştüğü için iki kar tanesi neredeyse hiç aynı olmuyor.",
+  "s": 17.76,
+  "e": 22.48,
+  "w0": 42,
+  "w1": 56
+ }
+]

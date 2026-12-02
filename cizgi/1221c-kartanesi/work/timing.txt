@@ -1,0 +1,8 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.87 sn · 57 kelime · 6 parça · Whisper eşleşen 57/57
+  P00   0.04-  2.64  kare    1-  79  w0-7  Avucuna düşen her kar tanesinin altı kolu var.
+  P01   2.98-  4.32  kare   89- 130  w8-13  Neden beş ya da yedi değil?
+  P02   4.79- 10.70  kare  144- 321  w14-25  Su molekülleri donarken birbirine belli açılarla bağlanıyor ve altıgen bir örgü oluşturuyor.
+  P03  11.01- 13.44  kare  330- 403  w26-31  Kar tanesi bu altıgeni büyüterek oluşuyor.
+  P04  13.79- 17.38  kare  414- 521  w32-41  Altı kol da aynı havadan geçtiği için birbirinin kopyası gibi.
+  P05  17.76- 22.48  kare  533- 674  w42-56  Ama her tane farklı bir yoldan düştüğü için iki kar tanesi neredeyse hiç aynı olmuyor.
+toplam kare (30 fps): 717
