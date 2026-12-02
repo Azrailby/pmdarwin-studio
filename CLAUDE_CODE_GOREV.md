@@ -49,6 +49,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - E.cyl merkezden konumlanır: uzun halat/kablo için position.y = taban + uzunluk/2, yoksa kabinin içinden geçer (1209a-asansor).
 - Karakter kartı `roll` ile merkez etrafında döner; sırtüstü yatırırken x/y'yi telafi et, yoksa kadrajdan/zeminden kaybolur (1208a-bataklik).
 - Bazı Aralık seslerinde cümle arasında 3–6 sn sessizlik var (1208a, 1208c); o çekimi alt vuruşlara böl (yakın plan/ikinci açı) ki görüntü donmasın.
+- Döngü dönüşünde `hookScene(f - (END - 1))` negatif kare verir; `(x % 1)` negatif olur → dizi indeksi patlar. Pozitif mod kullan: `((x % 1) + 1) % 1` (1211a).
 - Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
 
 ## Sıra (yayın tarihine göre)
@@ -141,6 +142,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1210a-kopekbaligi: hazır (02.12 01:06)
 - 1210b-boyuzar: hazır (02.12 01:12)
 - 1210c-okyanusdibi: hazır (02.12 01:27)
+- 1211a-yildirimaraba: hazır (02.12 05:35)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

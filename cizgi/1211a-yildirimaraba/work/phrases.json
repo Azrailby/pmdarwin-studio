@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Fırtınada arabadasın ve yıldırım tam üstüne düşüyor.",
+  "s": 0.11,
+  "e": 3.02,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Güvende misin?",
+  "s": 3.37,
+  "e": 4.06,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Evet,",
+  "s": 6.3,
+  "e": 6.46,
+  "w0": 9,
+  "w1": 9
+ },
+ {
+  "text": "ama sandığın sebepten değil.",
+  "s": 6.68,
+  "e": 8.04,
+  "w0": 10,
+  "w1": 13
+ },
+ {
+  "text": "Herkes lastikler koruyor sanıyor.",
+  "s": 11.76,
+  "e": 13.48,
+  "w0": 14,
+  "w1": 17
+ },
+ {
+  "text": "Oysa yıldırım kilometrelerce havayı aşıp geliyor.",
+  "s": 13.84,
+  "e": 16.46,
+  "w0": 18,
+  "w1": 23
+ },
+ {
+  "text": "Birkaç santim lastik onu durduramaz.",
+  "s": 16.91,
+  "e": 19.16,
+  "w0": 24,
+  "w1": 28
+ },
+ {
+  "text": "Seni koruyan şey arabanın metal gövdesi.",
+  "s": 21.64,
+  "e": 23.88,
+  "w0": 29,
+  "w1": 34
+ },
+ {
+  "text": "Elektrik metalin dış yüzeyinden akıp yere geçiyor.",
+  "s": 24.2,
+  "e": 26.84,
+  "w0": 35,
+  "w1": 41
+ },
+ {
+  "text": "Bu yüzden üstü açık araçlar ve motosikletler güvenli değil.",
+  "s": 27.21,
+  "e": 30.03,
+  "w0": 42,
+  "w1": 50
+ }
+]

@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.79 sn · 51 kelime · 10 parça · Whisper eşleşen 51/51
+  P00   0.11-  3.02  kare    3-  91  w0-6  Fırtınada arabadasın ve yıldırım tam üstüne düşüyor.
+  P01   3.37-  4.06  kare  101- 122  w7-8  Güvende misin?
+  P02   6.30-  6.46  kare  189- 194  w9-9  Evet,
+  P03   6.68-  8.04  kare  200- 241  w10-13  ama sandığın sebepten değil.
+  P04  11.76- 13.48  kare  353- 404  w14-17  Herkes lastikler koruyor sanıyor.
+  P05  13.84- 16.46  kare  415- 494  w18-23  Oysa yıldırım kilometrelerce havayı aşıp geliyor.
+  P06  16.91- 19.16  kare  507- 575  w24-28  Birkaç santim lastik onu durduramaz.
+  P07  21.64- 23.88  kare  649- 716  w29-34  Seni koruyan şey arabanın metal gövdesi.
+  P08  24.20- 26.84  kare  726- 805  w35-41  Elektrik metalin dış yüzeyinden akıp yere geçiyor.
+  P09  27.21- 30.03  kare  816- 901  w42-50  Bu yüzden üstü açık araçlar ve motosikletler güvenli değil.
+toplam kare (30 fps): 954
