@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Milattan sonra yetmiş dokuz,",
+  "s": 0.05,
+  "e": 1.98,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Pompeii.",
+  "s": 2.34,
+  "e": 2.86,
+  "w0": 4,
+  "w1": 4
+ },
+ {
+  "text": "Öğle vakti dağdan dev bir bulut yükseliyor.",
+  "s": 3.17,
+  "e": 5.6,
+  "w0": 5,
+  "w1": 11
+ },
+ {
+  "text": "Vezüv patladı.",
+  "s": 5.95,
+  "e": 6.72,
+  "w0": 12,
+  "w1": 13
+ },
+ {
+  "text": "Saatlerce şehrin üstüne taş ve kül yağdı.",
+  "s": 7.12,
+  "e": 9.72,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "Damlar çöktü ama insanların çoğu kaçmaya vakit buldu.",
+  "s": 10.08,
+  "e": 13.28,
+  "w0": 21,
+  "w1": 28
+ },
+ {
+  "text": "Kalanlar evlerine sığındı.",
+  "s": 13.64,
+  "e": 15.22,
+  "w0": 29,
+  "w1": 31
+ },
+ {
+  "text": "Asıl ölüm ertesi sabah geldi.",
+  "s": 15.52,
+  "e": 17.2,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Yüzlerce derecelik gaz ve kül bulutu dakikalar içinde şehri yuttu.",
+  "s": 17.61,
+  "e": 20.92,
+  "w0": 37,
+  "w1": 46
+ },
+ {
+  "text": "Kaçmak için saatler vardı.",
+  "s": 21.27,
+  "e": 22.92,
+  "w0": 47,
+  "w1": 50
+ },
+ {
+  "text": "Kalmak hataydı.",
+  "s": 23.35,
+  "e": 24.24,
+  "w0": 51,
+  "w1": 52
+ }
+]

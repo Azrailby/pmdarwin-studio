@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.17 sn · 53 kelime · 11 parça · Whisper eşleşen 53/53
+  P00   0.05-  1.98  kare    2-  59  w0-3  Milattan sonra yetmiş dokuz,
+  P01   2.34-  2.86  kare   70-  86  w4-4  Pompeii.
+  P02   3.17-  5.60  kare   95- 168  w5-11  Öğle vakti dağdan dev bir bulut yükseliyor.
+  P03   5.95-  6.72  kare  178- 202  w12-13  Vezüv patladı.
+  P04   7.12-  9.72  kare  214- 292  w14-20  Saatlerce şehrin üstüne taş ve kül yağdı.
+  P05  10.08- 13.28  kare  302- 398  w21-28  Damlar çöktü ama insanların çoğu kaçmaya vakit buldu.
+  P06  13.64- 15.22  kare  409- 457  w29-31  Kalanlar evlerine sığındı.
+  P07  15.52- 17.20  kare  466- 516  w32-36  Asıl ölüm ertesi sabah geldi.
+  P08  17.61- 20.92  kare  528- 628  w37-46  Yüzlerce derecelik gaz ve kül bulutu dakikalar içinde şehri yuttu.
+  P09  21.27- 22.92  kare  638- 688  w47-50  Kaçmak için saatler vardı.
+  P10  23.35- 24.24  kare  700- 727  w51-52  Kalmak hataydı.
+toplam kare (30 fps): 846
