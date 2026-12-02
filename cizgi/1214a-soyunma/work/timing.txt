@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.64 sn · 48 kelime · 9 parça · Whisper eşleşen 48/48
+  P00   0.05-  3.16  kare    2-  95  w0-5  Donarak ölmek üzere olanlar kıyafetlerini çıkarıyor.
+  P01   3.50-  4.12  kare  105- 124  w6-6  Mantıksız,
+  P02   4.24-  4.52  kare  127- 136  w7-8  değil mi?
+  P03   4.86-  6.34  kare  146- 190  w9-13  Ama bu çok sık görülüyor.
+  P04   6.76- 10.42  kare  203- 313  w14-22  Vücut ısısı iyice düşünce damarlar sıcaklığı korumak için kasılıyor.
+  P05  10.79- 13.80  kare  324- 414  w23-29  Sonunda kaslar yoruluyor ve damarlar birden gevşiyor.
+  P06  14.21- 15.66  kare  426- 470  w30-34  Sıcak kan deriye hücum ediyor.
+  P07  16.15- 19.02  kare  484- 571  w35-41  Kişi aslında donarken yandığını hissediyor ve soyunuyor.
+  P08  19.43- 22.28  kare  583- 668  w42-47  Kurtarıcılar bu yüzden bulunan kıyafetlere aldanmıyor.
+toplam kare (30 fps): 710
