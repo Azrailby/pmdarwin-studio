@@ -168,6 +168,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1217c-zipla: hazır (02.12 10:56)
 - 1218a-bebeklik: hazır (02.12 10:59)
 - 1218b-idrar: hazır (02.12 11:01)
+- 1218c-kamci: hazır (02.12 11:05)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

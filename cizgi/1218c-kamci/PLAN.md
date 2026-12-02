@@ -6,13 +6,13 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Kamçı şakladığında duyduğun ses, aslında küçük bir ses patlaması. | KANCA (kare 0 dolu):  |
-| Kamçı tutulduğu yerden ucuna doğru inceliyor. |  |
-| Hareket ilerledikçe aynı enerji daha küçük bir parçaya sıkışıyor ve hızlanıyor. |  |
-| Sonunda uç, ses hızını geçiyor. |  |
-| Saatte bin iki yüz kilometreden fazla. |  |
-| İşte o şak sesi, uçağın ses duvarını aşmasının minik bir kopyası. |  |
-| Hem de binlerce yıl öncesinden. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Kamçı şakladığında duyduğun ses, aslında küçük bir ses patlaması. | KANCA: çiftlikte Bora kamçıyı havada şaklatıyor, ilmek uca koşuyor, 'ŞAK!' patlaması + şok halkası (45 karelik döngü); 'KAMÇI ŞAKLAYINCA ASLINDA NE OLUR?' + 'KÜÇÜK BİR SES PATLAMASI' |
+| Kamçı tutulduğu yerden ucuna doğru inceliyor. | Düz yatan kamçı boyunca kamera kalın saptan ince uca kayar; 'SAPTAN UCA KALIN → İNCE' |
+| Hareket ilerledikçe aynı enerji daha küçük bir parçaya sıkışıyor ve hızlanıyor. | İlmek kamçı boyunca ilerler, sarı enerji topu küçülür ve hızlanır, hız çizgileri; 'AYNI ENERJİ DAHA KÜÇÜK PARÇAYA' + 'HIZLANIR!' damgası |
+| Sonunda uç, ses hızını geçiyor. | Kamçı ucu açılır, hız göstergesi SES HIZI çizgisini geçer, şok halkası; 'SONUNDA UÇ SES HIZINI GEÇER' |
+| Saatte bin iki yüz kilometreden fazla. | Uçta tekrar eden ŞAK patlamaları ve halkalar; 'SAATTE 1.200+ KM' |
+| İşte o şak sesi, uçağın ses duvarını aşmasının minik bir kopyası. | Gökyüzünde ses duvarını aşan jet ve buhar konisi, ardından kamçı ucu yakın plan; 'ŞAK SESİ = UÇAĞIN SES DUVARI / MİNİK BİR KOPYASI' |
+| Hem de binlerce yıl öncesinden. | Sepya tonda eski bir çoban kamçı şaklatıyor, 'İNSANIN İLK SES-ÜSTÜ HAREKETİ' kartı; 'HEM DE BİNLERCE YIL ÖNCESİNDEN'; son 0,7 sn kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Kamçı Şaklayınca Aslında Ne Olur?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Kamçının ucu ses hızını aşıyor ve küçük bir ses patlaması (sonik patlama) yapıyor; insanın yaptığı ilk ses-üstü hareketlerden biri. Kaynak: Goriely & McMillen 2002, Physical Review Letters

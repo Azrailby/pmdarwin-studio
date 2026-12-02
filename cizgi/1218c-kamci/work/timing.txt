@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.67 sn · 53 kelime · 10 parça · Whisper eşleşen 53/53
+  P00   0.05-  1.74  kare    2-  52  w0-3  Kamçı şakladığında duyduğun ses,
+  P01   2.03-  3.60  kare   61- 108  w4-8  aslında küçük bir ses patlaması.
+  P02   3.95-  6.46  kare  118- 194  w9-14  Kamçı tutulduğu yerden ucuna doğru inceliyor.
+  P03   6.81- 11.00  kare  204- 330  w15-25  Hareket ilerledikçe aynı enerji daha küçük bir parçaya sıkışıyor ve hızlanıyor.
+  P04  12.40- 13.12  kare  372- 394  w26-27  Sonunda uç,
+  P05  13.44- 14.44  kare  403- 433  w28-30  ses hızını geçiyor.
+  P06  14.85- 17.16  kare  446- 515  w31-36  Saatte bin iki yüz kilometreden fazla.
+  P07  17.85- 18.80  kare  536- 564  w37-40  İşte o şak sesi,
+  P08  19.34- 22.16  kare  580- 665  w41-47  uçağın ses duvarını aşmasının minik bir kopyası.
+  P09  22.57- 24.34  kare  677- 730  w48-52  Hem de binlerce yıl öncesinden.
+toplam kare (30 fps): 770
