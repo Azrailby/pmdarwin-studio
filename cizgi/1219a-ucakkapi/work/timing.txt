@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.87 sn · 50 kelime · 8 parça · Whisper eşleşen 48/50
+  P00   0.04-  3.53  kare    1- 106  w0-6  On kilometre yükseklikte uçak kapısının koluna uzandın.
+  P01   3.78-  4.52  kare  113- 136  w7-8  Açabilir misin?
+  P02   5.02-  5.20  kare  151- 156  w9-9  Hayır.
+  P03   5.71-  8.66  kare  171- 260  w10-16  Uçağın içindeki hava dışarıdan çok daha basınçlı.
+  P04   9.53- 12.64  kare  286- 379  w17-23  Bu basınç kapıyı tonlarca kuvvetle çerçeveye bastırıyor.
+  P05  13.01- 16.98  kare  390- 509  w24-32  Üstelik yolcu kapıları önce içeri doğru açılacak şekilde yapılıyor.
+  P06  17.39- 20.06  kare  522- 602  w33-39  Dünyanın en güçlü insanı bile yerinden oynatamaz.
+  P07  20.44- 24.48  kare  613- 734  w40-49  Ama uçak yere indiğinde basınç eşitleniyor ve kapı kolayca açılıyor.
+toplam kare (30 fps): 777

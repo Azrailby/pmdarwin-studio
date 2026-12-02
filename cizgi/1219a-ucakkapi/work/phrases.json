@@ -1,0 +1,58 @@
+[
+ {
+  "text": "On kilometre yükseklikte uçak kapısının koluna uzandın.",
+  "s": 0.04,
+  "e": 3.533,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Açabilir misin?",
+  "s": 3.78,
+  "e": 4.52,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Hayır.",
+  "s": 5.02,
+  "e": 5.2,
+  "w0": 9,
+  "w1": 9
+ },
+ {
+  "text": "Uçağın içindeki hava dışarıdan çok daha basınçlı.",
+  "s": 5.71,
+  "e": 8.66,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Bu basınç kapıyı tonlarca kuvvetle çerçeveye bastırıyor.",
+  "s": 9.53,
+  "e": 12.64,
+  "w0": 17,
+  "w1": 23
+ },
+ {
+  "text": "Üstelik yolcu kapıları önce içeri doğru açılacak şekilde yapılıyor.",
+  "s": 13.01,
+  "e": 16.98,
+  "w0": 24,
+  "w1": 32
+ },
+ {
+  "text": "Dünyanın en güçlü insanı bile yerinden oynatamaz.",
+  "s": 17.39,
+  "e": 20.06,
+  "w0": 33,
+  "w1": 39
+ },
+ {
+  "text": "Ama uçak yere indiğinde basınç eşitleniyor ve kapı kolayca açılıyor.",
+  "s": 20.44,
+  "e": 24.48,
+  "w0": 40,
+  "w1": 49
+ }
+]
