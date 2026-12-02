@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.35 sn · 55 kelime · 11 parça · Whisper eşleşen 54/55
+  P00   0.05-  1.02  kare    2-  31  w0-2  Bir savaş başladı.
+  P01   1.34-  2.68  kare   40-  80  w3-5  Çayın soğumadan bitti.
+  P02   3.93-  5.32  kare  118- 160  w6-10  Bin sekiz yüz doksan altı,
+  P03   5.56-  6.16  kare  167- 185  w11-11  Zanzibar.
+  P04   6.57-  9.78  kare  197- 293  w12-19  Sultan öldü ve yerine İngiltere'nin istemediği biri geçti.
+  P05  10.13- 12.18  kare  304- 365  w20-24  İngiltere bir saatlik süre verdi.
+  P06  12.60- 15.20  kare  378- 456  w25-31  Süre doldu ve gemiler saraya ateş açtı.
+  P07  15.64- 17.02  kare  469- 511  w32-35  Sarayın bir kısmı çöktü.
+  P08  19.74- 23.40  kare  592- 702  w36-45  Yaklaşık kırk dakika sonra saraydaki bayrak indirildi ve savaş bitti.
+  P09  23.78- 25.12  kare  713- 754  w46-49  Tarihin en kısa savaşı.
+  P10  25.42- 27.00  kare  763- 810  w50-54  Bir film kadar bile sürmedi.
+toplam kare (30 fps): 851
