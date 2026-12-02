@@ -1,0 +1,9 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.16 sn · 50 kelime · 7 parça · Whisper eşleşen 50/50
+  P00   0.04-  3.92  kare    1- 118  w0-11  Nehre girdin ve suyun içinde sekiz yüz altmış voltluk bir balık var.
+  P01   4.30-  6.00  kare  129- 180  w12-16  Bu bir elektrikli yılan balığı.
+  P02   6.37-  8.92  kare  191- 268  w17-22  Bir prizdeki elektriğin birkaç katını üretebiliyor.
+  P03   9.40- 12.78  kare  282- 383  w23-30  Vücudundaki binlerce özel hücre küçük piller gibi sıralanıyor.
+  P04  13.18- 14.82  kare  395- 445  w31-34  Avını uzaktan felç ediyor.
+  P05  15.39- 16.30  kare  462- 489  w35-37  Daha da tuhafı,
+  P06  16.44- 21.76  kare  493- 653  w38-49  tehdit edilince sudan sıçrıyor ve çenesini doğrudan saldırgana dayayıp elektriği vücuduna veriyor.
+toplam kare (30 fps): 695

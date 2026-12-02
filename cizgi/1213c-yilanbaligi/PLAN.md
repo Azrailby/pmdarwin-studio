@@ -6,12 +6,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Nehre girdin ve suyun içinde sekiz yüz altmış voltluk bir balık var. | KANCA (kare 0 dolu):  |
-| Bu bir elektrikli yılan balığı. |  |
-| Bir prizdeki elektriğin birkaç katını üretebiliyor. |  |
-| Vücudundaki binlerce özel hücre küçük piller gibi sıralanıyor. |  |
-| Avını uzaktan felç ediyor. |  |
-| Daha da tuhafı, tehdit edilince sudan sıçrıyor ve çenesini doğrudan saldırgana dayayıp elektriği vücuduna veriyor. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Nehre girdin ve suyun içinde sekiz yüz altmış voltluk bir balık var. | KANCA: bulanık nehirde korkmuş kaşif, yüzeyde parlayan yılan balığı ve elektrik arkları; 'NEHİRDE 860 VOLTLUK BALIK!' |
+| Bu bir elektrikli yılan balığı. | Su altı: segmentli yılan balığı yüzer, hücreleri yanıp söner + 'Electrophorus voltai' kartı; 'ELEKTRİKLİ YILAN BALIĞI' |
+| Bir prizdeki elektriğin birkaç katını üretebiliyor. | Volt çubukları: PRİZ ~230 V vs YILAN BALIĞI 860 V; 'PRİZİN BİRKAÇ KATI' |
+| Vücudundaki binlerce özel hücre küçük piller gibi sıralanıyor. | Yakın plan: gövdede pil gibi sıralı sarı hücreler; 'BİNLERCE HÜCRE' |
+| Avını uzaktan felç ediyor. | Balıklar uzaktan çarpılıp donar, arklar; 'AVINI UZAKTAN FELÇ EDER' |
+| Daha da tuhafı, tehdit edilince sudan sıçrıyor ve çenesini doğrudan saldırgana dayayıp elektriği vücuduna veriyor. | Timsah yaklaşır, yılan balığı sudan sıçrar, çenesini dayar, kıvılcım patlaması + 'Tehdit edilince' kartı; 'ÇENESİYLE ŞOK!'; son 0,7 sn kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Elektrikli Yılan Balığı Seni Çarpabilir mi?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Electrophorus voltai 860 volta kadar elektrik üretebiliyor; tehdit edilince sudan sıçrayıp elektriği doğrudan saldırgana veriyor. Kaynak: de Santana ve ark. 2019, Nature Communications; Catania 2016, PNAS

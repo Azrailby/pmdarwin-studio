@@ -149,6 +149,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1212c-kahve: hazır (02.12 05:45)
 - 1213a-bogulma: hazır (02.12 05:47)
 - 1213b-parmak: hazır (02.12 05:49)
+- 1213c-yilanbaligi: hazır (02.12 05:50)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
