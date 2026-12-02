@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.82 sn · 51 kelime · 9 parça · Whisper eşleşen 50/51
+  P00   0.04-  1.68  kare    1-  50  w0-2  Banyoda parmakların buruşuyor.
+  P01   1.97-  2.74  kare   59-  82  w3-5  Bu sudan değil,
+  P02   3.05-  3.48  kare   92- 104  w6-6  beyninden.
+  P03   3.87-  7.64  kare  116- 229  w7-15  Uzun süre buruşmanın derinin su emip şişmesinden olduğu sanıldı.
+  P04   8.04- 10.66  kare  241- 320  w16-20  Ama sinirleri kesilmiş parmaklar buruşmuyor.
+  P05  11.06- 13.22  kare  332- 397  w21-27  Demek ki bu bir sinir sistemi tepkisi.
+  P06  13.57- 17.80  kare  407- 534  w28-37  Bilim insanları buruşuk parmakların ıslak nesneleri daha iyi kavradığını buldu.
+  P07  19.21- 20.94  kare  576- 628  w38-41  Tıpkı lastikteki oluklar gibi.
+  P08  21.35- 25.44  kare  640- 763  w42-50  Yani vücudun ıslak ortam için parmaklarına otomatik tırtıl takıyor.
+toplam kare (30 fps): 805

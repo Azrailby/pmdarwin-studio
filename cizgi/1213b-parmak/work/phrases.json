@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Banyoda parmakların buruşuyor.",
+  "s": 0.04,
+  "e": 1.68,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Bu sudan değil,",
+  "s": 1.97,
+  "e": 2.74,
+  "w0": 3,
+  "w1": 5
+ },
+ {
+  "text": "beyninden.",
+  "s": 3.05,
+  "e": 3.48,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "Uzun süre buruşmanın derinin su emip şişmesinden olduğu sanıldı.",
+  "s": 3.87,
+  "e": 7.64,
+  "w0": 7,
+  "w1": 15
+ },
+ {
+  "text": "Ama sinirleri kesilmiş parmaklar buruşmuyor.",
+  "s": 8.04,
+  "e": 10.66,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "Demek ki bu bir sinir sistemi tepkisi.",
+  "s": 11.06,
+  "e": 13.22,
+  "w0": 21,
+  "w1": 27
+ },
+ {
+  "text": "Bilim insanları buruşuk parmakların ıslak nesneleri daha iyi kavradığını buldu.",
+  "s": 13.57,
+  "e": 17.8,
+  "w0": 28,
+  "w1": 37
+ },
+ {
+  "text": "Tıpkı lastikteki oluklar gibi.",
+  "s": 19.21,
+  "e": 20.94,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Yani vücudun ıslak ortam için parmaklarına otomatik tırtıl takıyor.",
+  "s": 21.35,
+  "e": 25.44,
+  "w0": 42,
+  "w1": 50
+ }
+]
