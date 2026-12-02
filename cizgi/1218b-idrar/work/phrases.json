@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Çölde mahsur kaldın ve hiç suyun yok.",
+  "s": 0.05,
+  "e": 2.3,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Filmlerdeki o çözümü dener misin?",
+  "s": 2.74,
+  "e": 4.56,
+  "w0": 7,
+  "w1": 11
+ },
+ {
+  "text": "Kendi idrarını içmek.",
+  "s": 5.04,
+  "e": 6.34,
+  "w0": 12,
+  "w1": 14
+ },
+ {
+  "text": "Yapma.",
+  "s": 6.73,
+  "e": 7.14,
+  "w0": 15,
+  "w1": 15
+ },
+ {
+  "text": "İdrar vücudun atmak istediği tuzları ve atıkları taşıyor.",
+  "s": 7.48,
+  "e": 10.64,
+  "w0": 16,
+  "w1": 23
+ },
+ {
+  "text": "Onu geri içtiğinde böbreklerin o tuzları atmak için daha da fazla su harcıyor.",
+  "s": 11.04,
+  "e": 15.16,
+  "w0": 24,
+  "w1": 36
+ },
+ {
+  "text": "Her yudumda daha çabuk susuz kalırsın.",
+  "s": 15.59,
+  "e": 17.64,
+  "w0": 37,
+  "w1": 42
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 17.98,
+  "e": 18.62,
+  "w0": 43,
+  "w1": 43
+ },
+ {
+  "text": "gölgede kal,",
+  "s": 18.81,
+  "e": 19.54,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "gündüz hareket etme ve terini koru.",
+  "s": 20.1,
+  "e": 21.92,
+  "w0": 46,
+  "w1": 51
+ }
+]

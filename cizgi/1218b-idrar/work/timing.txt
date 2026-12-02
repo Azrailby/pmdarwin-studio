@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.18 sn · 52 kelime · 10 parça · Whisper eşleşen 52/52
+  P00   0.05-  2.30  kare    2-  69  w0-6  Çölde mahsur kaldın ve hiç suyun yok.
+  P01   2.74-  4.56  kare   82- 137  w7-11  Filmlerdeki o çözümü dener misin?
+  P02   5.04-  6.34  kare  151- 190  w12-14  Kendi idrarını içmek.
+  P03   6.73-  7.14  kare  202- 214  w15-15  Yapma.
+  P04   7.48- 10.64  kare  224- 319  w16-23  İdrar vücudun atmak istediği tuzları ve atıkları taşıyor.
+  P05  11.04- 15.16  kare  331- 455  w24-36  Onu geri içtiğinde böbreklerin o tuzları atmak için daha da fazla su harcıyor.
+  P06  15.59- 17.64  kare  468- 529  w37-42  Her yudumda daha çabuk susuz kalırsın.
+  P07  17.98- 18.62  kare  539- 559  w43-43  Doğrusu:
+  P08  18.81- 19.54  kare  564- 586  w44-45  gölgede kal,
+  P09  20.10- 21.92  kare  603- 658  w46-51  gündüz hareket etme ve terini koru.
+toplam kare (30 fps): 696
