@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Soğanı kesiyorsun ve gözlerin yanmaya başlıyor.",
+  "s": 0.13,
+  "e": 2.68,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Neden?",
+  "s": 3.0,
+  "e": 3.22,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "Soğan kendini korumak için kimyasal bir tuzak kuruyor.",
+  "s": 3.83,
+  "e": 6.56,
+  "w0": 7,
+  "w1": 14
+ },
+ {
+  "text": "Bıçak hücreleri parçaladığında içlerindeki maddeler karışıyor ve havaya uçucu bir gaz çıkıyor.",
+  "s": 6.9,
+  "e": 12.04,
+  "w0": 15,
+  "w1": 26
+ },
+ {
+  "text": "Bu gaz gözündeki suyla birleşince yakıcı bir maddeye dönüşüyor.",
+  "s": 12.36,
+  "e": 16.3,
+  "w0": 27,
+  "w1": 35
+ },
+ {
+  "text": "Gözün onu yıkamak için ağlıyor.",
+  "s": 16.6,
+  "e": 18.52,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "İpucu:",
+  "s": 18.87,
+  "e": 19.38,
+  "w0": 41,
+  "w1": 41
+ },
+ {
+  "text": "Soğanı buzdolabında soğutursan daha az gaz çıkar.",
+  "s": 19.86,
+  "e": 22.76,
+  "w0": 42,
+  "w1": 48
+ }
+]

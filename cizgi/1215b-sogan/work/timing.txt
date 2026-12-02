@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.10 sn · 49 kelime · 8 parça · Whisper eşleşen 49/49
+  P00   0.13-  2.68  kare    4-  80  w0-5  Soğanı kesiyorsun ve gözlerin yanmaya başlıyor.
+  P01   3.00-  3.22  kare   90-  97  w6-6  Neden?
+  P02   3.83-  6.56  kare  115- 197  w7-14  Soğan kendini korumak için kimyasal bir tuzak kuruyor.
+  P03   6.90- 12.04  kare  207- 361  w15-26  Bıçak hücreleri parçaladığında içlerindeki maddeler karışıyor ve havaya uçucu bir gaz çıkıyor.
+  P04  12.36- 16.30  kare  371- 489  w27-35  Bu gaz gözündeki suyla birleşince yakıcı bir maddeye dönüşüyor.
+  P05  16.60- 18.52  kare  498- 556  w36-40  Gözün onu yıkamak için ağlıyor.
+  P06  18.87- 19.38  kare  566- 581  w41-41  İpucu:
+  P07  19.86- 22.76  kare  596- 683  w42-48  Soğanı buzdolabında soğutursan daha az gaz çıkar.
+toplam kare (30 fps): 723

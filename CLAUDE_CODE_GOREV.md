@@ -50,6 +50,9 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Karakter kartı `roll` ile merkez etrafında döner; sırtüstü yatırırken x/y'yi telafi et, yoksa kadrajdan/zeminden kaybolur (1208a-bataklik).
 - Bazı Aralık seslerinde cümle arasında 3–6 sn sessizlik var (1208a, 1208c); o çekimi alt vuruşlara böl (yakın plan/ikinci açı) ki görüntü donmasın.
 - Döngü dönüşünde `hookScene(f - (END - 1))` negatif kare verir; `(x % 1)` negatif olur → dizi indeksi patlar. Pozitif mod kullan: `((x % 1) + 1) % 1` (1211a).
+- TTS bazen bir cümlenin arkasına 20–30 sn anlamsız ses ekliyor (1211c: ses 56 sn, P01→P02 arası 31 sn) → timing.txt'de parçalar arası >5 sn boşluk varsa ses_uret.py'yi o proje için yeniden çalıştır.
+- Whisper hizalaması ffmpeg ister; PATH'te yoksa zamanla sessizce atlanır ("Whisper hizalama" satırı çıkmaz). Çözüm: `imageio_ffmpeg/binaries/ffmpeg-*.exe`'yi geçici bir klasöre `ffmpeg.exe` adıyla kopyala, PATH'in başına ekle, `zamanla.py`'yi tekrar çalıştır.
+- Yatan karakter kartı yastık/battaniye kutusunun ARKASINDA kalırsa yüz kaybolur; kartı yastığın ön yüzünün önüne (z + ~0,45) koy, battaniye ön yüzü yine önünde kalsın (1214b).
 - Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
 
 ## Sıra (yayın tarihine göre)
@@ -154,6 +157,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1214b-sicrama: hazır (02.12 05:58)
 - 1214c-uzayalev: hazır (02.12 06:01)
 - 1211c-londrasis: hazır (02.12 06:06)
+- 1215b-sogan: hazır (02.12 06:12)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
