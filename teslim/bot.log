@@ -334,3 +334,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 07:02:14  1213a-bogulma: bitti (148 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 07:02:41  1213b-parmak: başladı
 2026-12-02 07:04:53  1213b-parmak: bitti (132 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 07:05:18  1213c-yilanbaligi: başladı
+2026-12-02 07:07:03  1213c-yilanbaligi: bitti (105 sn) |   QA sayfas�: out/qa_sheet.jpg
