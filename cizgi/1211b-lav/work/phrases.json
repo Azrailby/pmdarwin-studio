@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Filmlerde lava düşen karakter içine batar.",
+  "s": 0.1,
+  "e": 2.58,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Gerçekte batar mısın?",
+  "s": 2.9,
+  "e": 4.02,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "Hayır.",
+  "s": 5.14,
+  "e": 11.34,
+  "w0": 9,
+  "w1": 9
+ },
+ {
+  "text": "Lav sudan yaklaşık üç kat yoğun.",
+  "s": 11.68,
+  "e": 13.76,
+  "w0": 10,
+  "w1": 15
+ },
+ {
+  "text": "Ona düşen bir insan batmaz,",
+  "s": 16.56,
+  "e": 18.08,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "yüzeyinde kalır.",
+  "s": 18.2,
+  "e": 18.96,
+  "w0": 21,
+  "w1": 22
+ },
+ {
+  "text": "Ama bu seni kurtarmaz.",
+  "s": 21.34,
+  "e": 22.82,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Lavın sıcaklığı bin dereceyi geçiyor.",
+  "s": 25.78,
+  "e": 27.68,
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "text": "Yanına yaklaşmak bile imkânsız.",
+  "s": 28.07,
+  "e": 29.82,
+  "w0": 32,
+  "w1": 35
+ },
+ {
+  "text": "Isısı metrelerce öteden cildini yakar.",
+  "s": 30.22,
+  "e": 32.7,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "Yani filmlerdeki yavaş batış sahnesi yanlış.",
+  "s": 34.6,
+  "e": 37.68,
+  "w0": 41,
+  "w1": 46
+ },
+ {
+  "text": "Gerçek çok daha hızlı.",
+  "s": 38.19,
+  "e": 39.38,
+  "w0": 47,
+  "w1": 50
+ }
+]

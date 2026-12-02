@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 39.68 sn · 51 kelime · 12 parça · Whisper eşleşen 51/51
+  P00   0.10-  2.58  kare    3-  77  w0-5  Filmlerde lava düşen karakter içine batar.
+  P01   2.90-  4.02  kare   87- 121  w6-8  Gerçekte batar mısın?
+  P02   5.14- 11.34  kare  154- 340  w9-9  Hayır.
+  P03  11.68- 13.76  kare  350- 413  w10-15  Lav sudan yaklaşık üç kat yoğun.
+  P04  16.56- 18.08  kare  497- 542  w16-20  Ona düşen bir insan batmaz,
+  P05  18.20- 18.96  kare  546- 569  w21-22  yüzeyinde kalır.
+  P06  21.34- 22.82  kare  640- 685  w23-26  Ama bu seni kurtarmaz.
+  P07  25.78- 27.68  kare  773- 830  w27-31  Lavın sıcaklığı bin dereceyi geçiyor.
+  P08  28.07- 29.82  kare  842- 895  w32-35  Yanına yaklaşmak bile imkânsız.
+  P09  30.22- 32.70  kare  907- 981  w36-40  Isısı metrelerce öteden cildini yakar.
+  P10  34.60- 37.68  kare 1038-1130  w41-46  Yani filmlerdeki yavaş batış sahnesi yanlış.
+  P11  38.19- 39.38  kare 1146-1181  w47-50  Gerçek çok daha hızlı.
+toplam kare (30 fps): 1221

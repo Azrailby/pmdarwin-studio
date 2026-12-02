@@ -6,17 +6,17 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Filmlerde lava düşen karakter içine batar. | KANCA (kare 0 dolu):  |
-| Gerçekte batar mısın? |  |
-| Hayır. |  |
-| Lav sudan yaklaşık üç kat yoğun. |  |
-| Ona düşen bir insan batmaz, yüzeyinde kalır. |  |
-| Ama bu seni kurtarmaz. |  |
-| Lavın sıcaklığı bin dereceyi geçiyor. |  |
-| Yanına yaklaşmak bile imkânsız. |  |
-| Isısı metrelerce öteden cildini yakar. |  |
-| Yani filmlerdeki yavaş batış sahnesi yanlış. |  |
-| Gerçek çok daha hızlı. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Filmlerde lava düşen karakter içine batar. | KANCA: film sahnesi, kaşif lav gölünün ortasında kayada panikle kollarını kaldırır; 'LAVA DÜŞSEN BATAR MISIN?' |
+| Gerçekte batar mısın? | Kaşif yakın plan, soru işareti; 'GERÇEKTE?' |
+| Hayır. | Kaşif rahat, 'HAYIR / EFSANE' damgası |
+| Lav sudan yaklaşık üç kat yoğun. | Terazi: su küpü yukarı, lav küpü aşağı iner; 'SU' / 'LAV ~3×', '3 KAT YOĞUN' |
+| Ona düşen bir insan batmaz, yüzeyinde kalır. | Ağır sandık lavın yüzeyinde yüzer (temsilî deney); 'BATMAZ YÜZEYDE KALIR' |
+| Ama bu seni kurtarmaz. | Kaşif ciddi yakın plan; 'AMA... BU KURTARMAZ' |
+| Lavın sıcaklığı bin dereceyi geçiyor. | Lav yüzeyi + yükselen termometre 1000 °C; 'SICAKLIK' |
+| Yanına yaklaşmak bile imkânsız. | Kaşif yaklaşmaya çalışır, ısı dalgaları geri iter; 'YAKLAŞMAK BİLE' |
+| Isısı metrelerce öteden cildini yakar. | Metrelerce ok + ısı dalgaları, 'BUNU DENEME' notu |
+| Yani filmlerdeki yavaş batış sahnesi yanlış. | Film sahnesine dönüş: yavaş batış sahnesi, 'YAVAŞ BATIŞ' yanlış |
+| Gerçek çok daha hızlı. | Kaşif işaret eder 'GERÇEK ÇOK DAHA HIZLI'; son 0,7 sn kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Lavın İçine Düşsen Batar mısın?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Lav sudan yaklaşık üç kat yoğun; içine batmazsın, yüzeyinde kalırsın. Ama 1.000°C'yi aşan sıcaklık yaklaşmayı bile imkânsız kılıyor. Kaynak: USGS Volcano Hazards Program
