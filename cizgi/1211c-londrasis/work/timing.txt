@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.64 sn · 54 kelime · 11 parça · Whisper eşleşen 54/54
+  P00   0.05-  1.58  kare    2-  47  w0-5  Aralık bin dokuz yüz elli iki,
+  P01   1.93-  2.38  kare   58-  71  w6-6  Londra.
+  P02   4.05-  6.28  kare  122- 188  w7-12  Dışarı çıktın ve kendi ayaklarını göremiyorsun.
+  P03   6.83-  8.94  kare  205- 268  w13-18  Soğuk bir hava şehrin üstüne kapandı.
+  P04   9.25- 12.34  kare  278- 370  w19-25  Milyonlarca bacadan çıkan kömür dumanı yukarı çıkamadı.
+  P05  14.10- 15.26  kare  423- 458  w26-29  Beş gün boyunca sarı,
+  P06  15.50- 17.16  kare  465- 515  w30-34  zehirli bir sis sokakları kapladı.
+  P07  17.52- 18.60  kare  526- 558  w35-36  Otobüsler durdu,
+  P08  18.90- 20.34  kare  567- 610  w37-39  insanlar nefes alamadı.
+  P09  20.70- 23.78  kare  621- 713  w40-47  O günlerde ve sonraki haftalarda binlerce kişi öldü.
+  P10  24.11- 26.26  kare  723- 788  w48-53  Ve İngiltere temiz hava yasasını çıkardı.
+toplam kare (30 fps): 830

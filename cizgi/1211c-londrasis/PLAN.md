@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Aralık bin dokuz yüz elli iki, Londra. | KANCA (kare 0 dolu):  |
-| Dışarı çıktın ve kendi ayaklarını göremiyorsun. |  |
-| Soğuk bir hava şehrin üstüne kapandı. |  |
-| Milyonlarca bacadan çıkan kömür dumanı yukarı çıkamadı. |  |
-| Beş gün boyunca sarı, zehirli bir sis sokakları kapladı. |  |
-| Otobüsler durdu, insanlar nefes alamadı. |  |
-| O günlerde ve sonraki haftalarda binlerce kişi öldü. |  |
-| Ve İngiltere temiz hava yasasını çıkardı. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Aralık bin dokuz yüz elli iki, Londra. | KANCA: sarı sisle kaplı Londra sokağı, şapkalı adam şaşkın; 'Aralık 1952 · Londra' kartı; '1952 LONDRA · AYAĞINI GÖREMİYORSUN' |
+| Dışarı çıktın ve kendi ayaklarını göremiyorsun. | Adam elleriyle yoklayarak yürür, sis yoğun; 'KENDİ AYAKLARINI GÖREMİYORSUN' |
+| Soğuk bir hava şehrin üstüne kapandı. | Çatıların üstünde 'SOĞUK HAVA KAPANI' katmanı iner; 'SOĞUK HAVA' |
+| Milyonlarca bacadan çıkan kömür dumanı yukarı çıkamadı. | Bacalardan çıkan duman kapanın altında yayılır; 'KÖMÜR DUMANI YUKARI ÇIKAMADI' |
+| Beş gün boyunca sarı, zehirli bir sis sokakları kapladı. | Sisli sokakta öksüren kadın, GÜN sayacı 1→5; 'SARI, ZEHİRLİ SİS' |
+| Otobüsler durdu, insanlar nefes alamadı. | Farları yanık duran kırmızı otobüs; sonra nefes almakta zorlanan kadın; 'OTOBÜSLER DURDU / NEFES ALAMADILAR' |
+| O günlerde ve sonraki haftalarda binlerce kişi öldü. | Sokak lambaları tek tek söner (sembolik kayıp) + kart; 'BİNLERCE KİŞİ' |
+| Ve İngiltere temiz hava yasasını çıkardı. | Sis kalkar, güneş çıkar, adam sevinir; yeşil 'TEMİZ HAVA YASASI' damgası; son 0,7 sn kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("1952'de Londra'da Olsaydın Sis Seni Öldürebilirdi" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Kömür dumanı ve soğuk hava beş gün şehrin üstünde kaldı; o günlerde ve sonraki haftalarda binlerce kişi öldü. Temiz Hava Yasası bu felaketten doğdu. Kaynak: UK Met Office – The Great Smog of 1952; Britannica
