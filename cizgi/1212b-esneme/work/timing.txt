@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.55 sn · 52 kelime · 11 parça · Whisper eşleşen 52/52
+  P00   0.04-  1.10  kare    1-  33  w0-3  Şu an biri esnese,
+  P01   1.22-  3.03  kare   37-  91  w4-8  büyük ihtimalle sen de esnersin.
+  P02   3.27-  4.14  kare   98- 124  w9-11  Belki şimdi bile.
+  P03   4.56-  6.06  kare  137- 182  w12-15  Buna bulaşıcı esneme deniyor.
+  P04   6.49-  7.68  kare  195- 230  w16-18  Sadece görmek değil,
+  P05   7.98- 10.38  kare  239- 311  w19-23  esneme kelimesini okumak bile tetikleyebiliyor.
+  P06  10.85- 12.14  kare  326- 364  w24-25  Araştırmalar sevdiğin,
+  P07  12.24- 16.06  kare  367- 482  w26-33  yakın olduğun birinin esnemesinin daha kolay bulaştığını gösteriyor.
+  P08  17.00- 19.94  kare  510- 598  w34-39  Şempanzeler ve köpekler de bulaşıcı esniyor.
+  P09  23.18- 25.24  kare  695- 757  w40-44  Hatta köpekler sahibinden esneme kapıyor.
+  P10  26.33- 28.22  kare  790- 847  w45-51  Peki sen bu videoda kaç kez esnedin?
+toplam kare (30 fps): 887

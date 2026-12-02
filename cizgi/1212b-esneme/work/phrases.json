@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Şu an biri esnese,",
+  "s": 0.04,
+  "e": 1.1,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "büyük ihtimalle sen de esnersin.",
+  "s": 1.22,
+  "e": 3.029,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "Belki şimdi bile.",
+  "s": 3.27,
+  "e": 4.14,
+  "w0": 9,
+  "w1": 11
+ },
+ {
+  "text": "Buna bulaşıcı esneme deniyor.",
+  "s": 4.56,
+  "e": 6.06,
+  "w0": 12,
+  "w1": 15
+ },
+ {
+  "text": "Sadece görmek değil,",
+  "s": 6.49,
+  "e": 7.68,
+  "w0": 16,
+  "w1": 18
+ },
+ {
+  "text": "esneme kelimesini okumak bile tetikleyebiliyor.",
+  "s": 7.98,
+  "e": 10.38,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Araştırmalar sevdiğin,",
+  "s": 10.85,
+  "e": 12.14,
+  "w0": 24,
+  "w1": 25
+ },
+ {
+  "text": "yakın olduğun birinin esnemesinin daha kolay bulaştığını gösteriyor.",
+  "s": 12.24,
+  "e": 16.06,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Şempanzeler ve köpekler de bulaşıcı esniyor.",
+  "s": 17.0,
+  "e": 19.94,
+  "w0": 34,
+  "w1": 39
+ },
+ {
+  "text": "Hatta köpekler sahibinden esneme kapıyor.",
+  "s": 23.18,
+  "e": 25.24,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Peki sen bu videoda kaç kez esnedin?",
+  "s": 26.33,
+  "e": 28.22,
+  "w0": 45,
+  "w1": 51
+ }
+]
