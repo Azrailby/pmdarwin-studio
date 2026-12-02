@@ -365,3 +365,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 11:56:21  1217c-zipla: bitti (120 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 11:56:46  1218a-bebeklik: başladı
 2026-12-02 11:59:20  1218a-bebeklik: bitti (154 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 11:59:51  1218b-idrar: başladı
+2026-12-02 12:01:52  1218b-idrar: bitti (121 sn) |   QA sayfas�: out/qa_sheet.jpg
