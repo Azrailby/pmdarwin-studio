@@ -322,3 +322,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 06:45:25  1211a-yildirimaraba: bitti (154 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 06:45:49  1211b-lav: başladı
 2026-12-02 06:48:57  1211b-lav: bitti (188 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 06:49:23  1211c-londrasis: başladı
+2026-12-02 06:51:29  1211c-londrasis: bitti (126 sn) |   QA sayfas�: out/qa_sheet.jpg
