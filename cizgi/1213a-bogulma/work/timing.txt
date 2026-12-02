@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.78 sn · 56 kelime · 13 parça · Whisper eşleşen 56/56
+  P00   0.04-  1.36  kare    1-  41  w0-2  Boğulan biri bağırmaz,
+  P01   1.64-  2.40  kare   49-  72  w3-4  el sallamaz.
+  P02   2.81-  4.48  kare   84- 134  w5-9  Yanında olsan fark etmezsin bile.
+  P03   4.88-  7.44  kare  146- 223  w10-16  Filmlerde boğulan insan çırpınır ve yardım ister.
+  P04   7.89- 10.54  kare  237- 316  w17-23  Gerçekte vücut bütün gücünü nefes almaya harcıyor.
+  P05  11.03- 11.64  kare  331- 349  w24-24  Konuşamıyor,
+  P06  11.89- 14.34  kare  357- 430  w25-32  çünkü ağzı suyun ancak bir an üstüne çıkıyor.
+  P07  14.73- 16.92  kare  442- 508  w33-37  Kolları yanlara açılıp suya bastırıyor,
+  P08  17.29- 18.18  kare  519- 545  w38-39  el sallayamıyor.
+  P09  18.62- 19.40  kare  559- 582  w40-42  Kişi dik duruyor,
+  P10  19.70- 21.26  kare  591- 638  w43-47  başı geride ve sessizce batıyor.
+  P11  21.65- 23.40  kare  650- 702  w48-51  Yani suda sessiz biri,
+  P12  23.95- 25.42  kare  718- 763  w52-55  iyi olduğu anlamına gelmez.
+toplam kare (30 fps): 804

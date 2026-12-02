@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Boğulan biri bağırmaz,",
+  "s": 0.04,
+  "e": 1.36,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "el sallamaz.",
+  "s": 1.64,
+  "e": 2.4,
+  "w0": 3,
+  "w1": 4
+ },
+ {
+  "text": "Yanında olsan fark etmezsin bile.",
+  "s": 2.81,
+  "e": 4.48,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Filmlerde boğulan insan çırpınır ve yardım ister.",
+  "s": 4.88,
+  "e": 7.44,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Gerçekte vücut bütün gücünü nefes almaya harcıyor.",
+  "s": 7.89,
+  "e": 10.54,
+  "w0": 17,
+  "w1": 23
+ },
+ {
+  "text": "Konuşamıyor,",
+  "s": 11.03,
+  "e": 11.64,
+  "w0": 24,
+  "w1": 24
+ },
+ {
+  "text": "çünkü ağzı suyun ancak bir an üstüne çıkıyor.",
+  "s": 11.89,
+  "e": 14.34,
+  "w0": 25,
+  "w1": 32
+ },
+ {
+  "text": "Kolları yanlara açılıp suya bastırıyor,",
+  "s": 14.73,
+  "e": 16.92,
+  "w0": 33,
+  "w1": 37
+ },
+ {
+  "text": "el sallayamıyor.",
+  "s": 17.29,
+  "e": 18.18,
+  "w0": 38,
+  "w1": 39
+ },
+ {
+  "text": "Kişi dik duruyor,",
+  "s": 18.62,
+  "e": 19.4,
+  "w0": 40,
+  "w1": 42
+ },
+ {
+  "text": "başı geride ve sessizce batıyor.",
+  "s": 19.7,
+  "e": 21.26,
+  "w0": 43,
+  "w1": 47
+ },
+ {
+  "text": "Yani suda sessiz biri,",
+  "s": 21.65,
+  "e": 23.4,
+  "w0": 48,
+  "w1": 51
+ },
+ {
+  "text": "iyi olduğu anlamına gelmez.",
+  "s": 23.95,
+  "e": 25.42,
+  "w0": 52,
+  "w1": 55
+ }
+]
