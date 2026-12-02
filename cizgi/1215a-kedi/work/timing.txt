@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 33.63 sn · 52 kelime · 8 parça · Whisper eşleşen 52/52
+  P00   0.05-  1.84  kare    2-  55  w0-4  Bir kedi yedinci kattan düşüyor.
+  P01   3.39-  6.94  kare  102- 208  w5-12  Daha alçaktan düşen bir kediden daha az yaralanabilir.
+  P02   7.33- 10.78  kare  220- 323  w13-20  Veterinerler yüksekten düşen yüz otuzdan fazla kediyi inceledi.
+  P03  18.87- 22.12  kare  566- 664  w21-26  Yedi kattan yüksekten düşenlerde yaralanmalar azalıyordu.
+  P04  22.48- 23.08  kare  674- 692  w27-28  Sebebi şu.
+  P05  23.56- 25.70  kare  707- 771  w29-35  Kedi önce havada dönüp ayaklarının üstüne geliyor.
+  P06  26.78- 31.00  kare  803- 930  w36-45  Son hıza ulaşınca gevşiyor ve bacaklarını paraşüt gibi yana açıyor.
+  P07  31.36- 33.36  kare  941-1001  w46-51  Ama yine de pencerelere tel takın.
+toplam kare (30 fps): 1039

@@ -161,6 +161,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1215c-kurbaga: hazır (02.12 06:15)
 - 1216a-elektrik: hazır (02.12 06:19)
 - 1216b-yuzde10: hazır (02.12 06:27)
+- 1215a-kedi: hazır (02.12 10:40)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

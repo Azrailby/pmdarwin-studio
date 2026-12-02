@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Bir kedi yedinci kattan düşüyor.",
+  "s": 0.05,
+  "e": 1.84,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Daha alçaktan düşen bir kediden daha az yaralanabilir.",
+  "s": 3.39,
+  "e": 6.94,
+  "w0": 5,
+  "w1": 12
+ },
+ {
+  "text": "Veterinerler yüksekten düşen yüz otuzdan fazla kediyi inceledi.",
+  "s": 7.33,
+  "e": 10.78,
+  "w0": 13,
+  "w1": 20
+ },
+ {
+  "text": "Yedi kattan yüksekten düşenlerde yaralanmalar azalıyordu.",
+  "s": 18.87,
+  "e": 22.12,
+  "w0": 21,
+  "w1": 26
+ },
+ {
+  "text": "Sebebi şu.",
+  "s": 22.48,
+  "e": 23.08,
+  "w0": 27,
+  "w1": 28
+ },
+ {
+  "text": "Kedi önce havada dönüp ayaklarının üstüne geliyor.",
+  "s": 23.56,
+  "e": 25.7,
+  "w0": 29,
+  "w1": 35
+ },
+ {
+  "text": "Son hıza ulaşınca gevşiyor ve bacaklarını paraşüt gibi yana açıyor.",
+  "s": 26.78,
+  "e": 31.0,
+  "w0": 36,
+  "w1": 45
+ },
+ {
+  "text": "Ama yine de pencerelere tel takın.",
+  "s": 31.36,
+  "e": 33.36,
+  "w0": 46,
+  "w1": 51
+ }
+]
