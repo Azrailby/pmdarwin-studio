@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Yağmur ormanında parlak sarı,",
+  "s": 0.04,
+  "e": 1.66,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "minicik bir kurbağa gördün.",
+  "s": 1.86,
+  "e": 3.26,
+  "w0": 4,
+  "w1": 7
+ },
+ {
+  "text": "Elini uzatır mısın?",
+  "s": 3.61,
+  "e": 4.62,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Uzatma.",
+  "s": 4.94,
+  "e": 5.42,
+  "w0": 11,
+  "w1": 11
+ },
+ {
+  "text": "Bu altın zehirli ok kurbağası.",
+  "s": 5.76,
+  "e": 7.6,
+  "w0": 12,
+  "w1": 16
+ },
+ {
+  "text": "Derisindeki zehir on yetişkini öldürmeye yetiyor.",
+  "s": 10.11,
+  "e": 12.9,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "Yerli avcılar oklarının ucunu onun sırtına sürerdi.",
+  "s": 13.31,
+  "e": 16.4,
+  "w0": 23,
+  "w1": 29
+ },
+ {
+  "text": "Ama işin tuhafı şu.",
+  "s": 16.76,
+  "e": 17.82,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Kurbağa zehri kendisi üretmiyor,",
+  "s": 18.23,
+  "e": 19.92,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "yediği böceklerden topluyor.",
+  "s": 20.2,
+  "e": 21.64,
+  "w0": 38,
+  "w1": 40
+ },
+ {
+  "text": "Hayvanat bahçesinde başka böceklerle beslenince tamamen zararsız oluyor.",
+  "s": 22.08,
+  "e": 26.32,
+  "w0": 41,
+  "w1": 48
+ }
+]

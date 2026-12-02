@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.94 sn · 49 kelime · 11 parça · Whisper eşleşen 49/49
+  P00   0.04-  1.66  kare    1-  50  w0-3  Yağmur ormanında parlak sarı,
+  P01   1.86-  3.26  kare   56-  98  w4-7  minicik bir kurbağa gördün.
+  P02   3.61-  4.62  kare  108- 139  w8-10  Elini uzatır mısın?
+  P03   4.94-  5.42  kare  148- 163  w11-11  Uzatma.
+  P04   5.76-  7.60  kare  173- 228  w12-16  Bu altın zehirli ok kurbağası.
+  P05  10.11- 12.90  kare  303- 387  w17-22  Derisindeki zehir on yetişkini öldürmeye yetiyor.
+  P06  13.31- 16.40  kare  399- 492  w23-29  Yerli avcılar oklarının ucunu onun sırtına sürerdi.
+  P07  16.76- 17.82  kare  503- 535  w30-33  Ama işin tuhafı şu.
+  P08  18.23- 19.92  kare  547- 598  w34-37  Kurbağa zehri kendisi üretmiyor,
+  P09  20.20- 21.64  kare  606- 649  w38-40  yediği böceklerden topluyor.
+  P10  22.08- 26.32  kare  662- 790  w41-48  Hayvanat bahçesinde başka böceklerle beslenince tamamen zararsız oluyor.
+toplam kare (30 fps): 839
