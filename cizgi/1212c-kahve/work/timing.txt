@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.51 sn · 52 kelime · 9 parça · Whisper eşleşen 52/52
+  P00   0.04-  1.42  kare    1-  43  w0-3  Kahve sana enerji vermiyor.
+  P01   1.87-  3.50  kare   56- 105  w4-6  Sadece yorgunluğunu saklıyor.
+  P02   3.84-  6.82  kare  115- 205  w7-14  Gün boyu beyninde adenozin adında bir madde birikiyor.
+  P03   7.21-  9.82  kare  216- 295  w15-22  Ne kadar çok birikirse o kadar uykun geliyor.
+  P04  10.24- 11.78  kare  307- 353  w23-26  Kafein adenozine çok benziyor.
+  P05  14.72- 17.62  kare  442- 529  w27-32  Onun yerine oturup uyku sinyalini engelliyor.
+  P06  19.38- 21.52  kare  581- 646  w33-37  Ama adenozin birikmeye devam ediyor.
+  P07  22.83- 25.92  kare  685- 778  w38-45  Kafeinin etkisi geçince hepsi aynı anda devreye giriyor.
+  P08  26.27- 27.82  kare  788- 835  w46-51  İşte o ani çöküş bu yüzden.
+toplam kare (30 fps): 1006

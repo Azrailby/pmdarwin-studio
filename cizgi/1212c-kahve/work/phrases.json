@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Kahve sana enerji vermiyor.",
+  "s": 0.04,
+  "e": 1.42,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Sadece yorgunluğunu saklıyor.",
+  "s": 1.87,
+  "e": 3.5,
+  "w0": 4,
+  "w1": 6
+ },
+ {
+  "text": "Gün boyu beyninde adenozin adında bir madde birikiyor.",
+  "s": 3.84,
+  "e": 6.82,
+  "w0": 7,
+  "w1": 14
+ },
+ {
+  "text": "Ne kadar çok birikirse o kadar uykun geliyor.",
+  "s": 7.21,
+  "e": 9.82,
+  "w0": 15,
+  "w1": 22
+ },
+ {
+  "text": "Kafein adenozine çok benziyor.",
+  "s": 10.24,
+  "e": 11.78,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Onun yerine oturup uyku sinyalini engelliyor.",
+  "s": 14.72,
+  "e": 17.62,
+  "w0": 27,
+  "w1": 32
+ },
+ {
+  "text": "Ama adenozin birikmeye devam ediyor.",
+  "s": 19.38,
+  "e": 21.52,
+  "w0": 33,
+  "w1": 37
+ },
+ {
+  "text": "Kafeinin etkisi geçince hepsi aynı anda devreye giriyor.",
+  "s": 22.83,
+  "e": 25.92,
+  "w0": 38,
+  "w1": 45
+ },
+ {
+  "text": "İşte o ani çöküş bu yüzden.",
+  "s": 26.27,
+  "e": 27.82,
+  "w0": 46,
+  "w1": 51
+ }
+]
