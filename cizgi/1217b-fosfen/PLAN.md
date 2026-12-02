@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Gözlerini sıkıca ovuyorsun ve karanlıkta renkli desenler beliriyor. | KANCA (kare 0 dolu):  |
-| Ortada ışık yok. |  |
-| Peki bu renkler nereden geliyor? |  |
-| Gözüne bastırdığında retinadaki hücreler sıkışıyor ve sinyal gönderiyor. |  |
-| Beyin her sinyali ışık olarak okuyor. |  |
-| Sonuç: hiç olmayan renkli ışıklar. |  |
-| Bunlara fosfen deniyor. |  |
-| Yani o an gördüğün şey dışarıdaki dünya değil, gözünün içindeki elektrik. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Gözlerini sıkıca ovuyorsun ve karanlıkta renkli desenler beliriyor. | KANCA: karanlık odada yatakta gözlerini ovan çocuk, yüzünün üstünde dönen renkli fosfen halkaları; 'GÖZÜNÜ OVUNCA BU RENKLER NE?' |
+| Ortada ışık yok. | Söndürülmüş komodin lambası, çarpı işareti; 'ORTADA IŞIK YOK' |
+| Peki bu renkler nereden geliyor? | Çocuk düşünür, soru işareti, hafif renkler; 'PEKİ BU RENKLER NEREDEN GELİYOR?' |
+| Gözüne bastırdığında retinadaki hücreler sıkışıyor ve sinyal gönderiyor. | Dev göz şeması: parmak gözü bastırır, arkadaki retina hücreleri yanar, sinirden sinyal noktaları çıkar; 'RETİNA HÜCRELERİ SIKIŞIR / SİNYAL GÖNDERİR' |
+| Beyin her sinyali ışık olarak okuyor. | Sinyaller sinir boyunca beyne ulaşır, beyin parlar, ampul; 'BEYİN HER SİNYALİ IŞIK SANIYOR' |
+| Sonuç: hiç olmayan renkli ışıklar. | Çocuğun gözü kapalı, ekran fosfen desenleriyle dolar; 'HİÇ OLMAYAN RENKLİ IŞIKLAR' |
+| Bunlara fosfen deniyor. | 'FOSFEN' damgası, renkli desenler |
+| Yani o an gördüğün şey dışarıdaki dünya değil, gözünün içindeki elektrik. | Karanlık pencere 'DIŞARIDAKİ DÜNYA' + 'DEĞİL' damgası; göz şemasında yanan hücreler 'GÖZÜNÜN İÇİNDEKİ ELEKTRİK'; son 0,7 sn beyaz geçişle kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Gözlerini Ovunca Neden Renkler Görürsün?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Bunlara fosfen deniyor: göze bastırınca retinadaki hücreler ışık yokken uyarılıyor ve beyin bunu renk olarak görüyor. Kaynak: Optometri literatürü; Scientific American

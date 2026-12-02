@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.75 sn · 49 kelime · 10 parça · Whisper eşleşen 49/49
+  P00   0.04-  4.02  kare    1- 121  w0-7  Gözlerini sıkıca ovuyorsun ve karanlıkta renkli desenler beliriyor.
+  P01   4.36-  5.46  kare  131- 164  w8-10  Ortada ışık yok.
+  P02   5.90-  7.40  kare  177- 222  w11-15  Peki bu renkler nereden geliyor?
+  P03   7.84- 11.82  kare  235- 355  w16-23  Gözüne bastırdığında retinadaki hücreler sıkışıyor ve sinyal gönderiyor.
+  P04  12.18- 14.34  kare  365- 430  w24-29  Beyin her sinyali ışık olarak okuyor.
+  P05  14.79- 15.08  kare  444- 452  w30-30  Sonuç:
+  P06  15.08- 16.78  kare  452- 503  w31-34  hiç olmayan renkli ışıklar.
+  P07  17.22- 18.38  kare  517- 551  w35-37  Bunlara fosfen deniyor.
+  P08  18.76- 21.28  kare  563- 638  w38-45  Yani o an gördüğün şey dışarıdaki dünya değil,
+  P09  21.49- 22.82  kare  645- 685  w46-48  gözünün içindeki elektrik.
+toplam kare (30 fps): 743
