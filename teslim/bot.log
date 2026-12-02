@@ -342,3 +342,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-02 07:12:02  1214b-sicrama: bitti (132 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-02 07:12:26  1214c-uzayalev: başladı
 2026-12-02 07:14:48  1214c-uzayalev: bitti (142 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-02 07:15:15  1215b-sogan: başladı
+2026-12-02 07:17:10  1215b-sogan: bitti (116 sn) |   QA sayfas�: out/qa_sheet.jpg
