@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Bir köpek ısırdı ve geçer dedin.",
+  "s": 0.05,
+  "e": 1.76,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Kuduzda bu hata geri dönmüyor.",
+  "s": 2.07,
+  "e": 3.7,
+  "w0": 6,
+  "w1": 10
+ },
+ {
+  "text": "Kuduz virüsü yaradan sinirlere girip yavaş yavaş beyne tırmanıyor.",
+  "s": 4.19,
+  "e": 7.62,
+  "w0": 11,
+  "w1": 19
+ },
+ {
+  "text": "Bu haftalar,",
+  "s": 9.25,
+  "e": 9.6,
+  "w0": 20,
+  "w1": 21
+ },
+ {
+  "text": "hatta aylar sürebiliyor.",
+  "s": 9.6,
+  "e": 11.14,
+  "w0": 22,
+  "w1": 24
+ },
+ {
+  "text": "Belirtiler başladığında tedavi neredeyse imkânsız.",
+  "s": 14.92,
+  "e": 17.62,
+  "w0": 25,
+  "w1": 29
+ },
+ {
+  "text": "Ama iyi haber şu.",
+  "s": 18.13,
+  "e": 19.28,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Isırıktan hemen sonra yapılan aşı virüs beyne varmadan onu durduruyor.",
+  "s": 19.6,
+  "e": 23.6,
+  "w0": 34,
+  "w1": 43
+ },
+ {
+  "text": "Yani ısırık ne kadar küçük olursa olsun,",
+  "s": 24.54,
+  "e": 26.78,
+  "w0": 44,
+  "w1": 50
+ },
+ {
+  "text": "beklemeden doktora git.",
+  "s": 27.2,
+  "e": 28.48,
+  "w0": 51,
+  "w1": 53
+ }
+]

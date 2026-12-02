@@ -6,14 +6,14 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bir köpek ısırdı ve geçer dedin. | KANCA (kare 0 dolu):  |
-| Kuduzda bu hata geri dönmüyor. |  |
-| Kuduz virüsü yaradan sinirlere girip yavaş yavaş beyne tırmanıyor. |  |
-| Bu haftalar, hatta aylar sürebiliyor. |  |
-| Belirtiler başladığında tedavi neredeyse imkânsız. |  |
-| Ama iyi haber şu. |  |
-| Isırıktan hemen sonra yapılan aşı virüs beyne varmadan onu durduruyor. |  |
-| Yani ısırık ne kadar küçük olursa olsun, beklemeden doktora git. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Bir köpek ısırdı ve geçer dedin. | KANCA: parkta köpek Ali'nin eline atılıyor, Ali şokta, '!' (yara yok); 'KÖPEK ISIRDI… BEKLEMELİ MİSİN?' + 'GEÇER Mİ?' |
+| Kuduzda bu hata geri dönmüyor. | Ali omuz silker, köpek uzaklaşır; 'KUDUZDA BU HATA GERİ DÖNMÜYOR' |
+| Kuduz virüsü yaradan sinirlere girip yavaş yavaş beyne tırmanıyor. | Şema manken: elden beyne sarı sinir, yeşil virüsler elden tırmanmaya başlar; 'VİRÜS SİNİRDEN BEYNE TIRMANIR' |
+| Bu haftalar, hatta aylar sürebiliyor. | Duvarda takvim HAFTA 2→AY 4, virüs yavaşça omuzdan boyna; 'HAFTALAR… HATTA AYLAR' + 'SESSİZCE İLERLER' |
+| Belirtiler başladığında tedavi neredeyse imkânsız. | Virüs beyne ulaşır, beyin kırmızı yanar; 'BELİRTİLER BAŞLARSA TEDAVİ NEREDEYSE İMKÂNSIZ' |
+| Ama iyi haber şu. | Klinikte gülümseyen doktor el sallar; 'AMA İYİ HABER' |
+| Isırıktan hemen sonra yapılan aşı virüs beyne varmadan onu durduruyor. | Doktor aşı şişesini gösterir (iğne yok); şemada yeşil kalkan halkası virüsü dirsekte durdurur; 'AŞI' + 'DURDURUR' damgası |
+| Yani ısırık ne kadar küçük olursa olsun, beklemeden doktora git. | Ali ACİL kapısına yürür; 'ISIRIK KÜÇÜK OLSA BİLE · BEKLEME · HEMEN DOKTORA GİT'; son 0,7 sn beyaz geçişle kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Kuduz Bir Köpek Isırırsa Neden Beklememelisin?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Kuduz belirtiler başladıktan sonra neredeyse her zaman ölümcül; ısırıktan hemen sonra yapılan aşı ise neredeyse her zaman koruyor. Kaynak: WHO – Rabies

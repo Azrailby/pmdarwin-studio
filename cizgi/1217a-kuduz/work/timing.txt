@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.83 sn · 54 kelime · 10 parça · Whisper eşleşen 54/54
+  P00   0.05-  1.76  kare    2-  53  w0-5  Bir köpek ısırdı ve geçer dedin.
+  P01   2.07-  3.70  kare   62- 111  w6-10  Kuduzda bu hata geri dönmüyor.
+  P02   4.19-  7.62  kare  126- 229  w11-19  Kuduz virüsü yaradan sinirlere girip yavaş yavaş beyne tırmanıyor.
+  P03   9.25-  9.60  kare  278- 288  w20-21  Bu haftalar,
+  P04   9.60- 11.14  kare  288- 334  w22-24  hatta aylar sürebiliyor.
+  P05  14.92- 17.62  kare  448- 529  w25-29  Belirtiler başladığında tedavi neredeyse imkânsız.
+  P06  18.13- 19.28  kare  544- 578  w30-33  Ama iyi haber şu.
+  P07  19.60- 23.60  kare  588- 708  w34-43  Isırıktan hemen sonra yapılan aşı virüs beyne varmadan onu durduruyor.
+  P08  24.54- 26.78  kare  736- 803  w44-50  Yani ısırık ne kadar küçük olursa olsun,
+  P09  27.20- 28.48  kare  816- 854  w51-53  beklemeden doktora git.
+toplam kare (30 fps): 895
