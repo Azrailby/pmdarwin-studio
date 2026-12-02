@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.59 sn · 53 kelime · 11 parça · Whisper eşleşen 52/53
+  P00   0.04-  2.16  kare    1-  65  w0-6  Bu hafta yılın en uzun gecesini yaşıyorsun.
+  P01   3.04-  3.26  kare   91-  98  w7-7  Neden?
+  P02   3.73-  5.30  kare  112- 159  w8-11  Dünya'nın ekseni dik değil,
+  P03   5.53-  7.26  kare  166- 218  w12-16  yaklaşık yirmi üç derece eğik.
+  P04   7.63- 11.56  kare  229- 347  w17-26  Dünya güneşin çevresinde dönerken bu eğim hep aynı yönü gösteriyor.
+  P05  11.99- 14.58  kare  360- 437  w27-32  Aralıkta kuzey yarımküre güneşten uzağa eğiliyor.
+  P06  16.61- 18.82  kare  498- 565  w33-39  Güneş ışığı alçaktan ve kısa süre geliyor.
+  P07  19.21- 20.36  kare  576- 611  w40-43  Bu yüzden gün kısa,
+  P08  20.64- 21.28  kare  619- 638  w44-45  gece uzun.
+  P09  21.65- 22.20  kare  650- 666  w46-47  Ama sevin.
+  P10  22.57- 24.94  kare  677- 748  w48-52  Yarından itibaren günler yeniden uzuyor.
+toplam kare (30 fps): 828
