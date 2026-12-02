@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.39 sn · 50 kelime · 8 parça · Whisper eşleşen 50/50
+  P00   0.04-  2.08  kare    1-  62  w0-4  Okyanusun ortasında bir botta kaldın.
+  P01   4.45-  6.26  kare  134- 188  w5-9  Etraf su dolu ama içemiyorsun.
+  P02   9.27-  9.54  kare  278- 286  w10-10  Neden?
+  P03  10.10- 11.92  kare  303- 358  w11-16  Deniz suyu kanından çok daha tuzlu.
+  P04  14.38- 17.34  kare  431- 520  w17-24  Böbreklerin bu tuzu atmak için idrar yapmak zorunda.
+  P05  18.45- 22.18  kare  554- 665  w25-35  Ama attığı her litre için içtiğinden daha fazla suya ihtiyaç duyuyor.
+  P06  22.53- 26.06  kare  676- 782  w36-43  Yani deniz suyu içtikçe vücudun daha çabuk kuruyor.
+  P07  26.39- 28.96  kare  792- 869  w44-49  Kazazedeler bu yüzden yağmur suyu topluyor.
+toplam kare (30 fps): 912

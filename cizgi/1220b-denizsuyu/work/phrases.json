@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Okyanusun ortasında bir botta kaldın.",
+  "s": 0.04,
+  "e": 2.08,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Etraf su dolu ama içemiyorsun.",
+  "s": 4.45,
+  "e": 6.26,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Neden?",
+  "s": 9.27,
+  "e": 9.54,
+  "w0": 10,
+  "w1": 10
+ },
+ {
+  "text": "Deniz suyu kanından çok daha tuzlu.",
+  "s": 10.1,
+  "e": 11.92,
+  "w0": 11,
+  "w1": 16
+ },
+ {
+  "text": "Böbreklerin bu tuzu atmak için idrar yapmak zorunda.",
+  "s": 14.38,
+  "e": 17.34,
+  "w0": 17,
+  "w1": 24
+ },
+ {
+  "text": "Ama attığı her litre için içtiğinden daha fazla suya ihtiyaç duyuyor.",
+  "s": 18.45,
+  "e": 22.18,
+  "w0": 25,
+  "w1": 35
+ },
+ {
+  "text": "Yani deniz suyu içtikçe vücudun daha çabuk kuruyor.",
+  "s": 22.53,
+  "e": 26.06,
+  "w0": 36,
+  "w1": 43
+ },
+ {
+  "text": "Kazazedeler bu yüzden yağmur suyu topluyor.",
+  "s": 26.39,
+  "e": 28.96,
+  "w0": 44,
+  "w1": 49
+ }
+]
