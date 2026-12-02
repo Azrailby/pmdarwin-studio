@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Beyninin sadece yüzde onunu kullandığın söylenir.",
+  "s": 0.05,
+  "e": 3.16,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Doğru mu?",
+  "s": 3.53,
+  "e": 3.98,
+  "w0": 6,
+  "w1": 7
+ },
+ {
+  "text": "Hayır,",
+  "s": 4.43,
+  "e": 4.6,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "bu bir efsane.",
+  "s": 9.04,
+  "e": 10.5,
+  "w0": 9,
+  "w1": 11
+ },
+ {
+  "text": "Beyin taramaları gün boyunca neredeyse bütün bölgelerin çalıştığını gösteriyor.",
+  "s": 10.82,
+  "e": 14.74,
+  "w0": 12,
+  "w1": 20
+ },
+ {
+  "text": "Uyurken bile.",
+  "s": 16.35,
+  "e": 17.02,
+  "w0": 21,
+  "w1": 22
+ },
+ {
+  "text": "Beynin vücut ağırlığının yüzde ikisi ama enerjinin beşte birini harcıyor.",
+  "s": 17.37,
+  "e": 21.64,
+  "w0": 23,
+  "w1": 32
+ },
+ {
+  "text": "Vücut boşuna bu kadar pahalı bir organı taşımaz.",
+  "s": 22.03,
+  "e": 24.98,
+  "w0": 33,
+  "w1": 40
+ },
+ {
+  "text": "Beynin çok küçük bir yeri bile hasar görse fark ediliyor.",
+  "s": 25.39,
+  "e": 28.18,
+  "w0": 41,
+  "w1": 50
+ }
+]

@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.61 sn · 51 kelime · 9 parça · Whisper eşleşen 51/51
+  P00   0.05-  3.16  kare    2-  95  w0-5  Beyninin sadece yüzde onunu kullandığın söylenir.
+  P01   3.53-  3.98  kare  106- 119  w6-7  Doğru mu?
+  P02   4.43-  4.60  kare  133- 138  w8-8  Hayır,
+  P03   9.04- 10.50  kare  271- 315  w9-11  bu bir efsane.
+  P04  10.82- 14.74  kare  325- 442  w12-20  Beyin taramaları gün boyunca neredeyse bütün bölgelerin çalıştığını gösteriyor.
+  P05  16.35- 17.02  kare  491- 511  w21-22  Uyurken bile.
+  P06  17.37- 21.64  kare  521- 649  w23-32  Beynin vücut ağırlığının yüzde ikisi ama enerjinin beşte birini harcıyor.
+  P07  22.03- 24.98  kare  661- 749  w33-40  Vücut boşuna bu kadar pahalı bir organı taşımaz.
+  P08  25.39- 28.18  kare  762- 845  w41-50  Beynin çok küçük bir yeri bile hasar görse fark ediliyor.
+toplam kare (30 fps): 889
