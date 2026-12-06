@@ -702,3 +702,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 09:15:14  1224a-mikrodalga: bitti (166 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 09:15:47  1224b-bayilma: başladı
 2026-12-06 09:18:06  1224b-bayilma: bitti (139 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 09:18:30  1224c-tenere: başladı
+2026-12-06 09:20:57  1224c-tenere: bitti (146 sn) |   QA sayfas�: out/qa_sheet.jpg
