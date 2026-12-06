@@ -180,6 +180,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1221c-kartanesi: hazır (02.12 11:31)
 - 1222a-tirnak: hazır (02.12 11:34)
 - 1222b-elma: hazır (06.12 07:40)
+- 1222c-krakatoa: hazır (06.12 07:50)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

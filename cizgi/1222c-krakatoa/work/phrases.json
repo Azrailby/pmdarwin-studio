@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Bin sekiz yüz seksen üçte öyle bir patlama oldu ki dört bin sekiz yüz kilometre öteden duyuldu.",
+  "s": 0.04,
+  "e": 5.54,
+  "w0": 0,
+  "w1": 16
+ },
+ {
+  "text": "Endonezya'daki Krakatoa yanardağı patladı.",
+  "s": 5.84,
+  "e": 8.24,
+  "w0": 17,
+  "w1": 20
+ },
+ {
+  "text": "Uzak bir adadaki insanlar bunu top sesi sandı.",
+  "s": 8.62,
+  "e": 11.42,
+  "w0": 21,
+  "w1": 28
+ },
+ {
+  "text": "Bu,",
+  "s": 11.74,
+  "e": 11.9,
+  "w0": 29,
+  "w1": 29
+ },
+ {
+  "text": "tarihte kaydedilen en yüksek ses sayılıyor.",
+  "s": 12.08,
+  "e": 14.4,
+  "w0": 30,
+  "w1": 35
+ },
+ {
+  "text": "Patlamanın basınç dalgası Dünya'nın etrafında birkaç kez dolaştı.",
+  "s": 14.82,
+  "e": 18.9,
+  "w0": 36,
+  "w1": 43
+ },
+ {
+  "text": "Dünyanın dört bir yanındaki barometreler günlerce bu dalgayı kaydetti.",
+  "s": 19.29,
+  "e": 23.22,
+  "w0": 44,
+  "w1": 52
+ }
+]
