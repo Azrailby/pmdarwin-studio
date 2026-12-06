@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.26 sn · 55 kelime · 10 parça · Whisper eşleşen 55/55
+  P00   0.05-  2.94  kare    2-  88  w0-7  Bir şarkı sabahtan beri kafanda dönüyor ve susmuyor.
+  P01   3.28-  5.12  kare   98- 154  w8-13  Bilim insanları buna kulak kurdu diyor.
+  P02   5.47-  8.02  kare  164- 241  w14-21  İnsanların çoğu haftada en az bir kez yaşıyor.
+  P03  10.82- 11.74  kare  325- 352  w22-23  Genelde hızlı,
+  P04  12.06- 14.06  kare  362- 422  w24-29  basit ve tekrar eden melodiler takılıyor.
+  P05  14.42- 16.68  kare  433- 500  w30-35  Beyin yarım kalan şeyleri tamamlamak istiyor.
+  P06  17.09- 20.26  kare  513- 608  w36-42  Şarkının sadece bir parçasını hatırlayınca döngü başlıyor.
+  P07  20.62- 22.42  kare  619- 673  w43-46  Bilim insanlarının önerisi ilginç.
+  P08  22.83- 24.26  kare  685- 728  w47-50  Şarkıyı sonuna kadar dinle.
+  P09  24.60- 25.62  kare  738- 769  w51-54  Ya da sakız çiğne.
+toplam kare (30 fps): 878
