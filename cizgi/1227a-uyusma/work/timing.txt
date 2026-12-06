@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.24 sn · 52 kelime · 9 parça · Whisper eşleşen 50/52
+  P00   0.04-  3.08  kare    1-  92  w0-6  Bağdaş kurup oturdun ve kalkınca ayağın karıncalanıyor.
+  P01   3.44-  3.68  kare  103- 110  w7-7  Neden?
+  P02   4.29-  8.02  kare  129- 241  w8-16  Uzun süre aynı pozisyonda kalınca sinirlerin üzerine baskı biniyor.
+  P03   8.40- 10.16  kare  252- 305  w17-21  Sinirlere giden kan da azalıyor.
+  P04  10.57- 13.36  kare  317- 401  w22-28  Sinirler beyne sinyal gönderemiyor ve ayağın uyuşuyor.
+  P05  15.49- 19.32  kare  465- 580  w29-37  Kalktığında baskı kalkıyor ve sinirler bir anda yeniden ateşleniyor.
+  P06  19.72- 23.50  kare  592- 705  w38-46  O iğne batması hissi sinirlerin tekrar çalışmaya başlamasının sesi.
+  P07  23.92- 24.46  kare  718- 734  w47-48  Biraz yürü,
+  P08  24.71- 25.92  kare  741- 778  w49-51  birkaç dakikada geçer.
+toplam kare (30 fps): 818

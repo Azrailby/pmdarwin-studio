@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bağdaş kurup oturdun ve kalkınca ayağın karıncalanıyor.",
+  "s": 0.04,
+  "e": 3.08,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Neden?",
+  "s": 3.44,
+  "e": 3.68,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "Uzun süre aynı pozisyonda kalınca sinirlerin üzerine baskı biniyor.",
+  "s": 4.29,
+  "e": 8.02,
+  "w0": 8,
+  "w1": 16
+ },
+ {
+  "text": "Sinirlere giden kan da azalıyor.",
+  "s": 8.4,
+  "e": 10.16,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "Sinirler beyne sinyal gönderemiyor ve ayağın uyuşuyor.",
+  "s": 10.57,
+  "e": 13.36,
+  "w0": 22,
+  "w1": 28
+ },
+ {
+  "text": "Kalktığında baskı kalkıyor ve sinirler bir anda yeniden ateşleniyor.",
+  "s": 15.49,
+  "e": 19.32,
+  "w0": 29,
+  "w1": 37
+ },
+ {
+  "text": "O iğne batması hissi sinirlerin tekrar çalışmaya başlamasının sesi.",
+  "s": 19.72,
+  "e": 23.5,
+  "w0": 38,
+  "w1": 46
+ },
+ {
+  "text": "Biraz yürü,",
+  "s": 23.92,
+  "e": 24.46,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "birkaç dakikada geçer.",
+  "s": 24.71,
+  "e": 25.92,
+  "w0": 49,
+  "w1": 51
+ }
+]
