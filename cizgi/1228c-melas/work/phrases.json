@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bin dokuz yüz on dokuzda Boston'da sokaklara sekiz metrelik bir dalga geldi.",
+  "s": 0.04,
+  "e": 4.28,
+  "w0": 0,
+  "w1": 11
+ },
+ {
+  "text": "Su değil,",
+  "s": 8.68,
+  "e": 9.12,
+  "w0": 12,
+  "w1": 13
+ },
+ {
+  "text": "melas.",
+  "s": 9.33,
+  "e": 9.72,
+  "w0": 14,
+  "w1": 14
+ },
+ {
+  "text": "Limandaki dev bir tank patladı.",
+  "s": 10.07,
+  "e": 11.8,
+  "w0": 15,
+  "w1": 19
+ },
+ {
+  "text": "Milyonlarca litre koyu şeker şurubu saatte elli altı kilometre hızla sokaklara aktı.",
+  "s": 14.34,
+  "e": 19.26,
+  "w0": 20,
+  "w1": 31
+ },
+ {
+  "text": "İnsanlar ve atlar yapışkan dalganın içinde kaldı.",
+  "s": 19.57,
+  "e": 22.62,
+  "w0": 32,
+  "w1": 38
+ },
+ {
+  "text": "Yirmi bir kişi hayatını kaybetti.",
+  "s": 22.94,
+  "e": 24.56,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Temizlik haftalar sürdü.",
+  "s": 24.98,
+  "e": 26.26,
+  "w0": 44,
+  "w1": 46
+ },
+ {
+  "text": "Yaşlı Bostonlular sıcak günlerde hâlâ melas kokusu aldıklarını söylüyordu.",
+  "s": 26.56,
+  "e": 31.22,
+  "w0": 47,
+  "w1": 55
+ }
+]

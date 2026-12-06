@@ -205,6 +205,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1227c-maraton: hazır (06.12 12:56)
 - 1228a-koku: hazır (06.12 13:00)
 - 1228b-karinca: hazır (06.12 13:04)
+- 1228c-melas: hazır (06.12 13:10)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

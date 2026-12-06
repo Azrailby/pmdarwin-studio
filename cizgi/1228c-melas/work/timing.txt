@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 31.55 sn · 56 kelime · 9 parça · Whisper eşleşen 54/56
+  P00   0.04-  4.28  kare    1- 128  w0-11  Bin dokuz yüz on dokuzda Boston'da sokaklara sekiz metrelik bir dalga geldi.
+  P01   8.68-  9.12  kare  260- 274  w12-13  Su değil,
+  P02   9.33-  9.72  kare  280- 292  w14-14  melas.
+  P03  10.07- 11.80  kare  302- 354  w15-19  Limandaki dev bir tank patladı.
+  P04  14.34- 19.26  kare  430- 578  w20-31  Milyonlarca litre koyu şeker şurubu saatte elli altı kilometre hızla sokaklara aktı.
+  P05  19.57- 22.62  kare  587- 679  w32-38  İnsanlar ve atlar yapışkan dalganın içinde kaldı.
+  P06  22.94- 24.56  kare  688- 737  w39-43  Yirmi bir kişi hayatını kaybetti.
+  P07  24.98- 26.26  kare  749- 788  w44-46  Temizlik haftalar sürdü.
+  P08  26.56- 31.22  kare  797- 937  w47-55  Yaşlı Bostonlular sıcak günlerde hâlâ melas kokusu aldıklarını söylüyordu.
+toplam kare (30 fps): 977
