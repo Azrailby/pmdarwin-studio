@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Bir koku aldın ve bir anda yıllar önceki bir güne döndün.",
+  "s": 0.05,
+  "e": 3.44,
+  "w0": 0,
+  "w1": 10
+ },
+ {
+  "text": "Neden?",
+  "s": 4.32,
+  "e": 4.52,
+  "w0": 11,
+  "w1": 11
+ },
+ {
+  "text": "Görme ve işitme sinyalleri beyinde önce bir aktarma merkezinden geçiyor.",
+  "s": 5.06,
+  "e": 9.3,
+  "w0": 12,
+  "w1": 21
+ },
+ {
+  "text": "Koku ise bu durağı atlıyor.",
+  "s": 9.71,
+  "e": 11.16,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "Doğrudan duyguları yöneten amigdalaya ve anıları saklayan hipokampüse gidiyor.",
+  "s": 11.57,
+  "e": 16.34,
+  "w0": 27,
+  "w1": 35
+ },
+ {
+  "text": "Bu yüzden kokuyla gelen anılar daha canlı ve daha duygusal.",
+  "s": 17.98,
+  "e": 21.42,
+  "w0": 36,
+  "w1": 45
+ },
+ {
+  "text": "Bir kek kokusu bile seni çocukluğuna ışınlayabilir.",
+  "s": 21.85,
+  "e": 24.4,
+  "w0": 46,
+  "w1": 52
+ }
+]
