@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 31.47 sn · 55 kelime · 9 parça · Whisper eşleşen 54/55
+  P00   0.05-  4.44  kare    2- 133  w0-12  Bin dokuz yüz sekiz sabahı Sibirya'da bir patlama seksen milyon ağacı yere yatırdı.
+  P01   5.79-  7.06  kare  174- 212  w13-16  Ama yerde krater yok.
+  P02   7.47-  7.72  kare  224- 232  w17-17  Nasıl?
+  P03   8.19- 10.82  kare  246- 325  w18-25  Uzaydan gelen bir göktaşı ya da kuyruklu yıldız,
+  P04  10.99- 12.64  kare  330- 379  w26-29  yere çarpmadan havada patladı.
+  P05  14.32- 16.56  kare  430- 497  w30-34  Patlama yüzlerce atom bombası gücündeydi.
+  P06  18.34- 21.60  kare  550- 648  w35-42  İki bin kilometrekareden fazla orman bir anda devrildi.
+  P07  21.91- 25.56  kare  657- 767  w43-48  Ağaçlar patlamanın merkezinden dışarıya doğru dizilmişti.
+  P08  25.93- 28.56  kare  778- 857  w49-54  Neyse ki bölgede neredeyse kimse yaşamıyordu.
+toplam kare (30 fps): 975

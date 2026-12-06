@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bin dokuz yüz sekiz sabahı Sibirya'da bir patlama seksen milyon ağacı yere yatırdı.",
+  "s": 0.05,
+  "e": 4.44,
+  "w0": 0,
+  "w1": 12
+ },
+ {
+  "text": "Ama yerde krater yok.",
+  "s": 5.79,
+  "e": 7.06,
+  "w0": 13,
+  "w1": 16
+ },
+ {
+  "text": "Nasıl?",
+  "s": 7.47,
+  "e": 7.72,
+  "w0": 17,
+  "w1": 17
+ },
+ {
+  "text": "Uzaydan gelen bir göktaşı ya da kuyruklu yıldız,",
+  "s": 8.19,
+  "e": 10.82,
+  "w0": 18,
+  "w1": 25
+ },
+ {
+  "text": "yere çarpmadan havada patladı.",
+  "s": 10.99,
+  "e": 12.64,
+  "w0": 26,
+  "w1": 29
+ },
+ {
+  "text": "Patlama yüzlerce atom bombası gücündeydi.",
+  "s": 14.32,
+  "e": 16.56,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "İki bin kilometrekareden fazla orman bir anda devrildi.",
+  "s": 18.34,
+  "e": 21.6,
+  "w0": 35,
+  "w1": 42
+ },
+ {
+  "text": "Ağaçlar patlamanın merkezinden dışarıya doğru dizilmişti.",
+  "s": 21.91,
+  "e": 25.56,
+  "w0": 43,
+  "w1": 48
+ },
+ {
+  "text": "Neyse ki bölgede neredeyse kimse yaşamıyordu.",
+  "s": 25.93,
+  "e": 28.56,
+  "w0": 49,
+  "w1": 54
+ }
+]
