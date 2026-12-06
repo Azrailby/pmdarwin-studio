@@ -215,6 +215,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1230a-kokteyl: hazır (06.12 13:24)
 - 1230b-kemik: hazır (06.12 13:27)
 - 1230c-everest: hazır (06.12 13:31)
+- 1231a-uzayyilbasi: hazır (06.12 13:35)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

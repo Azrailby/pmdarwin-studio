@@ -6,13 +6,13 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Yılbaşı gecesi uzay istasyonundasın. | KANCA (kare 0 dolu):  |
-| Kaç kez mutlu yıllar dersin? |  |
-| İstasyon Dünya'nın çevresini günde on altı kez dolaşıyor. |  |
-| Her doksan dakikada bir gün doğumu, bir gün batımı görüyorsun. |  |
-| Gece boyunca onlarca saat diliminin üstünden geçiyorsun. |  |
-| Astronotlar resmî olarak Greenwich saatini kullanıyor. |  |
-| Ama pencereden bakınca aşağıda yeni yıla giren şehirleri birer birer görebiliyorlar. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Yılbaşı gecesi uzay istasyonundasın. | KANCA: uzay istasyonu modülü, süzülen astronot kollarını açmış, konfetiler, 'MUTLU YILLAR · 2027' afişi, yuvarlak pencerede Dünya; 'UZAYDA YENİ YILA KAÇ KEZ GİRERSİN?' |
+| Kaç kez mutlu yıllar dersin? | Astronot parmaklarıyla sayıyor, '?'; 'KAÇ KEZ "MUTLU YILLAR" DERSİN?' |
+| İstasyon Dünya'nın çevresini günde on altı kez dolaşıyor. | Dışarıdan Dünya ve sarı yörünge halkası, istasyon dönüyor; sayaç '16 TUR / GÜN' |
+| Her doksan dakikada bir gün doğumu, bir gün batımı görüyorsun. | Dünya ufkunun üstünde istasyon, arkada Güneş doğup batıyor; turuncu → mor ton; 'HER 90 DAKİKADA BİR GÜN DOĞUMU / BİR GÜN BATIMI' |
+| Gece boyunca onlarca saat diliminin üstünden geçiyorsun. | Saat dilimi çizgili Dünya, istasyon üstünden geçerken farklı dilimlerde havai fişek patlamaları; 'ONLARCA SAAT DİLİMİNİN ÜSTÜNDEN' |
+| Astronotlar resmî olarak Greenwich saatini kullanıyor. | Modül duvarında 'GMT' saati, astronotlar; 'RESMÎ SAAT: GREENWICH (GMT)' + 'İSTASYONDA ORTAK SAAT' kartı |
+| Ama pencereden bakınca aşağıda yeni yıla giren şehirleri birer birer görebiliyorlar. | Astronot pencereye uzanıyor; dışarıdan Dünya'da şehirler sırayla havai fişekle yeni yıla giriyor ('BİRER BİRER!'); son 0,7 sn beyaz geçişle kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Uzay İstasyonundaki Astronot Yeni Yıla Kaç Kez Girer?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): İstasyon Dünya'nın çevresini günde 16 kez dolaşıyor; mürettebat Greenwich saatini kullanıyor ama gece boyunca birçok saat diliminin yılbaşının üstünden geçiyor. Kaynak: NASA – ISS

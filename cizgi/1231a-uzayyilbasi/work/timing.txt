@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.58 sn · 51 kelime · 8 parça · Whisper eşleşen 50/51
+  P00   0.04-  2.26  kare    1-  68  w0-3  Yılbaşı gecesi uzay istasyonundasın.
+  P01   2.55-  4.06  kare   76- 122  w4-8  Kaç kez mutlu yıllar dersin?
+  P02   5.29-  8.50  kare  159- 255  w9-16  İstasyon Dünya'nın çevresini günde on altı kez dolaşıyor.
+  P03   8.90- 10.80  kare  267- 324  w17-22  Her doksan dakikada bir gün doğumu,
+  P04  11.00- 12.04  kare  330- 361  w23-26  bir gün batımı görüyorsun.
+  P05  12.40- 15.48  kare  372- 464  w27-33  Gece boyunca onlarca saat diliminin üstünden geçiyorsun.
+  P06  15.94- 19.66  kare  478- 590  w34-39  Astronotlar resmî olarak Greenwich saatini kullanıyor.
+  P07  20.04- 25.34  kare  601- 760  w40-50  Ama pencereden bakınca aşağıda yeni yıla giren şehirleri birer birer görebiliyorlar.
+toplam kare (30 fps): 798

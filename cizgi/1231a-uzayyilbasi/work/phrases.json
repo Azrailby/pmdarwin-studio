@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Yılbaşı gecesi uzay istasyonundasın.",
+  "s": 0.04,
+  "e": 2.26,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Kaç kez mutlu yıllar dersin?",
+  "s": 2.55,
+  "e": 4.06,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "İstasyon Dünya'nın çevresini günde on altı kez dolaşıyor.",
+  "s": 5.29,
+  "e": 8.5,
+  "w0": 9,
+  "w1": 16
+ },
+ {
+  "text": "Her doksan dakikada bir gün doğumu,",
+  "s": 8.9,
+  "e": 10.8,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "bir gün batımı görüyorsun.",
+  "s": 11.0,
+  "e": 12.04,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Gece boyunca onlarca saat diliminin üstünden geçiyorsun.",
+  "s": 12.4,
+  "e": 15.48,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "Astronotlar resmî olarak Greenwich saatini kullanıyor.",
+  "s": 15.94,
+  "e": 19.66,
+  "w0": 34,
+  "w1": 39
+ },
+ {
+  "text": "Ama pencereden bakınca aşağıda yeni yıla giren şehirleri birer birer görebiliyorlar.",
+  "s": 20.04,
+  "e": 25.34,
+  "w0": 40,
+  "w1": 50
+ }
+]
