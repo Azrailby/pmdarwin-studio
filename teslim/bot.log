@@ -690,3 +690,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 08:52:55  claude: başlatıldı (pid 13396) işler: 1226b-misir, 1226c-carrington, 1227a-uyusma, 1227b-olbers, 1227c-maraton, 1228a-koku, 1228b-karinca, 1228c-melas, 1229a-orumcek, 1229b-sinestezi, 1229c-ayizi, 1230a-kokteyl, 1230b-kemik, 1230c-everest, 1231a-uzayyilbasi, 1231b-ilkyilbasi, 1231c-havaifisek
 2026-12-06 08:53:04  1222b-elma: başladı
 2026-12-06 08:56:11  1222b-elma: bitti (187 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 08:56:44  1222c-krakatoa: başladı
+2026-12-06 09:03:03  1222c-krakatoa: bitti (379 sn) |   QA sayfas�: out/qa_sheet.jpg
