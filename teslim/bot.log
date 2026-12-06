@@ -708,3 +708,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 09:23:58  1225a-noel: bitti (152 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 09:24:22  1225b-sivrisinek: başladı
 2026-12-06 09:26:38  1225b-sivrisinek: bitti (136 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 09:27:05  1225c-ucusan: başladı
+2026-12-06 09:29:19  1225c-ucusan: bitti (134 sn) |   QA sayfas�: out/qa_sheet.jpg
