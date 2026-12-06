@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Sahra'nın ortasında,",
+  "s": 0.06,
+  "e": 1.28,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "dört yüz kilometre boyunca tek bir ağaç vardı.",
+  "s": 1.67,
+  "e": 4.08,
+  "w0": 2,
+  "w1": 9
+ },
+ {
+  "text": "Adı Ténéré Ağacı.",
+  "s": 4.47,
+  "e": 5.4,
+  "w0": 10,
+  "w1": 12
+ },
+ {
+  "text": "Çölde kervanlara yol gösteren tek işaretti.",
+  "s": 5.77,
+  "e": 8.36,
+  "w0": 13,
+  "w1": 18
+ },
+ {
+  "text": "Kökleri otuz metreden fazla derine iniyor ve suya ulaşıyordu.",
+  "s": 10.86,
+  "e": 14.06,
+  "w0": 19,
+  "w1": 27
+ },
+ {
+  "text": "Yüzyıllarca kum fırtınalarına dayandı.",
+  "s": 14.42,
+  "e": 16.78,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "Bin dokuz yüz yetmiş üçte bir kamyon şoförü ona çarptı ve devirdi.",
+  "s": 17.09,
+  "e": 21.4,
+  "w0": 32,
+  "w1": 43
+ },
+ {
+  "text": "Kilometrelerce boş çölde,",
+  "s": 21.88,
+  "e": 23.4,
+  "w0": 44,
+  "w1": 46
+ },
+ {
+  "text": "tek ağaca.",
+  "s": 23.69,
+  "e": 24.18,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "Bugün yerinde metal bir heykel duruyor.",
+  "s": 24.54,
+  "e": 26.72,
+  "w0": 49,
+  "w1": 54
+ }
+]

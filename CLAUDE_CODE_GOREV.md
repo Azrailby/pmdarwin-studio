@@ -189,6 +189,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1223c-tunguska: hazır (06.12 08:07)
 - 1224a-mikrodalga: hazır (06.12 08:13)
 - 1224b-bayilma: hazır (06.12 08:20)
+- 1224c-tenere: hazır (06.12 08:26)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

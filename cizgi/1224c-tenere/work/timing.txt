@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.11 sn · 55 kelime · 10 parça · Whisper eşleşen 54/55
+  P00   0.06-  1.28  kare    2-  38  w0-1  Sahra'nın ortasında,
+  P01   1.67-  4.08  kare   50- 122  w2-9  dört yüz kilometre boyunca tek bir ağaç vardı.
+  P02   4.47-  5.40  kare  134- 162  w10-12  Adı Ténéré Ağacı.
+  P03   5.77-  8.36  kare  173- 251  w13-18  Çölde kervanlara yol gösteren tek işaretti.
+  P04  10.86- 14.06  kare  326- 422  w19-27  Kökleri otuz metreden fazla derine iniyor ve suya ulaşıyordu.
+  P05  14.42- 16.78  kare  433- 503  w28-31  Yüzyıllarca kum fırtınalarına dayandı.
+  P06  17.09- 21.40  kare  513- 642  w32-43  Bin dokuz yüz yetmiş üçte bir kamyon şoförü ona çarptı ve devirdi.
+  P07  21.88- 23.40  kare  656- 702  w44-46  Kilometrelerce boş çölde,
+  P08  23.69- 24.18  kare  711- 725  w47-48  tek ağaca.
+  P09  24.54- 26.72  kare  736- 802  w49-54  Bugün yerinde metal bir heykel duruyor.
+toplam kare (30 fps): 844
