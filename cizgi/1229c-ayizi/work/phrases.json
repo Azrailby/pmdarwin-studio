@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Ay'a bastın.",
+  "s": 0.06,
+  "e": 0.78,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "Ayak izin sen öldükten çok sonra bile orada olacak.",
+  "s": 1.17,
+  "e": 3.88,
+  "w0": 2,
+  "w1": 10
+ },
+ {
+  "text": "Ay'da hava yok.",
+  "s": 4.29,
+  "e": 5.02,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "Rüzgâr esmiyor,",
+  "s": 5.43,
+  "e": 6.32,
+  "w0": 14,
+  "w1": 15
+ },
+ {
+  "text": "yağmur yağmıyor.",
+  "s": 6.69,
+  "e": 7.64,
+  "w0": 16,
+  "w1": 17
+ },
+ {
+  "text": "Apollo astronotlarının yarım asır önce bıraktığı izler bugün hâlâ duruyor.",
+  "s": 8.07,
+  "e": 12.84,
+  "w0": 18,
+  "w1": 27
+ },
+ {
+  "text": "Onları silecek tek şey uzaydan düşen minik taşlar.",
+  "s": 13.2,
+  "e": 16.32,
+  "w0": 28,
+  "w1": 35
+ },
+ {
+  "text": "Ama bu çok yavaş.",
+  "s": 16.69,
+  "e": 17.64,
+  "w0": 36,
+  "w1": 39
+ },
+ {
+  "text": "Bilim insanlarına göre bu ayak izleri milyonlarca yıl orada kalacak.",
+  "s": 18.11,
+  "e": 21.66,
+  "w0": 40,
+  "w1": 49
+ }
+]

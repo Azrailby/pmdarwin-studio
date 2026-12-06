@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 21.94 sn · 50 kelime · 9 parça · Whisper eşleşen 49/50
+  P00   0.06-  0.78  kare    2-  23  w0-1  Ay'a bastın.
+  P01   1.17-  3.88  kare   35- 116  w2-10  Ayak izin sen öldükten çok sonra bile orada olacak.
+  P02   4.29-  5.02  kare  129- 151  w11-13  Ay'da hava yok.
+  P03   5.43-  6.32  kare  163- 190  w14-15  Rüzgâr esmiyor,
+  P04   6.69-  7.64  kare  201- 229  w16-17  yağmur yağmıyor.
+  P05   8.07- 12.84  kare  242- 385  w18-27  Apollo astronotlarının yarım asır önce bıraktığı izler bugün hâlâ duruyor.
+  P06  13.20- 16.32  kare  396- 490  w28-35  Onları silecek tek şey uzaydan düşen minik taşlar.
+  P07  16.69- 17.64  kare  501- 529  w36-39  Ama bu çok yavaş.
+  P08  18.11- 21.66  kare  543- 650  w40-49  Bilim insanlarına göre bu ayak izleri milyonlarca yıl orada kalacak.
+toplam kare (30 fps): 689

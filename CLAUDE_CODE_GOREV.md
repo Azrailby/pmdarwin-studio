@@ -211,6 +211,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1228c-melas: hazır (06.12 13:10)
 - 1229a-orumcek: hazır (06.12 13:15)
 - 1229b-sinestezi: hazır (06.12 13:18)
+- 1229c-ayizi: hazır (06.12 13:21)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
