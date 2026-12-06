@@ -63,6 +63,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Çocuk (build kid) kartının yüzü ~1,3 m'de kalır; kamera 1,5 m+ yüksekten bakınca yüz altyazı hizasına (%65) düşer → kamerayı ~1,15–1,2 m'ye indir ya da çocuğu tabure/sandalyeye çıkar (sandalye sırtı kameradan uzakta: rot 0) (1226b, 1228a).
 - Sokak sahnesinde (S.row iki yanda, z ±9) kamerayı z ±4 dışına koyma: binaların içinde kalır, kare kahverengi duvar olur. Geniş plan için sokak ekseninde yüksekten (y 20+, z≈2) çek (1228c).
 - Yüzü altyazının (%65) üstüne çıkarmak için bakış noktasını (look y) yüzün ALTINA indir; look'u yukarı kaldırmak yüzü aşağı iter (1228c).
+- Yatakta uyuyan: kartı roll ile yatırma (yüz yan döner). Yatağı z ekseninde kur, kamerayı ayak ucuna koy, kartı dik bırakıp battaniye kutusunun arkasına göm; yetişkin kartında baş merkezi ≈ pos.y + 1,46 m (1229a).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -209,6 +210,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1228b-karinca: hazır (06.12 13:04)
 - 1228c-melas: hazır (06.12 13:10)
 - 1229a-orumcek: hazır (06.12 13:15)
+- 1229b-sinestezi: hazır (06.12 13:18)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

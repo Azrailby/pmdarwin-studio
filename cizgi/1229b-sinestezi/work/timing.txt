@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.18 sn · 54 kelime · 10 parça · Whisper eşleşen 54/54
+  P00   0.04-  2.94  kare    1-  88  w0-7  Bazı insanlar bir notayı duyunca bir renk görüyor.
+  P01   3.29-  5.50  kare   99- 165  w8-13  Bazıları için A harfi hep kırmızı,
+  P02   5.64-  6.82  kare  169- 205  w14-17  beş sayısı hep yeşil.
+  P03   7.12-  8.34  kare  214- 250  w18-20  Buna sinestezi deniyor.
+  P04   8.77- 11.16  kare  263- 335  w21-26  Beyinde duyular arasında fazladan bağlantılar var.
+  P05  11.51- 13.90  kare  345- 417  w27-33  Bir duyu uyarılınca diğeri de devreye giriyor.
+  P06  14.29- 16.34  kare  429- 490  w34-38  Bazıları kelimelerin tadını bile alıyor.
+  P07  16.77- 18.46  kare  503- 554  w39-43  İnsanların küçük bir kısmı böyle.
+  P08  18.89- 20.38  kare  567- 611  w44-48  Çoğu bunu farkında bile değil.
+  P09  20.73- 22.86  kare  622- 686  w49-53  Herkesin dünyayı böyle gördüğünü sanıyor.
+toplam kare (30 fps): 726

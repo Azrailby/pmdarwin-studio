@@ -6,15 +6,15 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bazı insanlar bir notayı duyunca bir renk görüyor. | KANCA (kare 0 dolu):  |
-| Bazıları için A harfi hep kırmızı, beş sayısı hep yeşil. |  |
-| Buna sinestezi deniyor. |  |
-| Beyinde duyular arasında fazladan bağlantılar var. |  |
-| Bir duyu uyarılınca diğeri de devreye giriyor. |  |
-| Bazıları kelimelerin tadını bile alıyor. |  |
-| İnsanların küçük bir kısmı böyle. |  |
-| Çoğu bunu farkında bile değil. |  |
-| Herkesin dünyayı böyle gördüğünü sanıyor. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Bazı insanlar bir notayı duyunca bir renk görüyor. | KANCA: müzik odasında piyano çalan Ada, tuşlardan gökkuşağı renkli küreler yükseliyor; 'SESLERİ RENK OLARAK GÖRENLER' + 'BİR NOTA = BİR RENK' kartı, renk lekeleri |
+| Bazıları için A harfi hep kırmızı, beş sayısı hep yeşil. | Masada harf blokları: 'A' anında A bloğu kırmızıya, 'beş' anında 5 bloğu yeşile dönüp zıplıyor; 'A HARFİ HEP KIRMIZI / 5 SAYISI HEP YEŞİL' |
+| Buna sinestezi deniyor. | Ada sevinçle kollarını kaldırıyor, renk patlaması; gökkuşağı renkli 'SİNESTEZİ' yazısı |
+| Beyinde duyular arasında fazladan bağlantılar var. | Saydam beyinde SES, RENK, TAT, HARF merkezleri; aralarında fazladan ışıklı bağlantılar tek tek çiziliyor; 'FAZLADAN BAĞLANTI' |
+| Bir duyu uyarılınca diğeri de devreye giriyor. | Işık topu SES merkezine giriyor, bağlantıdan RENK merkezine sıçrıyor, RENK parlıyor; 'BİR DUYU UYARILINCA DİĞERİ DE DEVREDE!' |
+| Bazıları kelimelerin tadını bile alıyor. | Ada 'KİTAP' diyor (konuşma balonu), yanında çilek beliriyor; 'KELİMELERİN TADINI BİLE ALIYOR' + örnek notu |
+| İnsanların küçük bir kısmı böyle. | Meydanda gri insan figürlerinden oluşan kalabalık, içlerinden yalnız ikisi renkli ve parlıyor; 'İNSANLARIN KÜÇÜK BİR KISMI' |
+| Çoğu bunu farkında bile değil. | Ada omuz silkiyor, '?'; 'ÇOĞU BUNUN FARKINDA BİLE DEĞİL' |
+| Herkesin dünyayı böyle gördüğünü sanıyor. | Piyano başında gülen Ada, renk lekeleri; 'HERKESİN DÜNYAYI BÖYLE GÖRDÜĞÜNÜ SANIYOR'; kamera kanca kadrajına kayıp son 0,7 sn beyaz geçişle döngüye bağlanıyor |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Bazı İnsanlar Sesleri Neden Renk Olarak Görür?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Sinestezi: duyular arasında fazladan bağlantılar; insanların küçük bir kısmında harfler, sayılar veya sesler renkli algılanıyor. Kaynak: Ramachandran & Hubbard 2001; Harvard Medical School
