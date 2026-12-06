@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.92 sn · 54 kelime · 8 parça · Whisper eşleşen 54/54
+  P00   0.04-  3.00  kare    1-  90  w0-7  Tavaya koyduğun sert mısır taneleri bir anda patlıyor.
+  P01   4.13-  4.34  kare  124- 130  w8-8  Neden?
+  P02   4.82-  6.60  kare  145- 198  w9-14  Her tanenin içinde biraz su var.
+  P03   6.93- 11.08  kare  208- 332  w15-24  Isındıkça su buhara dönüşüyor ama sert kabuk onu dışarı bırakmıyor.
+  P04  11.45- 12.40  kare  344- 372  w25-26  Basınç yükseliyor.
+  P05  12.77- 16.28  kare  383- 488  w27-34  Yaklaşık yüz seksen derecede kabuk dayanamıyor ve yırtılıyor.
+  P06  16.64- 21.56  kare  499- 647  w35-48  İçerideki nişasta bir anda köpük gibi şişiyor ve soğuyunca o çıtır patlamış mısır oluyor.
+  P07  22.07- 23.64  kare  662- 709  w49-53  Pat sesi buharın kaçma sesi.
+toplam kare (30 fps): 748

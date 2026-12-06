@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Tavaya koyduğun sert mısır taneleri bir anda patlıyor.",
+  "s": 0.04,
+  "e": 3.0,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Neden?",
+  "s": 4.13,
+  "e": 4.34,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "Her tanenin içinde biraz su var.",
+  "s": 4.82,
+  "e": 6.6,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Isındıkça su buhara dönüşüyor ama sert kabuk onu dışarı bırakmıyor.",
+  "s": 6.93,
+  "e": 11.08,
+  "w0": 15,
+  "w1": 24
+ },
+ {
+  "text": "Basınç yükseliyor.",
+  "s": 11.45,
+  "e": 12.4,
+  "w0": 25,
+  "w1": 26
+ },
+ {
+  "text": "Yaklaşık yüz seksen derecede kabuk dayanamıyor ve yırtılıyor.",
+  "s": 12.77,
+  "e": 16.28,
+  "w0": 27,
+  "w1": 34
+ },
+ {
+  "text": "İçerideki nişasta bir anda köpük gibi şişiyor ve soğuyunca o çıtır patlamış mısır oluyor.",
+  "s": 16.64,
+  "e": 21.56,
+  "w0": 35,
+  "w1": 48
+ },
+ {
+  "text": "Pat sesi buharın kaçma sesi.",
+  "s": 22.07,
+  "e": 23.64,
+  "w0": 49,
+  "w1": 53
+ }
+]
