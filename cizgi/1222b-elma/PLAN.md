@@ -6,16 +6,16 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Elmayı çekirdeğiyle birlikte yedin. | KANCA (kare 0 dolu):  |
-| Zehirlenir misin? |  |
-| Hayır. |  |
-| Elma çekirdeğinde amigdalin adında bir madde var. |  |
-| Çiğnenip ezilirse vücutta siyanüre dönüşebiliyor. |  |
-| Ama birkaç çekirdek çok az. |  |
-| Üstelik bütün yutulan çekirdekler sindirilmeden dışarı çıkıyor. |  |
-| Zarar görmek için çok sayıda çekirdeği öğütüp yemen gerekir. |  |
-| Yani yanlışlıkla yuttuğun birkaç çekirdek için endişelenme. |  |
-| Sadece onları öğütüp smoothie yapma. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Elmayı çekirdeğiyle birlikte yedin. | KANCA: mutfak masası, Berk ısırılmış elmaya endişeyle bakıyor, elinde çekirdekler; 'ELMA ÇEKİRDEĞİ YUTTUN / ZEHİRLENİR MİSİN?' |
+| Zehirlenir misin? | Berk paniğe kapılıyor (ünlem), sonra masadaki çekirdeklere yakın plan; 'ZEHİRLENİR MİSİN?' |
+| Hayır. | Berk rahat yüz, 'HAYIR' damgası |
+| Elma çekirdeğinde amigdalin adında bir madde var. | Şema odası: dev çekirdek kesiti, etrafında yeşil moleküller; 'ÇEKİRDEĞİN İÇİNDE AMİGDALİN VAR' |
+| Çiğnenip ezilirse vücutta siyanüre dönüşebiliyor. | Havanda ezilen çekirdek; 'ÇİĞNENİP EZİLİRSE SİYANÜRE DÖNÜŞEBİLİR' + 'BUNU DENEME' |
+| Ama birkaç çekirdek çok az. | Masada 3 çekirdek yakın plan, risk göstergesi ZARARSIZ ucunda; 'BİRKAÇ ÇEKİRDEK ÇOK AZ' |
+| Üstelik bütün yutulan çekirdekler sindirilmeden dışarı çıkıyor. | Sindirim borusu şeması, çekirdekler bütün hâlde akıp gidiyor; 'SİNDİRİLMEDEN ÇIKAR' + 'SERT KABUK' kartı |
+| Zarar görmek için çok sayıda çekirdeği öğütüp yemen gerekir. | Masada çekirdek yığını büyüyor, havan, gösterge TEHLİKE'ye kayıyor; 'ÇOK SAYIDA ÖĞÜTÜP YEMEN GEREKİR' |
+| Yani yanlışlıkla yuttuğun birkaç çekirdek için endişelenme. | Berk gülümsüyor, elma dönüyor; 'ENDİŞELENME' |
+| Sadece onları öğütüp smoothie yapma. | Blender içinde dönen çekirdekler, çarpı; 'SMOOTHIE YAPMA' + 'BUNU DENEME'; son 0,7 sn beyaz geçişle kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("Elma Çekirdeği Yutsan Zehirlenir misin?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Çekirdeklerde amigdalin var ama birkaç tanesi zararsız; zehir ancak çok sayıda çekirdek çiğnenip ezilince ortaya çıkıyor. Kaynak: Agency for Toxic Substances and Disease Registry; Healthline

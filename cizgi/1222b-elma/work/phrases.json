@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Elmayı çekirdeğiyle birlikte yedin.",
+  "s": 0.04,
+  "e": 1.88,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Zehirlenir misin?",
+  "s": 2.28,
+  "e": 3.0,
+  "w0": 4,
+  "w1": 5
+ },
+ {
+  "text": "Hayır.",
+  "s": 6.35,
+  "e": 6.56,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "Elma çekirdeğinde amigdalin adında bir madde var.",
+  "s": 7.02,
+  "e": 9.8,
+  "w0": 7,
+  "w1": 13
+ },
+ {
+  "text": "Çiğnenip ezilirse vücutta siyanüre dönüşebiliyor.",
+  "s": 10.22,
+  "e": 13.1,
+  "w0": 14,
+  "w1": 18
+ },
+ {
+  "text": "Ama birkaç çekirdek çok az.",
+  "s": 13.6,
+  "e": 15.28,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Üstelik bütün yutulan çekirdekler sindirilmeden dışarı çıkıyor.",
+  "s": 15.67,
+  "e": 19.08,
+  "w0": 24,
+  "w1": 30
+ },
+ {
+  "text": "Zarar görmek için çok sayıda çekirdeği öğütüp yemen gerekir.",
+  "s": 19.46,
+  "e": 22.6,
+  "w0": 31,
+  "w1": 39
+ },
+ {
+  "text": "Yani yanlışlıkla yuttuğun birkaç çekirdek için endişelenme.",
+  "s": 22.94,
+  "e": 26.34,
+  "w0": 40,
+  "w1": 46
+ },
+ {
+  "text": "Sadece onları öğütüp smoothie yapma.",
+  "s": 26.73,
+  "e": 28.94,
+  "w0": 47,
+  "w1": 51
+ }
+]

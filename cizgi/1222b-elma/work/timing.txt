@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.20 sn · 52 kelime · 10 parça · Whisper eşleşen 52/52
+  P00   0.04-  1.88  kare    1-  56  w0-3  Elmayı çekirdeğiyle birlikte yedin.
+  P01   2.28-  3.00  kare   68-  90  w4-5  Zehirlenir misin?
+  P02   6.35-  6.56  kare  190- 197  w6-6  Hayır.
+  P03   7.02-  9.80  kare  211- 294  w7-13  Elma çekirdeğinde amigdalin adında bir madde var.
+  P04  10.22- 13.10  kare  307- 393  w14-18  Çiğnenip ezilirse vücutta siyanüre dönüşebiliyor.
+  P05  13.60- 15.28  kare  408- 458  w19-23  Ama birkaç çekirdek çok az.
+  P06  15.67- 19.08  kare  470- 572  w24-30  Üstelik bütün yutulan çekirdekler sindirilmeden dışarı çıkıyor.
+  P07  19.46- 22.60  kare  584- 678  w31-39  Zarar görmek için çok sayıda çekirdeği öğütüp yemen gerekir.
+  P08  22.94- 26.34  kare  688- 790  w40-46  Yani yanlışlıkla yuttuğun birkaç çekirdek için endişelenme.
+  P09  26.73- 28.94  kare  802- 868  w47-51  Sadece onları öğütüp smoothie yapma.
+toplam kare (30 fps): 906
