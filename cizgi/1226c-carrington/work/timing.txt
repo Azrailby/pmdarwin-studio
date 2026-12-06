@@ -1,0 +1,9 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.63 sn · 54 kelime · 7 parça · Whisper eşleşen 48/54
+  P00   0.04-  4.68  kare    1- 140  w0-11  Bin sekiz yüz elli dokuzda bir güneş fırtınası telgraf tellerinden kıvılcımlar çıkardı.
+  P01   5.05-  9.94  kare  152- 298  w12-22  Güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı.
+  P02  10.31- 12.52  kare  309- 376  w23-27  Kutup ışıkları Karayipler'den bile görüldü.
+  P03  12.86- 15.14  kare  386- 454  w28-31  Bazı telgraf operatörleri çarpıldı.
+  P04  15.52- 17.64  kare  466- 529  w32-36  Bazı hatlar pil bağlanmadan çalıştı.
+  P05  18.02- 22.30  kare  541- 669  w37-46  Bugün aynı fırtına olsa elektrik şebekeleri ve uydular zarar görebilirdi.
+  P06  22.65- 25.26  kare  680- 758  w47-53  Bilim insanları güneşi bu yüzden sürekli izliyor.
+toplam kare (30 fps): 799

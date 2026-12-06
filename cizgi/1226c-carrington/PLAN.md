@@ -6,13 +6,13 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bin sekiz yüz elli dokuzda bir güneş fırtınası telgraf tellerinden kıvılcımlar çıkardı. | KANCA (kare 0 dolu):  |
-| Güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı. |  |
-| Kutup ışıkları Karayipler'den bile görüldü. |  |
-| Bazı telgraf operatörleri çarpıldı. |  |
-| Bazı hatlar pil bağlanmadan çalıştı. |  |
-| Bugün aynı fırtına olsa elektrik şebekeleri ve uydular zarar görebilirdi. |  |
-| Bilim insanları güneşi bu yüzden sürekli izliyor. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Bin sekiz yüz elli dokuzda bir güneş fırtınası telgraf tellerinden kıvılcımlar çıkardı. | KANCA: gece telgraf direği, arkada kırmızı-yeşil kutup ışıkları, izolatörlerden kıvılcımlar; '1859 GÜNEŞ FIRTINASI / TELGRAFLARI YAKTI / BUGÜN OLSA?'; 'tellerinden' ile yakın plan kıvılcım + '1859 · CARRINGTON OLAYI' kartı |
+| Güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı. | Uzayda Güneş yakın plan, 'patlama' anında dev ark + flaş; sonra Güneş'ten Dünya'ya parçacık akışı, çarpınca kutupta yeşil halka; 'ELEKTRİK YÜKLÜ PARÇACIKLAR → DÜNYA' |
+| Kutup ışıkları Karayipler'den bile görüldü. | Karayip sahili, palmiyeler; iki ada sakini gökyüzündeki ışıkları gösteriyor; 'KUTUP IŞIKLARI KARAYİPLER'DEN BİLE' |
+| Bazı telgraf operatörleri çarpıldı. | 1859 telgraf ofisi, operatör telgraf anahtarında; 'çarpıldı' anında mavi kıvılcım, sarsıntı; 'ÇARPILDI!' damgası |
+| Bazı hatlar pil bağlanmadan çalıştı. | Masada pil kavanozları, kablo çıkarılıyor (çarpı), telgraf yine tıkırdıyor (onay); 'PİL BAĞLI DEĞİL / HAT YİNE ÇALIŞTI!' |
+| Bugün aynı fırtına olsa elektrik şebekeleri ve uydular zarar görebilirdi. | Bugün: gece şehir, trafo ve direk kıvılcımlı, ışıklar titreyip kararıyor ('ELEKTRİK ŞEBEKELERİ'); 'uydular' ile uzayda parçacıklara çarpan uydu takla atıyor ('ZARAR GÖREBİLİRDİ') |
+| Bilim insanları güneşi bu yüzden sürekli izliyor. | Kontrol odası: dev ekranda canlı Güneş, bilim insanı gösteriyor; 'GÜNEŞ SÜREKLİ İZLENİYOR' + 'UZAY HAVA DURUMU' kartı; son 0,7 sn beyaz geçişle kanca direğine döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("1859'da Güneş Fırtınası Telgrafları Yaktı. Bugün Olsa?" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Carrington olayında kutup ışıkları Karayipler'den görüldü, telgraf telleri kıvılcım saçtı. Bugün olsa elektrik şebekeleri ve uydular etkilenirdi. Kaynak: NASA; NOAA Space Weather Prediction Center

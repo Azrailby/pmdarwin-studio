@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Bin sekiz yüz elli dokuzda bir güneş fırtınası telgraf tellerinden kıvılcımlar çıkardı.",
+  "s": 0.04,
+  "e": 4.68,
+  "w0": 0,
+  "w1": 11
+ },
+ {
+  "text": "Güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı.",
+  "s": 5.05,
+  "e": 9.94,
+  "w0": 12,
+  "w1": 22
+ },
+ {
+  "text": "Kutup ışıkları Karayipler'den bile görüldü.",
+  "s": 10.31,
+  "e": 12.52,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Bazı telgraf operatörleri çarpıldı.",
+  "s": 12.86,
+  "e": 15.14,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "Bazı hatlar pil bağlanmadan çalıştı.",
+  "s": 15.52,
+  "e": 17.64,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Bugün aynı fırtına olsa elektrik şebekeleri ve uydular zarar görebilirdi.",
+  "s": 18.02,
+  "e": 22.3,
+  "w0": 37,
+  "w1": 46
+ },
+ {
+  "text": "Bilim insanları güneşi bu yüzden sürekli izliyor.",
+  "s": 22.65,
+  "e": 25.26,
+  "w0": 47,
+  "w1": 53
+ }
+]
