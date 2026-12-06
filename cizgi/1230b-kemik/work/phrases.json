@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Uyluk kemiğin sandığından çok daha sağlam.",
+  "s": 0.04,
+  "e": 2.22,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Basınca dayanıklılıkta sıradan betonu kat kat geçiyor.",
+  "s": 2.51,
+  "e": 5.66,
+  "w0": 6,
+  "w1": 12
+ },
+ {
+  "text": "Bir uyluk kemiği üstüne binen tonlarca yükü taşıyabiliyor.",
+  "s": 6.0,
+  "e": 9.12,
+  "w0": 13,
+  "w1": 20
+ },
+ {
+  "text": "Üstelik betonun aksine esniyor ve kendini onarabiliyor.",
+  "s": 11.1,
+  "e": 14.36,
+  "w0": 21,
+  "w1": 27
+ },
+ {
+  "text": "Peki kemikler neden kırılıyor?",
+  "s": 14.81,
+  "e": 16.4,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "Çünkü yandan gelen darbelere ve bükülmeye karşı aynı güçlü değil.",
+  "s": 16.85,
+  "e": 20.52,
+  "w0": 32,
+  "w1": 41
+ },
+ {
+  "text": "Düşerken kırılan kemik,",
+  "s": 22.61,
+  "e": 23.88,
+  "w0": 42,
+  "w1": 44
+ },
+ {
+  "text": "aslında yanlış yönden gelen kuvvete yenik düşüyor.",
+  "s": 24.17,
+  "e": 26.54,
+  "w0": 45,
+  "w1": 51
+ }
+]

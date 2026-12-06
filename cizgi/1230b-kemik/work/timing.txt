@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 34.68 sn · 52 kelime · 8 parça · Whisper eşleşen 52/52
+  P00   0.04-  2.22  kare    1-  67  w0-5  Uyluk kemiğin sandığından çok daha sağlam.
+  P01   2.51-  5.66  kare   75- 170  w6-12  Basınca dayanıklılıkta sıradan betonu kat kat geçiyor.
+  P02   6.00-  9.12  kare  180- 274  w13-20  Bir uyluk kemiği üstüne binen tonlarca yükü taşıyabiliyor.
+  P03  11.10- 14.36  kare  333- 431  w21-27  Üstelik betonun aksine esniyor ve kendini onarabiliyor.
+  P04  14.81- 16.40  kare  444- 492  w28-31  Peki kemikler neden kırılıyor?
+  P05  16.85- 20.52  kare  506- 616  w32-41  Çünkü yandan gelen darbelere ve bükülmeye karşı aynı güçlü değil.
+  P06  22.61- 23.88  kare  678- 716  w42-44  Düşerken kırılan kemik,
+  P07  24.17- 26.54  kare  725- 796  w45-51  aslında yanlış yönden gelen kuvvete yenik düşüyor.
+toplam kare (30 fps): 1071
