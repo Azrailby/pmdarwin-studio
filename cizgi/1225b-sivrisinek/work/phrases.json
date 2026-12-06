@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Aynı odadasınız ama sivrisinek hep seni ısırıyor.",
+  "s": 0.05,
+  "e": 2.92,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Şanssızlık değil.",
+  "s": 3.35,
+  "e": 4.16,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Sivrisinekler insanları karbondioksit,",
+  "s": 4.57,
+  "e": 6.88,
+  "w0": 9,
+  "w1": 11
+ },
+ {
+  "text": "vücut ısısı ve koku ile buluyor.",
+  "s": 7.05,
+  "e": 8.64,
+  "w0": 12,
+  "w1": 17
+ },
+ {
+  "text": "Bilim insanları bazı insanların derisinde belirli yağ asitlerinin çok daha fazla olduğunu buldu.",
+  "s": 9.08,
+  "e": 15.12,
+  "w0": 18,
+  "w1": 30
+ },
+ {
+  "text": "Bu insanlar sivrisinekler için mıknatıs gibi.",
+  "s": 15.43,
+  "e": 17.94,
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "text": "Üstelik bu koku yıllarca değişmiyor.",
+  "s": 18.84,
+  "e": 21.06,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Yani seni bugün seçen sivrisinek,",
+  "s": 21.47,
+  "e": 23.26,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "yıllar sonra da seçecek.",
+  "s": 23.63,
+  "e": 24.88,
+  "w0": 47,
+  "w1": 50
+ }
+]

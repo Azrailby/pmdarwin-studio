@@ -56,6 +56,9 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - S.table/S.desk üstü y=0,95'te; küçük nesneleri y≥0,95'e koy, yoksa masanın içinde kaybolur (1222b-elma çekirdekleri).
 - `put(o, …, s)` ölçeği setScalar ile ezer → `scale:[…]` ile şekillendirilmiş küre (çekirdek, beyin) küreye döner; şekilli parçayı bir grubun içine koy, put'u gruba uygula (1222b).
 - Beyin modeli: tümsekli küreler "köfte/kalça" gibi görünür; iki yarım küreye kıvrım çizgili canvas dokusu ver, kamerayı üstten-önden koy (1223a).
+- Karşılıklı iki taraf (siperler, takımlar) dar dikey kadraja sığmaz: yan yana x ±3 m içinde kur, geniş planı 11–13 m'den çek; çapraz kamera kartları kadraj dışına iter (1225a).
+- Kar zemini: T.stone tuğla deseni verir, "golden" ışık karı turuncuya boyar → T.sand("#eef2f8") + "day" ışığı + hafif mavi tint (1225a).
+- Mikrodalga/kutu içi çekim: karakteri kameradan ≥2,5 m uzak, x ofsetini ≤0,55 tut; yakın kamerada yan karakter kadrajdan taşar (1224a).
 - Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
 
 ## Sıra (yayın tarihine göre)
@@ -191,6 +194,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1224b-bayilma: hazır (06.12 08:20)
 - 1224c-tenere: hazır (06.12 08:26)
 - 1225a-noel: hazır (06.12 08:31)
+- 1225b-sivrisinek: hazır (06.12 08:35)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

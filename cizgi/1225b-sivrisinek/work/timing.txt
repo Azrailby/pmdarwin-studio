@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.17 sn · 51 kelime · 9 parça · Whisper eşleşen 51/51
+  P00   0.05-  2.92  kare    2-  88  w0-6  Aynı odadasınız ama sivrisinek hep seni ısırıyor.
+  P01   3.35-  4.16  kare  100- 125  w7-8  Şanssızlık değil.
+  P02   4.57-  6.88  kare  137- 206  w9-11  Sivrisinekler insanları karbondioksit,
+  P03   7.05-  8.64  kare  212- 259  w12-17  vücut ısısı ve koku ile buluyor.
+  P04   9.08- 15.12  kare  272- 454  w18-30  Bilim insanları bazı insanların derisinde belirli yağ asitlerinin çok daha fazla olduğunu buldu.
+  P05  15.43- 17.94  kare  463- 538  w31-36  Bu insanlar sivrisinekler için mıknatıs gibi.
+  P06  18.84- 21.06  kare  565- 632  w37-41  Üstelik bu koku yıllarca değişmiyor.
+  P07  21.47- 23.26  kare  644- 698  w42-46  Yani seni bugün seçen sivrisinek,
+  P08  23.63- 24.88  kare  709- 746  w47-50  yıllar sonra da seçecek.
+toplam kare (30 fps): 786
