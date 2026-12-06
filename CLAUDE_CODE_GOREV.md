@@ -53,6 +53,9 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - TTS bazen bir cümlenin arkasına 20–30 sn anlamsız ses ekliyor (1211c: ses 56 sn, P01→P02 arası 31 sn) → timing.txt'de parçalar arası >5 sn boşluk varsa ses_uret.py'yi o proje için yeniden çalıştır.
 - Whisper hizalaması ffmpeg ister; PATH'te yoksa zamanla sessizce atlanır ("Whisper hizalama" satırı çıkmaz). Çözüm: `imageio_ffmpeg/binaries/ffmpeg-*.exe`'yi geçici bir klasöre `ffmpeg.exe` adıyla kopyala, PATH'in başına ekle, `zamanla.py`'yi tekrar çalıştır.
 - Yatan karakter kartı yastık/battaniye kutusunun ARKASINDA kalırsa yüz kaybolur; kartı yastığın ön yüzünün önüne (z + ~0,45) koy, battaniye ön yüzü yine önünde kalsın (1214b).
+- S.table/S.desk üstü y=0,95'te; küçük nesneleri y≥0,95'e koy, yoksa masanın içinde kaybolur (1222b-elma çekirdekleri).
+- `put(o, …, s)` ölçeği setScalar ile ezer → `scale:[…]` ile şekillendirilmiş küre (çekirdek, beyin) küreye döner; şekilli parçayı bir grubun içine koy, put'u gruba uygula (1222b).
+- Beyin modeli: tümsekli küreler "köfte/kalça" gibi görünür; iki yarım küreye kıvrım çizgili canvas dokusu ver, kamerayı üstten-önden koy (1223a).
 - Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
 
 ## Sıra (yayın tarihine göre)
@@ -182,6 +185,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1222b-elma: hazır (06.12 07:40)
 - 1222c-krakatoa: hazır (06.12 07:50)
 - 1223a-kulakkurdu: hazır (06.12 07:57)
+- 1223b-nefes: hazır (06.12 08:02)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

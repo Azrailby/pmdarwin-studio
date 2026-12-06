@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.59 sn · 56 kelime · 9 parça · Whisper eşleşen 56/56
+  P00   0.13-  1.14  kare    4-  34  w0-2  Şimdi nefesini tut.
+  P01   1.55-  4.34  kare   46- 130  w3-10  Bir dünya rekortmeni bunu yirmi dört dakika yaptı.
+  P02   4.64- 10.96  kare  139- 329  w11-25  Hırvat dalgıç Budimir Šobat önce saf oksijen soludu ve yirmi dört dakikadan fazla nefesini tuttu.
+  P03  11.29- 14.10  kare  339- 423  w26-33  Sıradan biri ise genelde bir dakikayı zor geçer.
+  P04  16.53- 18.36  kare  496- 551  w34-37  Beyin oksijen azalınca değil,
+  P05  18.69- 21.02  kare  561- 631  w38-41  karbondioksit artınca nefes aldırıyor.
+  P06  21.34- 21.96  kare  640- 659  w42-43  Ama dikkat.
+  P07  22.43- 25.44  kare  673- 763  w44-51  Suda nefes tutmak hiç uyarmadan bayılmana yol açabilir.
+  P08  25.85- 27.28  kare  776- 818  w52-55  Bunu asla yalnız deneme.
+toplam kare (30 fps): 858

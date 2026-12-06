@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Şimdi nefesini tut.",
+  "s": 0.13,
+  "e": 1.14,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Bir dünya rekortmeni bunu yirmi dört dakika yaptı.",
+  "s": 1.55,
+  "e": 4.34,
+  "w0": 3,
+  "w1": 10
+ },
+ {
+  "text": "Hırvat dalgıç Budimir Šobat önce saf oksijen soludu ve yirmi dört dakikadan fazla nefesini tuttu.",
+  "s": 4.64,
+  "e": 10.96,
+  "w0": 11,
+  "w1": 25
+ },
+ {
+  "text": "Sıradan biri ise genelde bir dakikayı zor geçer.",
+  "s": 11.29,
+  "e": 14.1,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Beyin oksijen azalınca değil,",
+  "s": 16.53,
+  "e": 18.36,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "karbondioksit artınca nefes aldırıyor.",
+  "s": 18.69,
+  "e": 21.02,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Ama dikkat.",
+  "s": 21.34,
+  "e": 21.96,
+  "w0": 42,
+  "w1": 43
+ },
+ {
+  "text": "Suda nefes tutmak hiç uyarmadan bayılmana yol açabilir.",
+  "s": 22.43,
+  "e": 25.44,
+  "w0": 44,
+  "w1": 51
+ },
+ {
+  "text": "Bunu asla yalnız deneme.",
+  "s": 25.85,
+  "e": 27.28,
+  "w0": 52,
+  "w1": 55
+ }
+]
