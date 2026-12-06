@@ -1,0 +1,9 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.96 sn · 54 kelime · 7 parça · Whisper eşleşen 53/54
+  P00   0.05-  4.60  kare    2- 138  w0-9  Sen yılbaşını beklerken dünyanın bir köşesinde yeni yıl çoktan başladı.
+  P01   4.96-  9.52  kare  149- 286  w10-19  Pasifik'teki Kiribati'ye ait Kiritimati Adası yeni yıla ilk giren yer.
+  P02  11.92- 13.54  kare  358- 406  w20-25  Türkiye'den tam on bir saat önce.
+  P03  13.94- 17.08  kare  418- 512  w26-33  Kiribati bir zamanlar tarih çizgisinin iki yanında kalıyordu.
+  P04  17.46- 19.18  kare  524- 575  w34-37  Ülkenin bir yarısı pazartesi,
+  P05  19.48- 20.98  kare  584- 629  w38-41  diğer yarısı salıyı yaşıyordu.
+  P06  21.35- 25.56  kare  640- 767  w42-53  Bin dokuz yüz doksan beşte saatlerini değiştirip bütün ülkeyi aynı güne aldılar.
+toplam kare (30 fps): 809

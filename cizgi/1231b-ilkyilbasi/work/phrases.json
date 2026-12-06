@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Sen yılbaşını beklerken dünyanın bir köşesinde yeni yıl çoktan başladı.",
+  "s": 0.05,
+  "e": 4.6,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "Pasifik'teki Kiribati'ye ait Kiritimati Adası yeni yıla ilk giren yer.",
+  "s": 4.96,
+  "e": 9.52,
+  "w0": 10,
+  "w1": 19
+ },
+ {
+  "text": "Türkiye'den tam on bir saat önce.",
+  "s": 11.92,
+  "e": 13.54,
+  "w0": 20,
+  "w1": 25
+ },
+ {
+  "text": "Kiribati bir zamanlar tarih çizgisinin iki yanında kalıyordu.",
+  "s": 13.94,
+  "e": 17.08,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Ülkenin bir yarısı pazartesi,",
+  "s": 17.46,
+  "e": 19.18,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "diğer yarısı salıyı yaşıyordu.",
+  "s": 19.48,
+  "e": 20.98,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Bin dokuz yüz doksan beşte saatlerini değiştirip bütün ülkeyi aynı güne aldılar.",
+  "s": 21.35,
+  "e": 25.56,
+  "w0": 42,
+  "w1": 53
+ }
+]

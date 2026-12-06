@@ -64,6 +64,8 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Sokak sahnesinde (S.row iki yanda, z ±9) kamerayı z ±4 dışına koyma: binaların içinde kalır, kare kahverengi duvar olur. Geniş plan için sokak ekseninde yüksekten (y 20+, z≈2) çek (1228c).
 - Yüzü altyazının (%65) üstüne çıkarmak için bakış noktasını (look y) yüzün ALTINA indir; look'u yukarı kaldırmak yüzü aşağı iter (1228c).
 - Yatakta uyuyan: kartı roll ile yatırma (yüz yan döner). Yatağı z ekseninde kur, kamerayı ayak ucuna koy, kartı dik bırakıp battaniye kutusunun arkasına göm; yetişkin kartında baş merkezi ≈ pos.y + 1,46 m (1229a).
+- Uzay sahnesi (y≈200) kamera aşağı bakarsa uzaktaki ana zemin kadrajın altında gri şerit olur → zemini R.ground'da tut, uzay çekimlerinde visible=false (1231a).
+- Döngü kapanışında karakteri idle/bob ile f'ye bağlı çizersen son kare kare 0'dan kayar → döngü bölümünde st/bob için f=0 kullan (1231a).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -216,6 +218,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1230b-kemik: hazır (06.12 13:27)
 - 1230c-everest: hazır (06.12 13:31)
 - 1231a-uzayyilbasi: hazır (06.12 13:35)
+- 1231b-ilkyilbasi: hazır (06.12 17:38)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
