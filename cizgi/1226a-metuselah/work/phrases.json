@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Kaliforniya'da piramitler yapılırken zaten yaşayan bir ağaç var.",
+  "s": 0.06,
+  "e": 3.8,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Adı Metuşelah.",
+  "s": 4.16,
+  "e": 5.3,
+  "w0": 8,
+  "w1": 9
+ },
+ {
+  "text": "Dört bin sekiz yüz yaşından büyük bir kılçıklı çam.",
+  "s": 5.61,
+  "e": 8.34,
+  "w0": 10,
+  "w1": 18
+ },
+ {
+  "text": "Dağlardaki kurak,",
+  "s": 8.66,
+  "e": 9.6,
+  "w0": 19,
+  "w1": 20
+ },
+ {
+  "text": "soğuk ve rüzgârlı ortamda çok yavaş büyüyor.",
+  "s": 9.91,
+  "e": 12.06,
+  "w0": 21,
+  "w1": 27
+ },
+ {
+  "text": "Bu yüzden hastalık ve böcekler ona zarar veremiyor.",
+  "s": 12.41,
+  "e": 15.24,
+  "w0": 28,
+  "w1": 35
+ },
+ {
+  "text": "Yerinin tam olarak neresi olduğu gizli tutuluyor.",
+  "s": 15.66,
+  "e": 18.54,
+  "w0": 36,
+  "w1": 42
+ },
+ {
+  "text": "Çünkü insanlar ondan hatıra parçası koparmasın diye.",
+  "s": 18.91,
+  "e": 21.88,
+  "w0": 43,
+  "w1": 49
+ }
+]

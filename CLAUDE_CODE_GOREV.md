@@ -196,6 +196,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1225a-noel: hazır (06.12 08:31)
 - 1225b-sivrisinek: hazır (06.12 08:35)
 - 1225c-ucusan: hazır (06.12 08:40)
+- 1226a-metuselah: hazır (06.12 08:43)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

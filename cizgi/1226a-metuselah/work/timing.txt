@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.24 sn · 50 kelime · 8 parça · Whisper eşleşen 50/50
+  P00   0.06-  3.80  kare    2- 114  w0-7  Kaliforniya'da piramitler yapılırken zaten yaşayan bir ağaç var.
+  P01   4.16-  5.30  kare  125- 159  w8-9  Adı Metuşelah.
+  P02   5.61-  8.34  kare  168- 250  w10-18  Dört bin sekiz yüz yaşından büyük bir kılçıklı çam.
+  P03   8.66-  9.60  kare  260- 288  w19-20  Dağlardaki kurak,
+  P04   9.91- 12.06  kare  297- 362  w21-27  soğuk ve rüzgârlı ortamda çok yavaş büyüyor.
+  P05  12.41- 15.24  kare  372- 457  w28-35  Bu yüzden hastalık ve böcekler ona zarar veremiyor.
+  P06  15.66- 18.54  kare  470- 556  w36-42  Yerinin tam olarak neresi olduğu gizli tutuluyor.
+  P07  18.91- 21.88  kare  567- 656  w43-49  Çünkü insanlar ondan hatıra parçası koparmasın diye.
+toplam kare (30 fps): 698
