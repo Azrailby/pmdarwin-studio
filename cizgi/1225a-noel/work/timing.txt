@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 33.01 sn · 59 kelime · 11 parça · Whisper eşleşen 57/59
+  P00   0.05-  1.62  kare    2-  49  w0-5  Aralık bin dokuz yüz on dört,
+  P01   1.92-  2.48  kare   58-  74  w6-6  siperler.
+  P02   4.75-  6.74  kare  142- 202  w7-11  Karşı taraftan bir şarkı yükseliyor.
+  P03   7.10-  9.33  kare  213- 280  w12-16  Birinci Dünya Savaşı'nın ilk Noel'i.
+  P04   9.57- 13.36  kare  287- 401  w17-25  Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti.
+  P05  15.16- 17.02  kare  455- 511  w26-29  Siperlerden çıkıp el sıkıştılar,
+  P06  17.36- 18.72  kare  521- 562  w30-33  sigara ve yiyecek değiştiler.
+  P07  19.12- 20.60  kare  574- 618  w34-36  Ölülerini birlikte gömdüler.
+  P08  20.97- 22.86  kare  629- 686  w37-41  Bazı yerlerde top bile oynandı.
+  P09  23.19- 26.22  kare  696- 787  w42-48  Ertesi gün komutanlar savaşa devam etmelerini emretti.
+  P10  26.59- 29.44  kare  798- 883  w49-58  Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı.
+toplam kare (30 fps): 1021

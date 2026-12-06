@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Aralık bin dokuz yüz on dört,",
+  "s": 0.05,
+  "e": 1.62,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "siperler.",
+  "s": 1.92,
+  "e": 2.48,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "Karşı taraftan bir şarkı yükseliyor.",
+  "s": 4.75,
+  "e": 6.74,
+  "w0": 7,
+  "w1": 11
+ },
+ {
+  "text": "Birinci Dünya Savaşı'nın ilk Noel'i.",
+  "s": 7.1,
+  "e": 9.327,
+  "w0": 12,
+  "w1": 16
+ },
+ {
+  "text": "Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti.",
+  "s": 9.57,
+  "e": 13.36,
+  "w0": 17,
+  "w1": 25
+ },
+ {
+  "text": "Siperlerden çıkıp el sıkıştılar,",
+  "s": 15.16,
+  "e": 17.02,
+  "w0": 26,
+  "w1": 29
+ },
+ {
+  "text": "sigara ve yiyecek değiştiler.",
+  "s": 17.36,
+  "e": 18.72,
+  "w0": 30,
+  "w1": 33
+ },
+ {
+  "text": "Ölülerini birlikte gömdüler.",
+  "s": 19.12,
+  "e": 20.6,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "Bazı yerlerde top bile oynandı.",
+  "s": 20.97,
+  "e": 22.86,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Ertesi gün komutanlar savaşa devam etmelerini emretti.",
+  "s": 23.19,
+  "e": 26.22,
+  "w0": 42,
+  "w1": 48
+ },
+ {
+  "text": "Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı.",
+  "s": 26.59,
+  "e": 29.44,
+  "w0": 49,
+  "w1": 58
+ }
+]

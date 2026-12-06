@@ -6,15 +6,15 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Aralık bin dokuz yüz on dört, siperler. | KANCA (kare 0 dolu):  |
-| Karşı taraftan bir şarkı yükseliyor. |  |
-| Birinci Dünya Savaşı'nın ilk Noel'i. |  |
-| Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti. |  |
-| Siperlerden çıkıp el sıkıştılar, sigara ve yiyecek değiştiler. |  |
-| Ölülerini birlikte gömdüler. |  |
-| Bazı yerlerde top bile oynandı. |  |
-| Ertesi gün komutanlar savaşa devam etmelerini emretti. |  |
-| Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı. | … son ~0,7 sn kare 0 kompozisyonuna dön (döngü) |
+| Aralık bin dokuz yüz on dört, siperler. | KANCA: karlı siper, kask takmış İngiliz asker kum torbalarının üstünden bakıyor, kar yağıyor; '1914 NOEL'İNDE CEPHEDE DÜŞMANLA FUTBOL?' + 'ARALIK 1914 · BATI CEPHESİ'; sessizlikte karşı siperde ışıklı Noel çamı |
+| Karşı taraftan bir şarkı yükseliyor. | Alman siperinde iki asker şarkı söylüyor, notalar yükseliyor; 'KARŞI TARAFTAN BİR ŞARKI YÜKSELİYOR' |
+| Birinci Dünya Savaşı'nın ilk Noel'i. | Geniş plan: iki siper, arada kazıklı boş alan, kar; 'BİRİNCİ DÜNYA SAVAŞI · İLK NOEL' |
+| Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti. | Askerler siperden çıkıp el sallıyor; sessizlikte orta alana yürüyorlar; 'KENDİLİĞİNDEN ATEŞİ KESTİ' (silah yok) |
+| Siperlerden çıkıp el sıkıştılar, sigara ve yiyecek değiştiler. | Ortada el sıkışma, renkli paketler el değiştiriyor; 'EL SIKIŞTILAR · HEDİYELEŞTİLER' + 'SİGARA · YİYECEK' kartı |
+| Ölülerini birlikte gömdüler. | Sembolik: karda üç ahşap işaret, iki asker başı eğik (beden yok); 'KAYIPLARINI BİRLİKTE TOPRAĞA VERDİLER' |
+| Bazı yerlerde top bile oynandı. | Askerler karda top oynuyor; 'TOP BİLE OYNANDI' |
+| Ertesi gün komutanlar savaşa devam etmelerini emretti. | Siperde subay elinde emir mektubuyla, asker üzgün; 'ERTESİ GÜN EMİR GELDİ: SAVAŞA DEVAM' |
+| Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı. | Geniş plan boş arazi, kar, ışıklı çam; 'BU ATEŞKES BİR DAHA HİÇ BU KADAR GENİŞ YAŞANMADI'; son 0,7 sn beyaz geçişle kanca kadrajına döner (döngü) |
 
 KANCA: Kare 0'da büyük, okunaklı soru yazısı ("1914 Noel'inde Cephede Olsaydın Düşmanla Futbol Oynardın" kısaltılmış hâli) + konuyu anlatan hareketli ana görüntü. Yavaş giriş, boş arka plan, logo YOK. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Birinci Dünya Savaşı'nın ilk Noel'inde bazı cephelerde askerler kendiliğinden ateşkes yaptı, hediyeleşti, bazı yerlerde top oynadı. Kaynak: Imperial War Museums; Britannica
