@@ -761,3 +761,27 @@ You've hit your weekly limit · resets Dec 4, 1pm (Europe/Istanbul)
 You've hit your weekly limit · resets 1pm (Europe/Istanbul)
 
 ===== 2026-12-06 07:33 başlatıldı: 1222b-elma, 1222c-krakatoa, 1223a-kulakkurdu, 1223b-nefes, 1223c-tunguska, 1224a-mikrodalga, 1224b-bayilma, 1224c-tenere, 1225a-noel, 1225b-sivrisinek, 1225c-ucusan, 1226a-metuselah, 1226b-misir, 1226c-carrington, 1227a-uyusma, 1227b-olbers, 1227c-maraton, 1228a-koku, 1228b-karinca, 1228c-melas, 1229a-orumcek, 1229b-sinestezi, 1229c-ayizi, 1230a-kokteyl, 1230b-kemik, 1230c-everest, 1231a-uzayyilbasi, 1231b-ilkyilbasi, 1231c-havaifisek
+Kullanım limitine ulaştım, bu yüzden 29 işin 12'sinde durdum.
+
+**Bitenler (12/29):** 1222b-elma, 1222c-krakatoa, 1223a-kulakkurdu, 1223b-nefes, 1223c-tunguska, 1224a-mikrodalga, 1224b-bayilma, 1224c-tenere, 1225a-noel, 1225b-sivrisinek, 1225c-ucusan, 1226a-metuselah.
+
+Her birinde şunlar yapıldı:
+- PLAN.md'deki tabloya göre story.js yazıldı ve çekim sütunu dolduruldu.
+- Güncel Beğen/Takip et rozetleri ve döngü sonu eklendi.
+- sound.json yazıldı, audio.py çalıştırıldı.
+- READY oluşturuldu, commit ve push edildi, Durum bölümüne satır eklendi.
+
+Ses dosyalarına ve script.txt'ye dokunmadım. Bulduğum yeni hataları CLAUDE_CODE_GOREV.md'deki "Bilinen tuzaklar" bölümüne ekledim.
+
+**Dikkat etmen gerekenler:**
+- **Kare kontrolü:** İlk ikisi hariç her projede en az 2 tur yapıldı. 1222b-elma ve 1222c-krakatoa'da 3 tur yapıldı. 1226a-metuselah'ta yalnız 1 tur yapıldı. Ardından halka kesiti çekiminde kamera düzeltildi ama yeniden render edilip bakılmadı.
+- **Kalan küçük kusurlar:**
+  - 1223b-nefes ve 1225c-ucusan'da su altındaki karakter yatık değil, ayakta duruyor.
+  - 1225c-ucusan'da retinadaki gölgeler belirsiz görünüyor.
+  - 1224b-bayilma'da "FREN" levhasının son hâline render'da bakılmadı.
+- **Elma:** Önceki oturumdan yarım kalan story.js'yi kullandım. Çekirdekler masanın içinde kaldığı için düzelttim.
+- **Görsel güvenlik kuralı:** Bayılmada kan yerine TV'de hastane dizisi gösteriliyor. Noel'de silah ve beden yok; gömme sahnesi ahşap işaretlerle anlatılıyor.
+
+**Kalanlar (17):** 1226b-misir, 1226c-carrington, 1227a-uyusma, 1227b-olbers, 1227c-maraton, 1228a-koku, 1228b-karinca, 1228c-melas, 1229a-orumcek, 1229b-sinestezi, 1229c-ayizi, 1230a-kokteyl, 1230b-kemik, 1230c-everest, 1231a-uzayyilbasi, 1231b-ilkyilbasi, 1231c-havaifisek.
+
+Limit sıfırlanınca bot READY olmayan ilk klasörden, yani 1226b-misir'den devam edebilir.
