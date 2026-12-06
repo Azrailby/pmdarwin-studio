@@ -735,3 +735,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 14:08:13  1229a-orumcek: bitti (127 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 14:08:39  1229b-sinestezi: başladı
 2026-12-06 14:10:46  1229b-sinestezi: bitti (127 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 14:11:13  1229c-ayizi: başladı
+2026-12-06 14:13:08  1229c-ayizi: bitti (115 sn) |   QA sayfas�: out/qa_sheet.jpg
