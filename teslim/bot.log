@@ -717,3 +717,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 13:42:44  claude: önceki oturum bitti
 2026-12-06 13:42:51  1226b-misir: başladı
 2026-12-06 13:44:59  1226b-misir: bitti (128 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 13:45:27  1226c-carrington: başladı
+2026-12-06 13:47:46  1226c-carrington: bitti (139 sn) |   QA sayfas�: out/qa_sheet.jpg
