@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Kan gördün ve bir anda başın döndü.",
+  "s": 0.04,
+  "e": 2.28,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Yalnız değilsin.",
+  "s": 2.58,
+  "e": 3.48,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Bunun adı vazovagal tepki.",
+  "s": 3.82,
+  "e": 5.5,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "Kan görünce önce kalbin hızlanıyor,",
+  "s": 5.83,
+  "e": 7.76,
+  "w0": 13,
+  "w1": 17
+ },
+ {
+  "text": "tansiyonun yükseliyor.",
+  "s": 8.15,
+  "e": 9.26,
+  "w0": 18,
+  "w1": 19
+ },
+ {
+  "text": "Sonra vücut aşırı tepki verip freni sert basıyor.",
+  "s": 9.71,
+  "e": 12.6,
+  "w0": 20,
+  "w1": 27
+ },
+ {
+  "text": "Kalp yavaşlıyor,",
+  "s": 13.01,
+  "e": 13.96,
+  "w0": 28,
+  "w1": 29
+ },
+ {
+  "text": "damarlar genişliyor ve tansiyon düşüyor.",
+  "s": 14.29,
+  "e": 16.5,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "Beyne yeterince kan gitmeyince bayılıyorsun.",
+  "s": 16.8,
+  "e": 19.02,
+  "w0": 35,
+  "w1": 39
+ },
+ {
+  "text": "Bu hissi alırsan hemen otur ya da uzan,",
+  "s": 19.4,
+  "e": 21.48,
+  "w0": 40,
+  "w1": 47
+ },
+ {
+  "text": "bacaklarını kaldır.",
+  "s": 21.86,
+  "e": 22.82,
+  "w0": 48,
+  "w1": 49
+ }
+]

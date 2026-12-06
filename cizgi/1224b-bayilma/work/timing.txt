@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.01 sn · 50 kelime · 11 parça · Whisper eşleşen 50/50
+  P00   0.04-  2.28  kare    1-  68  w0-6  Kan gördün ve bir anda başın döndü.
+  P01   2.58-  3.48  kare   77- 104  w7-8  Yalnız değilsin.
+  P02   3.82-  5.50  kare  115- 165  w9-12  Bunun adı vazovagal tepki.
+  P03   5.83-  7.76  kare  175- 233  w13-17  Kan görünce önce kalbin hızlanıyor,
+  P04   8.15-  9.26  kare  244- 278  w18-19  tansiyonun yükseliyor.
+  P05   9.71- 12.60  kare  291- 378  w20-27  Sonra vücut aşırı tepki verip freni sert basıyor.
+  P06  13.01- 13.96  kare  390- 419  w28-29  Kalp yavaşlıyor,
+  P07  14.29- 16.50  kare  429- 495  w30-34  damarlar genişliyor ve tansiyon düşüyor.
+  P08  16.80- 19.02  kare  504- 571  w35-39  Beyne yeterince kan gitmeyince bayılıyorsun.
+  P09  19.40- 21.48  kare  582- 644  w40-47  Bu hissi alırsan hemen otur ya da uzan,
+  P10  21.86- 22.82  kare  656- 685  w48-49  bacaklarını kaldır.
+toplam kare (30 fps): 781
