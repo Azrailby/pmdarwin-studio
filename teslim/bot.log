@@ -731,3 +731,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 14:01:36  1228b-karinca: bitti (130 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 14:02:11  1228c-melas: başladı
 2026-12-06 14:05:35  1228c-melas: bitti (204 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 14:06:06  1229a-orumcek: başladı
+2026-12-06 14:08:13  1229a-orumcek: bitti (127 sn) |   QA sayfas�: out/qa_sheet.jpg
