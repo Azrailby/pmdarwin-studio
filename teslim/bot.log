@@ -692,3 +692,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 08:56:11  1222b-elma: bitti (187 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 08:56:44  1222c-krakatoa: başladı
 2026-12-06 09:03:03  1222c-krakatoa: bitti (379 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-06 09:03:16  1223a-kulakkurdu: başladı
+2026-12-06 09:05:25  1223a-kulakkurdu: bitti (129 sn) |   QA sayfas�: out/qa_sheet.jpg
