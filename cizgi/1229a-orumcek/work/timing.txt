@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.26 sn · 52 kelime · 10 parça · Whisper eşleşen 52/52
+  P00   0.04-  3.48  kare    1- 104  w0-5  Uykunda yılda sekiz örümcek yuttuğunu duymuşsundur.
+  P01   3.78-  4.36  kare  113- 131  w6-7  Merak etme,
+  P02   4.40-  5.16  kare  132- 155  w8-10  bu bir efsane.
+  P03   5.52-  8.08  kare  166- 242  w11-16  Örümcekler uyuyan bir insanı tehlikeli buluyor.
+  P04   8.45-  8.94  kare  253- 268  w17-17  Nefesin,
+  P05   9.41- 13.36  kare  282- 401  w18-27  kalp atışın ve horlaman titreşim yaratıyor ve onları uzak tutuyor.
+  P06  13.71- 17.14  kare  411- 514  w28-38  Üstelik açık bir ağız onlar için sıcak ve nemli bir tuzak.
+  P07  18.09- 20.20  kare  543- 606  w39-44  Bu iddianın bilimsel hiçbir kaynağı yok.
+  P08  20.55- 22.66  kare  616- 680  w45-49  Yani bu gece rahat uyuyabilirsin.
+  P09  23.01- 23.90  kare  690- 717  w50-51  Büyük ihtimalle.
+toplam kare (30 fps): 758
