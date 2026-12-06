@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.91 sn · 51 kelime · 10 parça · Whisper eşleşen 51/51
+  P00   0.05-  1.50  kare    2-  45  w0-3  Evrende sayısız yıldız var.
+  P01   1.86-  3.50  kare   56- 105  w4-8  O zaman gece neden karanlık?
+  P02   3.87-  7.58  kare  116- 227  w9-17  Her yöne baktığında mutlaka bir yıldıza denk gelmen gerekirdi.
+  P03   9.38- 11.44  kare  281- 343  w18-21  Gökyüzü gündüz gibi parlamalıydı.
+  P04  13.79- 14.32  kare  414- 430  w22-23  Cevap şu.
+  P05  14.67- 16.04  kare  440- 481  w24-27  Evren sonsuz yaşta değil.
+  P06  19.96- 22.76  kare  599- 683  w28-34  En uzak yıldızların ışığı bize henüz ulaşamadı.
+  P07  23.09- 26.26  kare  693- 788  w35-42  Üstelik evren genişliyor ve uzaktan gelen ışık zayıflıyor.
+  P08  26.62- 27.96  kare  799- 839  w43-45  Yani gecenin karanlığı,
+  P09  27.96- 30.58  kare  839- 917  w46-50  evrenin bir başlangıcı olduğunun kanıtı.
+toplam kare (30 fps): 958

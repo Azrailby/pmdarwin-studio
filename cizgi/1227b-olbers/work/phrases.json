@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Evrende sayısız yıldız var.",
+  "s": 0.05,
+  "e": 1.5,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "O zaman gece neden karanlık?",
+  "s": 1.86,
+  "e": 3.5,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "Her yöne baktığında mutlaka bir yıldıza denk gelmen gerekirdi.",
+  "s": 3.87,
+  "e": 7.58,
+  "w0": 9,
+  "w1": 17
+ },
+ {
+  "text": "Gökyüzü gündüz gibi parlamalıydı.",
+  "s": 9.38,
+  "e": 11.44,
+  "w0": 18,
+  "w1": 21
+ },
+ {
+  "text": "Cevap şu.",
+  "s": 13.79,
+  "e": 14.32,
+  "w0": 22,
+  "w1": 23
+ },
+ {
+  "text": "Evren sonsuz yaşta değil.",
+  "s": 14.67,
+  "e": 16.04,
+  "w0": 24,
+  "w1": 27
+ },
+ {
+  "text": "En uzak yıldızların ışığı bize henüz ulaşamadı.",
+  "s": 19.96,
+  "e": 22.76,
+  "w0": 28,
+  "w1": 34
+ },
+ {
+  "text": "Üstelik evren genişliyor ve uzaktan gelen ışık zayıflıyor.",
+  "s": 23.09,
+  "e": 26.26,
+  "w0": 35,
+  "w1": 42
+ },
+ {
+  "text": "Yani gecenin karanlığı,",
+  "s": 26.62,
+  "e": 27.96,
+  "w0": 43,
+  "w1": 45
+ },
+ {
+  "text": "evrenin bir başlangıcı olduğunun kanıtı.",
+  "s": 27.96,
+  "e": 30.58,
+  "w0": 46,
+  "w1": 50
+ }
+]
