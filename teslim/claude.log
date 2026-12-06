@@ -793,3 +793,38 @@ You've hit your 5-hour limit · resets 12:30pm (Europe/Istanbul)
 You've hit your 5-hour limit · resets 5:30pm (Europe/Istanbul)
 
 ===== 2026-12-06 17:32 başlatıldı: 1231b-ilkyilbasi, 1231c-havaifisek
+Bekleyen iki video da bitti ve push edildi. `main`, `origin/main` ile eşit; READY'si olmayan klasör kalmadı.
+
+**1231b-ilkyilbasi** (commit `844263e`)
+- Önceki oturumdan yarım kalmış bir story.js vardı, ona devam ettim. Ses de önceden üretilmişti (26 sn / 54 kelime, Whisper hizalı), yeniden üretmedim.
+- Kare kontrolünde (4 tur) şunları düzelttim:
+  - Adanın geniş planı yanlış kelimeye bağlıydı, hiç görünmüyordu.
+  - Harita ve saatler kadrajdan taşıyordu; harita dikey tuvale geçti ve yazılar büyüdü.
+  - Odadaki pencere Kiritimati saatini kapatıyordu, kaldırdım.
+  - Elde tutulan "SALI" tabelası aynalı çıkıyordu. Tabelaları karakterlerin arkasına, direk üstüne taşıdım.
+- Gün renklerini coğrafyaya göre düzelttim: 1995 öncesi batı yakası (Gilbert) SALI, doğu yakası (Phoenix, Line) PAZARTESİ.
+- Kalan küçük kusur: 1995 sahnesinde çizgi doğuya kıvrıldığında "TARİH ÇİZGİSİ" etiketi eski yerinde kalıyor.
+
+**1231c-havaifisek** (commit `3427e52`)
+- Ses önceden üretilmişti: 23,8 sn / 56 kelime, Whisper 56/56 eşleşti, parçalar arasında anormal boşluk yok. Bu yüzden yeniden üretmedim.
+- story.js'yi sıfırdan yazdım:
+  - **Kanca:** gece tepesinde anne ile çocuk, gökyüzünde 3D parçacıklı havai fişekler, büyük soru yazısı.
+  - **Atölye:** usta, Sr/Ba/Na/Cu tuz kavanozları ve fişek kesiti posteri.
+  - **Alev testi:** turuncu alevler sırayla metalin rengine dönüyor.
+  - **Gökyüzü:** her renk sözünde o renkte patlama ve "KIRMIZI = STRONSİYUM" gibi yazı.
+  - **"En zor renk mavi":** "MAVİ" damgası.
+  - **Sıcaklık:** termometre yükseliyor, mavi alev beyaza soluyor.
+  - **Kapanış:** büyük mavi fişek, ardından "USTA İŞİ!".
+- 3 turluk kare kontrolünde ustanın yüzü kavanozların arkasında kalıyordu; kavanozları masanın yanına aldım.
+
+**İkisinde de ortak**
+- Güncel CTA katmanı eklendi; Beğen ve Takip et rozetli kareleri kontrol ettim.
+- Döngü sonu var: son kare kare 0 ile neredeyse aynı.
+- sound.json yazıldı, müzik videonun bitişinden 0,3 sn önce bitiyor. `audio.py` hatasız çalıştı.
+- Her iki PLAN.md'deki çekim tablosunu doldurdum.
+- Durum satırları eklendi. "Bilinen tuzaklar"a bu iki videodan 3 ders yazdım.
+
+Bilmen gerekenler:
+- Commit'lenmemiş kalan iki 1231a dersini (CLAUDE_CODE_GOREV.md) 1231b commit'ine dahil ettim.
+- Kendim render almadım; READY bıraktım, videoları render botu çıkaracak.
+- script.txt ve ses dosyalarına dokunmadım.

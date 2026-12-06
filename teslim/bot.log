@@ -746,3 +746,4 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 14:23:23  1231a-uzayyilbasi: başladı
 2026-12-06 14:25:33  1231a-uzayyilbasi: bitti (130 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 17:32:45  claude: başlatıldı (pid 16144) işler: 1231b-ilkyilbasi, 1231c-havaifisek
+2026-12-06 17:52:44  claude: önceki oturum bitti
