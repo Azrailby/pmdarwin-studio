@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Bu gece gökyüzünde göreceğin her renk,",
+  "s": 0.05,
+  "e": 2.1,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "bir metalden geliyor.",
+  "s": 2.3,
+  "e": 3.28,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "Havai fişeklerin içine metal tuzları konuyor.",
+  "s": 3.8,
+  "e": 6.34,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Yandıklarında her metal kendi rengini veriyor.",
+  "s": 6.73,
+  "e": 9.3,
+  "w0": 15,
+  "w1": 20
+ },
+ {
+  "text": "Kırmızı için stronsiyum,",
+  "s": 9.77,
+  "e": 11.1,
+  "w0": 21,
+  "w1": 23
+ },
+ {
+  "text": "yeşil için baryum,",
+  "s": 11.35,
+  "e": 12.3,
+  "w0": 24,
+  "w1": 26
+ },
+ {
+  "text": "sarı için sodyum,",
+  "s": 12.53,
+  "e": 13.44,
+  "w0": 27,
+  "w1": 29
+ },
+ {
+  "text": "mavi için bakır.",
+  "s": 13.56,
+  "e": 14.52,
+  "w0": 30,
+  "w1": 32
+ },
+ {
+  "text": "En zor renk mavi.",
+  "s": 14.84,
+  "e": 16.24,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "Çünkü bakır çok sıcakta rengini kaybediyor.",
+  "s": 16.59,
+  "e": 18.88,
+  "w0": 37,
+  "w1": 42
+ },
+ {
+  "text": "Yani bu gece mavi bir fişek görürsen,",
+  "s": 19.37,
+  "e": 21.6,
+  "w0": 43,
+  "w1": 49
+ },
+ {
+  "text": "onu yapan usta işini iyi biliyor.",
+  "s": 22.01,
+  "e": 23.36,
+  "w0": 50,
+  "w1": 55
+ }
+]

@@ -66,6 +66,9 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Yatakta uyuyan: kartı roll ile yatırma (yüz yan döner). Yatağı z ekseninde kur, kamerayı ayak ucuna koy, kartı dik bırakıp battaniye kutusunun arkasına göm; yetişkin kartında baş merkezi ≈ pos.y + 1,46 m (1229a).
 - Uzay sahnesi (y≈200) kamera aşağı bakarsa uzaktaki ana zemin kadrajın altında gri şerit olur → zemini R.ground'da tut, uzay çekimlerinde visible=false (1231a).
 - Döngü kapanışında karakteri idle/bob ile f'ye bağlı çizersen son kare kare 0'dan kayar → döngü bölümünde st/bob için f=0 kullan (1231a).
+- `sw(k)` çekimin İLK kelimesine göre görelidir (SW[sh.i] + k); mutlak kelime indeksi verirsen alt vuruş sonraki çekime kayar ve hiç görünmez (1231b ada geniş planı).
+- Masa arkasındaki karakterin önüne kavanoz/alet dizme: yüz arkada kalır → eşyaları masanın bir yanına topla, kamerayı karakter + eşya arasına ortala (1231c).
+- Dikey kadrajda duvar haritası: kare tuval yerine dikey tuval (768×1024) kullan, etiketleri büyük yaz, kritik yazıları altyazı bandının (%65) dışına koy (1231b).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -219,6 +222,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1230c-everest: hazır (06.12 13:31)
 - 1231a-uzayyilbasi: hazır (06.12 13:35)
 - 1231b-ilkyilbasi: hazır (06.12 17:38)
+- 1231c-havaifisek: hazır (06.12 17:45)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

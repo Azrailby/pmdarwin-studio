@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.76 sn · 56 kelime · 12 parça · Whisper eşleşen 56/56
+  P00   0.05-  2.10  kare    2-  63  w0-5  Bu gece gökyüzünde göreceğin her renk,
+  P01   2.30-  3.28  kare   69-  98  w6-8  bir metalden geliyor.
+  P02   3.80-  6.34  kare  114- 190  w9-14  Havai fişeklerin içine metal tuzları konuyor.
+  P03   6.73-  9.30  kare  202- 279  w15-20  Yandıklarında her metal kendi rengini veriyor.
+  P04   9.77- 11.10  kare  293- 333  w21-23  Kırmızı için stronsiyum,
+  P05  11.35- 12.30  kare  340- 369  w24-26  yeşil için baryum,
+  P06  12.53- 13.44  kare  376- 403  w27-29  sarı için sodyum,
+  P07  13.56- 14.52  kare  407- 436  w30-32  mavi için bakır.
+  P08  14.84- 16.24  kare  445- 487  w33-36  En zor renk mavi.
+  P09  16.59- 18.88  kare  498- 566  w37-42  Çünkü bakır çok sıcakta rengini kaybediyor.
+  P10  19.37- 21.60  kare  581- 648  w43-49  Yani bu gece mavi bir fişek görürsen,
+  P11  22.01- 23.36  kare  660- 701  w50-55  onu yapan usta işini iyi biliyor.
+toplam kare (30 fps): 743
