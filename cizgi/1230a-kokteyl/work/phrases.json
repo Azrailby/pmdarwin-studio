@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Gürültülü bir kafede biri adını söyledi ve hemen duydun.",
+  "s": 0.04,
+  "e": 3.86,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Oysa bir saniye önce o konuşmayı dinlemiyordun bile.",
+  "s": 4.23,
+  "e": 7.2,
+  "w0": 9,
+  "w1": 16
+ },
+ {
+  "text": "Buna kokteyl parti etkisi deniyor.",
+  "s": 7.57,
+  "e": 9.5,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "Beynin sadece dinlediğin sesi değil,",
+  "s": 9.88,
+  "e": 11.82,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "etrafındaki bütün sesleri arka planda tarıyor.",
+  "s": 12.16,
+  "e": 14.92,
+  "w0": 27,
+  "w1": 32
+ },
+ {
+  "text": "Önemli bir kelime yakaladığında,",
+  "s": 15.34,
+  "e": 17.02,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "mesela adını,",
+  "s": 17.3,
+  "e": 18.2,
+  "w0": 37,
+  "w1": 38
+ },
+ {
+  "text": "dikkatini bir anda oraya çeviriyor.",
+  "s": 18.46,
+  "e": 20.14,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Yani beynin sen fark etmeden herkesi dinliyor.",
+  "s": 20.56,
+  "e": 23.12,
+  "w0": 44,
+  "w1": 50
+ }
+]

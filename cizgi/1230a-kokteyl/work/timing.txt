@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.50 sn · 51 kelime · 9 parça · Whisper eşleşen 51/51
+  P00   0.04-  3.86  kare    1- 116  w0-8  Gürültülü bir kafede biri adını söyledi ve hemen duydun.
+  P01   4.23-  7.20  kare  127- 216  w9-16  Oysa bir saniye önce o konuşmayı dinlemiyordun bile.
+  P02   7.57-  9.50  kare  227- 285  w17-21  Buna kokteyl parti etkisi deniyor.
+  P03   9.88- 11.82  kare  296- 355  w22-26  Beynin sadece dinlediğin sesi değil,
+  P04  12.16- 14.92  kare  365- 448  w27-32  etrafındaki bütün sesleri arka planda tarıyor.
+  P05  15.34- 17.02  kare  460- 511  w33-36  Önemli bir kelime yakaladığında,
+  P06  17.30- 18.20  kare  519- 546  w37-38  mesela adını,
+  P07  18.46- 20.14  kare  554- 604  w39-43  dikkatini bir anda oraya çeviriyor.
+  P08  20.56- 23.12  kare  617- 694  w44-50  Yani beynin sen fark etmeden herkesi dinliyor.
+toplam kare (30 fps): 735
