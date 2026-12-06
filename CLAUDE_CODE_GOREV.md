@@ -60,6 +60,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Kar zemini: T.stone tuğla deseni verir, "golden" ışık karı turuncuya boyar → T.sand("#eef2f8") + "day" ışığı + hafif mavi tint (1225a).
 - Mikrodalga/kutu içi çekim: karakteri kameradan ≥2,5 m uzak, x ofsetini ≤0,55 tut; yakın kamerada yan karakter kadrajdan taşar (1224a).
 - Kayıtlı Python 3.12 (`%LOCALAPPDATA%\Programs\Python\Python312\python.exe`) render/sheet/audio için; 3.11'de playwright yok. Yardımcılar: `scripts/kare_sec.py`, `scripts/kontrol.sh`, `scripts/plan_cekim.py`, `scripts/teslim.sh`.
+- Çocuk (build kid) kartının yüzü ~1,3 m'de kalır; kamera 1,5 m+ yüksekten bakınca yüz altyazı hizasına (%65) düşer → kamerayı ~1,15–1,2 m'ye indir ya da çocuğu tabure/sandalyeye çıkar (sandalye sırtı kameradan uzakta: rot 0) (1226b, 1228a).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -203,6 +204,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 1227b-olbers: hazır (06.12 12:52)
 - 1227c-maraton: hazır (06.12 12:56)
 - 1228a-koku: hazır (06.12 13:00)
+- 1228b-karinca: hazır (06.12 13:04)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Bir karınca yüzüncü kattan aşağı düşüyor.",
+  "s": 0.05,
+  "e": 2.24,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Ölür mü?",
+  "s": 2.6,
+  "e": 3.0,
+  "w0": 6,
+  "w1": 7
+ },
+ {
+  "text": "Hayır.",
+  "s": 3.45,
+  "e": 3.62,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "Karınca o kadar hafif ki hava direnci onu hemen frenliyor.",
+  "s": 4.1,
+  "e": 7.12,
+  "w0": 9,
+  "w1": 18
+ },
+ {
+  "text": "Belli bir hızdan sonra daha fazla hızlanamıyor.",
+  "s": 9.45,
+  "e": 11.8,
+  "w0": 19,
+  "w1": 25
+ },
+ {
+  "text": "Bu son hız bir karınca için çok düşük.",
+  "s": 13.04,
+  "e": 15.18,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Yere hafifçe değiyor ve yürümeye devam ediyor.",
+  "s": 15.54,
+  "e": 18.1,
+  "w0": 34,
+  "w1": 40
+ },
+ {
+  "text": "Sen ne kadar büyüksen düşüş o kadar tehlikeli.",
+  "s": 18.6,
+  "e": 21.06,
+  "w0": 41,
+  "w1": 48
+ },
+ {
+  "text": "Küçük olmanın da avantajları var.",
+  "s": 21.39,
+  "e": 23.18,
+  "w0": 49,
+  "w1": 53
+ }
+]

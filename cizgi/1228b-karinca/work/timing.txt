@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.49 sn · 54 kelime · 9 parça · Whisper eşleşen 54/54
+  P00   0.05-  2.24  kare    2-  67  w0-5  Bir karınca yüzüncü kattan aşağı düşüyor.
+  P01   2.60-  3.00  kare   78-  90  w6-7  Ölür mü?
+  P02   3.45-  3.62  kare  104- 109  w8-8  Hayır.
+  P03   4.10-  7.12  kare  123- 214  w9-18  Karınca o kadar hafif ki hava direnci onu hemen frenliyor.
+  P04   9.45- 11.80  kare  284- 354  w19-25  Belli bir hızdan sonra daha fazla hızlanamıyor.
+  P05  13.04- 15.18  kare  391- 455  w26-33  Bu son hız bir karınca için çok düşük.
+  P06  15.54- 18.10  kare  466- 543  w34-40  Yere hafifçe değiyor ve yürümeye devam ediyor.
+  P07  18.60- 21.06  kare  558- 632  w41-48  Sen ne kadar büyüksen düşüş o kadar tehlikeli.
+  P08  21.39- 23.18  kare  642- 695  w49-53  Küçük olmanın da avantajları var.
+toplam kare (30 fps): 735
