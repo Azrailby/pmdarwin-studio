@@ -1,0 +1,108 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 23.867,
+ "music": {
+  "style": "march",
+  "start": 0.0,
+  "stop": 23.57,
+  "sting": true,
+  "level_db": -16.0
+ },
+ "sfx": [
+  {
+   "t": 0.05,
+   "kind": "whoosh",
+   "gain_db": -10.0
+  },
+  {
+   "t": 2.04,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 3.84,
+   "kind": "sting",
+   "gain_db": -8.0
+  },
+  {
+   "t": 4.43,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 5.02,
+   "kind": "stamp",
+   "gain_db": -7.0
+  },
+  {
+   "t": 6.7,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 7.9,
+   "kind": "riser",
+   "gain_db": -10.0
+  },
+  {
+   "t": 9.08,
+   "kind": "whoosh",
+   "gain_db": -8.0
+  },
+  {
+   "t": 10.1,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 11.76,
+   "kind": "door",
+   "gain_db": -8.0
+  },
+  {
+   "t": 13.28,
+   "kind": "success",
+   "gain_db": -8.0
+  },
+  {
+   "t": 13.9,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 13.94,
+   "kind": "stamp",
+   "gain_db": -6.0
+  },
+  {
+   "t": 15.43,
+   "kind": "buzz",
+   "gain_db": -8.0
+  },
+  {
+   "t": 16.03,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 19.36,
+   "kind": "glass",
+   "gain_db": -8.0
+  },
+  {
+   "t": 20.08,
+   "kind": "glass",
+   "gain_db": -9.0
+  },
+  {
+   "t": 21.17,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 22.74,
+   "kind": "ding",
+   "gain_db": -8.0
+  }
+ ]
+}

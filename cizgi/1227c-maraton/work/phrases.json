@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Bir koşucu yolun bir kısmını arabayla gitti,",
+  "s": 0.04,
+  "e": 2.32,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "kazanan ise zehir içti.",
+  "s": 2.88,
+  "e": 4.14,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Bin dokuz yüz dört Olimpiyat maratonu.",
+  "s": 4.47,
+  "e": 6.4,
+  "w0": 11,
+  "w1": 16
+ },
+ {
+  "text": "Hava otuz derecenin üstünde,",
+  "s": 6.73,
+  "e": 8.38,
+  "w0": 17,
+  "w1": 20
+ },
+ {
+  "text": "yollar toz içinde.",
+  "s": 8.72,
+  "e": 9.68,
+  "w0": 21,
+  "w1": 23
+ },
+ {
+  "text": "Bir koşucu yorulunca arabaya bindi,",
+  "s": 10.14,
+  "e": 12.1,
+  "w0": 24,
+  "w1": 28
+ },
+ {
+  "text": "sonra inip birinci geldi.",
+  "s": 12.5,
+  "e": 13.58,
+  "w0": 29,
+  "w1": 32
+ },
+ {
+  "text": "Hile anlaşılınca madalyası alındı.",
+  "s": 13.94,
+  "e": 15.8,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "Gerçek kazanan Thomas Hicks'e yolda enerji versin diye fare zehri ve brendi verildi.",
+  "s": 16.08,
+  "e": 20.9,
+  "w0": 37,
+  "w1": 49
+ },
+ {
+  "text": "Bitiş çizgisini zar zor geçti.",
+  "s": 21.21,
+  "e": 23.16,
+  "w0": 50,
+  "w1": 54
+ }
+]

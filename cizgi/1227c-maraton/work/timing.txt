@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.42 sn · 55 kelime · 10 parça · Whisper eşleşen 54/55
+  P00   0.04-  2.32  kare    1-  70  w0-6  Bir koşucu yolun bir kısmını arabayla gitti,
+  P01   2.88-  4.14  kare   86- 124  w7-10  kazanan ise zehir içti.
+  P02   4.47-  6.40  kare  134- 192  w11-16  Bin dokuz yüz dört Olimpiyat maratonu.
+  P03   6.73-  8.38  kare  202- 251  w17-20  Hava otuz derecenin üstünde,
+  P04   8.72-  9.68  kare  262- 290  w21-23  yollar toz içinde.
+  P05  10.14- 12.10  kare  304- 363  w24-28  Bir koşucu yorulunca arabaya bindi,
+  P06  12.50- 13.58  kare  375- 407  w29-32  sonra inip birinci geldi.
+  P07  13.94- 15.80  kare  418- 474  w33-36  Hile anlaşılınca madalyası alındı.
+  P08  16.08- 20.90  kare  482- 627  w37-49  Gerçek kazanan Thomas Hicks'e yolda enerji versin diye fare zehri ve brendi verildi.
+  P09  21.21- 23.16  kare  636- 695  w50-54  Bitiş çizgisini zar zor geçti.
+toplam kare (30 fps): 733
