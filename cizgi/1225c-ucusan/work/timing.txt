@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.13 sn · 53 kelime · 9 parça · Whisper eşleşen 53/53
+  P00   0.04-  3.26  kare    1-  98  w0-6  Gökyüzüne bakınca gözünün önünde küçük ipler yüzüyor.
+  P01   3.62-  5.08  kare  109- 152  w7-9  Bakmaya çalıştıkça kaçıyorlar.
+  P02   6.71-  7.26  kare  201- 218  w10-11  Bunlar ne?
+  P03   8.33- 10.82  kare  250- 325  w12-18  Gözünün içi jöle kıvamında bir sıvıyla dolu.
+  P04  11.15- 13.52  kare  334- 406  w19-25  Bu sıvıda küçük lifler ve kümeler oluşuyor.
+  P05  13.91- 16.90  kare  417- 507  w26-31  Işık bunlardan geçerken retinaya gölgeleri düşüyor.
+  P06  17.31- 18.72  kare  519- 562  w32-35  Sen de gölgeleri görüyorsun.
+  P07  19.15- 20.02  kare  574- 601  w36-37  Çoğu zararsız.
+  P08  20.39- 25.78  kare  612- 773  w38-52  Ama bir anda çok sayıda belirirse ya da ışık çakmaları görürsen hemen göz doktoruna git.
+toplam kare (30 fps): 844

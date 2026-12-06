@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Gökyüzüne bakınca gözünün önünde küçük ipler yüzüyor.",
+  "s": 0.04,
+  "e": 3.26,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Bakmaya çalıştıkça kaçıyorlar.",
+  "s": 3.62,
+  "e": 5.08,
+  "w0": 7,
+  "w1": 9
+ },
+ {
+  "text": "Bunlar ne?",
+  "s": 6.71,
+  "e": 7.26,
+  "w0": 10,
+  "w1": 11
+ },
+ {
+  "text": "Gözünün içi jöle kıvamında bir sıvıyla dolu.",
+  "s": 8.33,
+  "e": 10.82,
+  "w0": 12,
+  "w1": 18
+ },
+ {
+  "text": "Bu sıvıda küçük lifler ve kümeler oluşuyor.",
+  "s": 11.15,
+  "e": 13.52,
+  "w0": 19,
+  "w1": 25
+ },
+ {
+  "text": "Işık bunlardan geçerken retinaya gölgeleri düşüyor.",
+  "s": 13.91,
+  "e": 16.9,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "Sen de gölgeleri görüyorsun.",
+  "s": 17.31,
+  "e": 18.72,
+  "w0": 32,
+  "w1": 35
+ },
+ {
+  "text": "Çoğu zararsız.",
+  "s": 19.15,
+  "e": 20.02,
+  "w0": 36,
+  "w1": 37
+ },
+ {
+  "text": "Ama bir anda çok sayıda belirirse ya da ışık çakmaları görürsen hemen göz doktoruna git.",
+  "s": 20.39,
+  "e": 25.78,
+  "w0": 38,
+  "w1": 52
+ }
+]
