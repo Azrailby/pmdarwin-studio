@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Mikrodalgaya yanlışlıkla bir çatal koydun ve kıvılcımlar başladı.",
+  "s": 0.04,
+  "e": 4.22,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Neden?",
+  "s": 4.62,
+  "e": 4.82,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "Mikrodalga fırın,",
+  "s": 5.35,
+  "e": 6.4,
+  "w0": 9,
+  "w1": 10
+ },
+ {
+  "text": "yiyecekteki su moleküllerini titreştirerek ısıtıyor.",
+  "s": 6.61,
+  "e": 9.6,
+  "w0": 11,
+  "w1": 15
+ },
+ {
+  "text": "Ama metalde serbest dolaşan elektronlar var.",
+  "s": 9.97,
+  "e": 12.34,
+  "w0": 16,
+  "w1": 21
+ },
+ {
+  "text": "Dalgalar bu elektronları itip çekiyor.",
+  "s": 14.86,
+  "e": 17.08,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "Çatalın sivri uçlarında elektrik birikiyor ve havaya sıçrıyor.",
+  "s": 17.44,
+  "e": 21.22,
+  "w0": 27,
+  "w1": 34
+ },
+ {
+  "text": "İşte o kıvılcımlar.",
+  "s": 21.61,
+  "e": 22.86,
+  "w0": 35,
+  "w1": 37
+ },
+ {
+  "text": "Fırının içi zarar görebilir,",
+  "s": 25.33,
+  "e": 26.86,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "yangın bile çıkabilir.",
+  "s": 27.13,
+  "e": 28.26,
+  "w0": 42,
+  "w1": 44
+ },
+ {
+  "text": "Metal koyma,",
+  "s": 28.62,
+  "e": 29.17,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "deneme.",
+  "s": 29.17,
+  "e": 30.08,
+  "w0": 47,
+  "w1": 47
+ }
+]

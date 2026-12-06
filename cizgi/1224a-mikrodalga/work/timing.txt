@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.37 sn · 48 kelime · 12 parça · Whisper eşleşen 48/48
+  P00   0.04-  4.22  kare    1- 127  w0-7  Mikrodalgaya yanlışlıkla bir çatal koydun ve kıvılcımlar başladı.
+  P01   4.62-  4.82  kare  139- 145  w8-8  Neden?
+  P02   5.35-  6.40  kare  160- 192  w9-10  Mikrodalga fırın,
+  P03   6.61-  9.60  kare  198- 288  w11-15  yiyecekteki su moleküllerini titreştirerek ısıtıyor.
+  P04   9.97- 12.34  kare  299- 370  w16-21  Ama metalde serbest dolaşan elektronlar var.
+  P05  14.86- 17.08  kare  446- 512  w22-26  Dalgalar bu elektronları itip çekiyor.
+  P06  17.44- 21.22  kare  523- 637  w27-34  Çatalın sivri uçlarında elektrik birikiyor ve havaya sıçrıyor.
+  P07  21.61- 22.86  kare  648- 686  w35-37  İşte o kıvılcımlar.
+  P08  25.33- 26.86  kare  760- 806  w38-41  Fırının içi zarar görebilir,
+  P09  27.13- 28.26  kare  814- 848  w42-44  yangın bile çıkabilir.
+  P10  28.62- 29.17  kare  859- 875  w45-46  Metal koyma,
+  P11  29.17- 30.08  kare  875- 902  w47-47  deneme.
+toplam kare (30 fps): 942
