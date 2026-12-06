@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.22 sn · 55 kelime · 11 parça · Whisper eşleşen 53/55
+  P00   0.04-  4.20  kare    1- 126  w0-7  Everest'in zirvesinde çay yapıyorsun ama su yeterince ısınmıyor.
+  P01   4.55-  4.78  kare  136- 143  w8-8  Neden?
+  P02   5.42-  7.32  kare  163- 220  w9-13  Suyun kaynaması hava basıncına bağlı.
+  P03   7.72- 10.02  kare  232- 301  w14-19  Deniz seviyesinde su yüz derecede kaynıyor.
+  P04  10.39- 13.62  kare  312- 409  w20-26  Ama yükseldikçe hava inceliyor ve basınç azalıyor.
+  P05  14.00- 17.76  kare  420- 533  w27-33  Everest'in tepesinde su yaklaşık yetmiş derecede kaynıyor.
+  P06  18.13- 19.28  kare  544- 578  w34-36  Çay tam demlenmiyor,
+  P07  19.48- 20.38  kare  584- 611  w37-38  makarna pişmiyor.
+  P08  21.51- 23.78  kare  645- 713  w39-44  Dağcılar bu yüzden düdüklü tencere kullanıyor.
+  P09  24.18- 25.94  kare  725- 778  w45-48  Yani dünyanın tepesinde bile,
+  P10  25.94- 27.80  kare  778- 834  w49-54  iyi bir çay için basınç lazım.
+toplam kare (30 fps): 877
