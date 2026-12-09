@@ -1,0 +1,163 @@
+[
+ {
+  "text": "Saat üçe geliyor.",
+  "s": 0.1,
+  "e": 1.02,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Pencere açık,",
+  "s": 1.49,
+  "e": 2.2,
+  "w0": 3,
+  "w1": 4
+ },
+ {
+  "text": "hava sıcak.",
+  "s": 2.53,
+  "e": 3.08,
+  "w0": 5,
+  "w1": 6
+ },
+ {
+  "text": "Yan odada kardeşin uyuyor.",
+  "s": 6.25,
+  "e": 7.74,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Yarın salı.",
+  "s": 8.16,
+  "e": 8.94,
+  "w0": 11,
+  "w1": 12
+ },
+ {
+  "text": "Her şey sıradan.",
+  "s": 9.26,
+  "e": 10.18,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Bir dakika sonra Marmara Bölgesi'nde yaklaşık 17.500 insan hayatını kaybedecek.",
+  "s": 10.56,
+  "e": 16.4,
+  "w0": 16,
+  "w1": 29
+ },
+ {
+  "text": "Ve bu,",
+  "s": 16.68,
+  "e": 17.06,
+  "w0": 30,
+  "w1": 31
+ },
+ {
+  "text": "sadece 45 saniye sürecek.",
+  "s": 17.46,
+  "e": 19.08,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Saat üçü iki geçiyor.",
+  "s": 21.23,
+  "e": 22.4,
+  "w0": 37,
+  "w1": 40
+ },
+ {
+  "text": "Önce bir uğultu.",
+  "s": 25.43,
+  "e": 26.64,
+  "w0": 41,
+  "w1": 43
+ },
+ {
+  "text": "Uzaktan gelen bir tren sesi gibi.",
+  "s": 28.68,
+  "e": 30.38,
+  "w0": 44,
+  "w1": 49
+ },
+ {
+  "text": "Sonra yatak yerinden oynuyor.",
+  "s": 30.85,
+  "e": 32.3,
+  "w0": 50,
+  "w1": 53
+ },
+ {
+  "text": "Birinci saniye:",
+  "s": 32.69,
+  "e": 33.84,
+  "w0": 54,
+  "w1": 55
+ },
+ {
+  "text": "Uyanıyorsun ama ne olduğunu anlamıyorsun.",
+  "s": 33.84,
+  "e": 36.7,
+  "w0": 56,
+  "w1": 60
+ },
+ {
+  "text": "Beşinci saniye:",
+  "s": 37.12,
+  "e": 38.14,
+  "w0": 61,
+  "w1": 62
+ },
+ {
+  "text": "Dolap kapıları açılıyor,",
+  "s": 38.29,
+  "e": 39.44,
+  "w0": 63,
+  "w1": 65
+ },
+ {
+  "text": "bardaklar düşüyor.",
+  "s": 39.77,
+  "e": 40.74,
+  "w0": 66,
+  "w1": 67
+ },
+ {
+  "text": "Onuncu saniye:",
+  "s": 41.1,
+  "e": 42.04,
+  "w0": 68,
+  "w1": 69
+ },
+ {
+  "text": "Ayakta duramıyorsun.",
+  "s": 42.16,
+  "e": 43.02,
+  "w0": 70,
+  "w1": 71
+ },
+ {
+  "text": "Yirminci saniye:",
+  "s": 43.5,
+  "e": 44.48,
+  "w0": 72,
+  "w1": 73
+ },
+ {
+  "text": "Elektrik gidiyor.",
+  "s": 44.48,
+  "e": 45.38,
+  "w0": 74,
+  "w1": 75
+ },
+ {
+  "text": "Karanlık.",
+  "s": 48.41,
+  "e": 48.9,
+  "w0": 76,
+  "w1": 76
+ }
+]

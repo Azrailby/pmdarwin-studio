@@ -14,7 +14,7 @@ const story = await import("../story.js?v=" + Date.now());
 let words = [];
 try { const r = await fetch("../work/words.json?v=" + Date.now()); if (r.ok) words = await r.json(); } catch (e) {}
 const meta = story.meta || {};
-const E = new ENG.Engine({ w: 1080, h: 1920, fps: meta.fps || 30, scale });
+const E = new ENG.Engine({ w: meta.w || 1080, h: meta.h || 1920, fps: meta.fps || 30, scale });
 E.words = words; E.S = makeSets(E); E.X = ENG; E.CAST = CAST;
 if (meta.captions === false) E.captions = false;
 if (meta.capStyle) E.capStyle = meta.capStyle;

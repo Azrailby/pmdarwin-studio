@@ -961,7 +961,34 @@ def sfx_typing(sd):
     return y, 0
 
 
+def sfx_rumble(sd):
+    """derin uğultu (uzaktan gelen tren gibi): 4 sn, yavaş kabaran alçak gürültü + 38 Hz taban."""
+    n = int(4.0 * SR)
+    t = tt(n)
+    u = t / 4.0
+    env = np.sin(np.pi * np.clip(u, 0, 1)) ** 0.8
+    y = lp1(lp1(nz(n, sd), 140), 140) * 3.0
+    y += .5 * np.sin(2 * np.pi * 38 * t) * (1 + .3 * np.sin(2 * np.pi * 1.7 * t))
+    return y * env, 0
+
+
+def sfx_quake(sd):
+    """sarsıntı: 3 sn güçlü alçak gürleme + takırtılar."""
+    n = int(3.0 * SR)
+    t = tt(n)
+    env = np.minimum(t / .25, 1) * np.minimum((3.0 - t) / .6, 1)
+    y = lp1(lp1(nz(n, sd), 220), 220) * 3.2 * (1 + .4 * np.sin(2 * np.pi * 3.1 * t))
+    y += .6 * np.sin(2 * np.pi * 34 * t)
+    rng = np.random.RandomState(sd)
+    m = int(.04 * SR)
+    for _ in range(26):
+        ti = rng.uniform(.1, 2.6)
+        put(y, lp1(hpf(nz(m, int(rng.randint(9999))), 600), 3000) * np.exp(-tt(m) / .01), int(ti * SR), .35)
+    return y * env, 0
+
+
 SFX_FUNCS = {
+    "rumble": sfx_rumble, "quake": sfx_quake,
     "whoosh": sfx_whoosh, "swish": sfx_swish, "pop": sfx_pop, "boing": sfx_boing, "thud": sfx_thud,
     "stamp": sfx_stamp, "impact": sfx_impact, "crash": sfx_crash, "ding": sfx_ding, "bell": sfx_bell,
     "cash": sfx_cash, "coin": sfx_coin, "paper": sfx_paper, "click": sfx_click, "tick": sfx_tick,

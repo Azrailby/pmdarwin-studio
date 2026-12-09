@@ -33,7 +33,7 @@ print("  donma (>=0.4 sn):", ", ".join(fr) if fr else "yok"); print("  siyah kar
 # 3) QA kontak sayfası: her saniyeden bir kare
 try:
     from PIL import Image
-    pick = frames[::30][:48]; W, H, c = 180, 320, 8; rows = (len(pick) + c - 1) // c
+    pick = frames[::30][:48]; _w, _h = Image.open(frames[0]).size; W, H, c = ((320, 180, 6) if _w > _h else (180, 320, 8)); rows = (len(pick) + c - 1) // c
     im = Image.new("RGB", (c * W, rows * H), "#111")
     for i, f in enumerate(pick): im.paste(Image.open(f).resize((W, H)), ((i % c) * W, (i // c) * H))
     im.save(os.path.join(out, "qa_sheet.jpg"), quality=82); print("  QA sayfası: out/qa_sheet.jpg")

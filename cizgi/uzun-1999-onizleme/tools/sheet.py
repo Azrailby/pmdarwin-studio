@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 src, out = sys.argv[1], sys.argv[2]; cols = int(sys.argv[3]) if len(sys.argv) > 3 else 6
 fs = sorted(glob.glob(os.path.join(src, "*.jpg")))
 if not fs: sys.exit("kare yok")
-W, H = 270, 480; rows = (len(fs) + cols - 1) // cols
+_w, _h = Image.open(fs[0]).size; W, H = (480, 270) if _w > _h else (270, 480); rows = (len(fs) + cols - 1) // cols
 im = Image.new("RGB", (cols * W, rows * H), "#111")
 d = ImageDraw.Draw(im)
 for i, f in enumerate(fs):

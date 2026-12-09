@@ -69,6 +69,8 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - `sw(k)` çekimin İLK kelimesine göre görelidir (SW[sh.i] + k); mutlak kelime indeksi verirsen alt vuruş sonraki çekime kayar ve hiç görünmez (1231b ada geniş planı).
 - Masa arkasındaki karakterin önüne kavanoz/alet dizme: yüz arkada kalır → eşyaları masanın bir yanına topla, kamerayı karakter + eşya arasına ortala (1231c).
 - Dikey kadrajda duvar haritası: kare tuval yerine dikey tuval (768×1024) kullan, etiketleri büyük yaz, kritik yazıları altyazı bandının (%65) dışına koy (1231b).
+- `noink: true` düzlem (harita/manzara) normal+derinlik geçişinde gizlendiği için arkasındaki ufuk/zemin kenarının mürekkep çizgisi düzlemin üstüne sızar → opak düzlemlerde noink kullanma (uzun-1999 haritası).
+- Yatay (16:9) proje: engine/index.html motoru `meta.w/meta.h` ile kurar (uzun-1999'da eklendi); overlay ölçeği k = h/1080, altyazı için `meta.capStyle: {size: 44, y: 0.87}`.
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.

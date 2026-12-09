@@ -1,0 +1,25 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 49.23 sn · 77 kelime · 23 parça · Whisper eşleşen 72/77
+  P00   0.10-  1.02  kare    3-  31  w0-2  Saat üçe geliyor.
+  P01   1.49-  2.20  kare   45-  66  w3-4  Pencere açık,
+  P02   2.53-  3.08  kare   76-  92  w5-6  hava sıcak.
+  P03   6.25-  7.74  kare  188- 232  w7-10  Yan odada kardeşin uyuyor.
+  P04   8.16-  8.94  kare  245- 268  w11-12  Yarın salı.
+  P05   9.26- 10.18  kare  278- 305  w13-15  Her şey sıradan.
+  P06  10.56- 16.40  kare  317- 492  w16-29  Bir dakika sonra Marmara Bölgesi'nde yaklaşık 17.500 insan hayatını kaybedecek.
+  P07  16.68- 17.06  kare  500- 512  w30-31  Ve bu,
+  P08  17.46- 19.08  kare  524- 572  w32-36  sadece 45 saniye sürecek.
+  P09  21.23- 22.40  kare  637- 672  w37-40  Saat üçü iki geçiyor.
+  P10  25.43- 26.64  kare  763- 799  w41-43  Önce bir uğultu.
+  P11  28.68- 30.38  kare  860- 911  w44-49  Uzaktan gelen bir tren sesi gibi.
+  P12  30.85- 32.30  kare  926- 969  w50-53  Sonra yatak yerinden oynuyor.
+  P13  32.69- 33.84  kare  981-1015  w54-55  Birinci saniye:
+  P14  33.84- 36.70  kare 1015-1101  w56-60  Uyanıyorsun ama ne olduğunu anlamıyorsun.
+  P15  37.12- 38.14  kare 1114-1144  w61-62  Beşinci saniye:
+  P16  38.29- 39.44  kare 1149-1183  w63-65  Dolap kapıları açılıyor,
+  P17  39.77- 40.74  kare 1193-1222  w66-67  bardaklar düşüyor.
+  P18  41.10- 42.04  kare 1233-1261  w68-69  Onuncu saniye:
+  P19  42.16- 43.02  kare 1265-1291  w70-71  Ayakta duramıyorsun.
+  P20  43.50- 44.48  kare 1305-1334  w72-73  Yirminci saniye:
+  P21  44.48- 45.38  kare 1334-1361  w74-75  Elektrik gidiyor.
+  P22  48.41- 48.90  kare 1452-1467  w76-76  Karanlık.
+toplam kare (30 fps): 1507
