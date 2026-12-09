@@ -755,3 +755,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-08 15:02:54  git pull hatası: fatal: unable to access 'https://github.com/Azrailby/pmdarwin-studio.git/': Recv failure: Connection was reset
 2026-12-09 14:00:08  claude: başlatıldı (pid 29692) işler: uzun-1999-onizleme
 2026-12-09 15:50:00  claude: önceki oturum bitti
+2026-12-09 15:50:07  uzun-1999-onizleme: başladı
+2026-12-09 15:53:32  uzun-1999-onizleme: bitti (205 sn) |   QA sayfas�: out/qa_sheet.jpg
