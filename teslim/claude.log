@@ -830,3 +830,49 @@ Bilmen gerekenler:
 - script.txt ve ses dosyalarına dokunmadım.
 
 ===== 2026-12-09 14:00 başlatıldı: uzun-1999-onizleme
+Ses üretimi arka planda sürüyor; bitince bildirim gelecek ve kelime zamanlarıyla devam edeceğim.
+
+Ses yeniden üretiliyor; bitiş bildirimini bekliyorum.
+
+İlk üretimin bildirimi geldi (eski çalıştırma); ikinci üretimi bekliyorum.
+
+Önceki ses yedeklendi; üçüncü üretimi bekliyorum.
+
+17 Ağustos 1999 önizlemesi (`uzun-1999-onizleme`) hazır ve push edildi. Bekleyen tek iş buydu. MP4'ü ben çizmedim: render botu READY'yi görünce yatay videoyu çizip `teslim/uzun-1999-onizleme.mp4` olarak koyacak. Bitmiş videoyu izlemedim; yalnızca tek tek kareleri kontrol ettim.
+
+**Ses:** Seslendirme üç denemede oturdu:
+- **1. deneme:** 55 sn sürdü. "Yarın salı." 4,8 sn, "Saat üçü iki geçiyor." 5,4 sn çıktı, ikisi de anormal uzun.
+- **2. deneme:** Bir cümle arasında 5,3 sn boşluk vardı. Kurala göre >5 sn ise yeniden üretiliyor.
+- **3. deneme (kullanılan):** 49,2 sn, 77 kelimenin 72'si Whisper ile eşleşti, en uzun boşluk 3,2 sn.
+
+Whisper hizalaması ilk iki denemede ffmpeg PATH'te olmadığı için çalışmadı; ffmpeg'i geçici bir klasörden PATH'e ekleyince çalıştı. Video ~45 sn hedefinin biraz üstünde, yaklaşık 50 sn.
+
+**Sahne:** story.js PLAN'daki 16 çekimi izliyor:
+- Saat 03:01, açık pencereden körfez, aralık kapıdan uyuyan kardeş silüeti, "SALI 17" takvimi.
+- Marmara haritasında ışıklar tek tek sönüyor, köşede "≈17.500".
+- Siyah ekranda "45 SANİYE".
+- Saat "iki" kelimesinde 03:02'ye geçiyor.
+- Bardaktaki su titriyor, yatak sallanıyor.
+- Sayaçlar 1/5/10/20: dolap kapakları açılıp bardaklar düşüyor, silüet duvara tutunuyor, lamba titreyip sönüyor.
+- "Karanlık." ile tam siyaha iniyor.
+
+CTA ve döngü sonu yok. Kan, yaralı, enkaz ya da gerçek yüz yok.
+
+**Kare kontrolü:** Dört tur yaptım. Düzelttiklerim:
+- Haritanın ortasında yatay bir çizgi vardı. Haritanın arkasındaki ufuk çizgisi haritanın üstünden görünüyordu; giderdim.
+- Haritanın sağ kenarı kadraja giriyordu, kamerayı ortaladım.
+- Pencerenin üstüne binen bir tabloyu kaldırdım.
+- Battaniyenin arkasında kaybolan kardeş silüetini görünür hale getirdim.
+- "03:02" yazısı saatin üstüne biniyordu, kamerayı ayarladım.
+
+**Ses miksi:** Müzik sade "mystery" stili ve "sürecek" kelimesinden hemen sonra kesiliyor; ardından 2 sn'den fazla sessizlik var. Sarsıntı boyunca müzik yok, yalnız derin uğultu ve tikırtılar. Uğultu ve sarsıntı sesleri audio.py'de yoktu; projenin kendi audio.py kopyasına `rumble` ve `quake` efektlerini ekledim.
+
+**Yatay format için yapılan değişiklikler** (hepsi bu projenin kendi kopyalarında, ortak scriptlere dokunmadım):
+- `engine/index.html` 1080×1920'yi sabit kullanıyordu; artık story.js'deki `meta.w/h` değerleriyle 1920×1080 çiziyor.
+- `tools/sheet.py` ve `tools/finish.py` içindeki kontak sayfaları yatay kareleri artık sıkıştırmadan gösteriyor.
+
+**Dosyalar ve git:**
+- Ses dosyalarına ve `script.txt`'ye dokunmadım.
+- `work/music.wav`, `sfx.wav` ve `voice.wav` commit'e girmedi.
+- `CLAUDE_CODE_GOREV.md`'ye Durum satırını (`- uzun-1999-onizleme: hazır (09.12 15:44)`) ve iki yeni tuzak satırı ekledim: biri harita çizgisi sorunu, biri yatay proje ayarı.
+- İlk push sandbox ağ engeline takıldı; sandbox kapalıyken tekrar denediğimde iki commit de gitti.
