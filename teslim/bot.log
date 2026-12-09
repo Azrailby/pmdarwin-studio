@@ -751,3 +751,6 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-06 17:55:29  1231b-ilkyilbasi: bitti (158 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-06 17:56:09  1231c-havaifisek: başladı
 2026-12-06 17:58:29  1231c-havaifisek: bitti (140 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-08 14:53:03  git pull hatası: fatal: unable to access 'https://github.com/Azrailby/pmdarwin-studio.git/': Failed to connect to github.com:443 after 21147 ms: Could not connect to server
+2026-12-08 15:02:54  git pull hatası: fatal: unable to access 'https://github.com/Azrailby/pmdarwin-studio.git/': Recv failure: Connection was reset
+2026-12-09 14:00:08  claude: başlatıldı (pid 29692) işler: uzun-1999-onizleme
