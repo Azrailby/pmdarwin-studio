@@ -876,3 +876,5 @@ CTA ve döngü sonu yok. Kan, yaralı, enkaz ya da gerçek yüz yok.
 - `work/music.wav`, `sfx.wav` ve `voice.wav` commit'e girmedi.
 - `CLAUDE_CODE_GOREV.md`'ye Durum satırını (`- uzun-1999-onizleme: hazır (09.12 15:44)`) ve iki yeni tuzak satırı ekledim: biri harita çizgisi sorunu, biri yatay proje ayarı.
 - İlk push sandbox ağ engeline takıldı; sandbox kapalıyken tekrar denediğimde iki commit de gitti.
+
+===== 2026-12-09 20:32 başlatıldı: uzun-1999-01-acilis, uzun-1999-02-o-gece, uzun-1999-03-kirk-bes-saniye, uzun-1999-04-sabah, uzun-1999-05-neden, uzun-1999-06-fay, uzun-1999-07-sonra, uzun-1999-08-istanbul, uzun-1999-09-ne-yapmali, uzun-1999-10-anma
