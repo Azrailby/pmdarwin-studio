@@ -857,3 +857,6 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
                ^^^^^^^^^^^^^^^^^^^^^
   File "<frozen os>", line 859, in fsdecode
 TypeError: expected str, bytes or os.PathLike object, not NoneType
+2026-12-11 00:54:30  1212b-esneme: başladı
+2026-12-11 00:54:32  1212b-esneme: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
+HATA: ses dosyas� yok: .\work/voice.wav
