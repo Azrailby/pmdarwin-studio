@@ -11,3 +11,18 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Şema dili, sade ve öğretici: iki bina yan yana kesit; biri ayakta kalır, diğeri katlanır (insan yok). ZEMİN: kaya vs suya doymuş kum, sıvılaşma animasyonu. YAPI: kolon kesiti, az demir, kumlu beton, boşaltılmış zemin kat (yumuşak kat). DENETİM: proje kâğıdı ve boş kontrol kutusu. Başlık kartları: ZEMİN · YAPI · DENETİM.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-05-neden.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Asıl soru şu: Deprem insan öldürmez, bina öldürür. | Şema zemin, 'ASIL SORU', büyük yazı; altta sade bina sırası |
+| Aynı sokakta… biri ayakta kaldı, diğeri neden yere indi? | İki bina yan yana, sarsıntı dalgası; biri katlanır (insan yok), 'AYAKTA' / 'YERE İNDİ' |
+| Birincisi zemin. | Başlık kartı 1. ZEMİN · YAPI · DENETİM |
+| Kaya üzerindeki bina… | Bölünmüş kesit: KAYA vs SUYA DOYMUŞ KUM, 'DAHA AZ SARSINTI' |
+| Gevşek, suya doymuş kıyı toprağı… sıvı gibi davranabilir. | Kum tarafında dalga büyür, 'SIVILAŞMA': bina batar ve eğilir, su kabarcıkları |
+| İkincisi yapı. | Başlık kartı 2. YAPI |
+| Kolonlardaki demir eksikse, beton kumlu ve zayıfsa, | Kolon kesiti: OLMASI GEREKEN (8 demir, etriye) vs EKSİK (4 demir, kumlu beton) |
+| zemin kat dükkân açmak için boşaltılmışsa, | Dolu zemin katlı bina vs DÜKKÂN'lı yumuşak kat |
+| bina daha ilk saniyelerde taşıyıcısını kaybeder. | Yumuşak kat çöker, 'TAŞIYICI KAYBOLUR' |
+| Üçüncüsü denetim. | Başlık kartı 3. DENETİM |
+| 1999'a kadar… sistem yoktu. / Kimse sormadı. Senin de aklına gelmemişti. | Proje paftası, boş kontrol kutuları, '1999'A KADAR', 'SİSTEM YOKTU', soru işareti |

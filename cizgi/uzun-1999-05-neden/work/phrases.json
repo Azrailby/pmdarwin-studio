@@ -1,0 +1,142 @@
+[
+ {
+  "text": "Asıl soru şu:",
+  "s": 0.04,
+  "e": 0.78,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Deprem insan öldürmez,",
+  "s": 1.2,
+  "e": 2.4,
+  "w0": 3,
+  "w1": 5
+ },
+ {
+  "text": "bina öldürür.",
+  "s": 2.67,
+  "e": 3.38,
+  "w0": 6,
+  "w1": 7
+ },
+ {
+  "text": "Aynı sokakta,",
+  "s": 3.74,
+  "e": 4.54,
+  "w0": 8,
+  "w1": 9
+ },
+ {
+  "text": "aynı sarsıntıyı yaşayan iki binadan biri neden ayakta kaldı,",
+  "s": 4.71,
+  "e": 8.54,
+  "w0": 10,
+  "w1": 18
+ },
+ {
+  "text": "diğeri neden yere indi?",
+  "s": 9.01,
+  "e": 10.28,
+  "w0": 19,
+  "w1": 22
+ },
+ {
+  "text": "Birincisi zemin.",
+  "s": 10.58,
+  "e": 11.48,
+  "w0": 23,
+  "w1": 24
+ },
+ {
+  "text": "Kaya üzerindeki bina sarsıntıyı daha az hisseder.",
+  "s": 11.84,
+  "e": 15.06,
+  "w0": 25,
+  "w1": 31
+ },
+ {
+  "text": "Gevşek,",
+  "s": 17.53,
+  "e": 17.96,
+  "w0": 32,
+  "w1": 32
+ },
+ {
+  "text": "suya doymuş kıyı toprağı ise sarsıntıyı büyütür,",
+  "s": 18.08,
+  "e": 20.76,
+  "w0": 33,
+  "w1": 39
+ },
+ {
+  "text": "hatta sıvı gibi davranabilir.",
+  "s": 20.99,
+  "e": 22.48,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "İkincisi yapı.",
+  "s": 22.85,
+  "e": 23.7,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "Kolonlardaki demir eksikse,",
+  "s": 24.03,
+  "e": 25.66,
+  "w0": 46,
+  "w1": 48
+ },
+ {
+  "text": "beton kumlu ve zayıfsa,",
+  "s": 25.9,
+  "e": 27.26,
+  "w0": 49,
+  "w1": 52
+ },
+ {
+  "text": "zemin kat dükkân açmak için boşaltılmışsa,",
+  "s": 27.75,
+  "e": 30.12,
+  "w0": 53,
+  "w1": 58
+ },
+ {
+  "text": "bina daha ilk saniyelerde taşıyıcısını kaybeder.",
+  "s": 30.57,
+  "e": 33.42,
+  "w0": 59,
+  "w1": 64
+ },
+ {
+  "text": "Üçüncüsü denetim.",
+  "s": 33.74,
+  "e": 34.78,
+  "w0": 65,
+  "w1": 66
+ },
+ {
+  "text": "1999'a kadar bir binanın projesine uygun yapılıp yapılmadığını bağımsız olarak kontrol eden bir sistem yoktu.",
+  "s": 35.06,
+  "e": 42.62,
+  "w0": 67,
+  "w1": 85
+ },
+ {
+  "text": "Kimse sormadı.",
+  "s": 43.05,
+  "e": 43.82,
+  "w0": 86,
+  "w1": 87
+ },
+ {
+  "text": "Senin de aklına gelmemişti.",
+  "s": 44.16,
+  "e": 45.6,
+  "w0": 88,
+  "w1": 91
+ }
+]
