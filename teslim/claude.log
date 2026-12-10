@@ -883,3 +883,24 @@ You've hit your 5-hour limit · resets 1:20am (Europe/Istanbul)
 You've hit your 5-hour limit · resets 1:20am (Europe/Istanbul)
 
 ===== 2026-12-10 19:12 başlatıldı: uzun-1999-01-acilis, uzun-1999-02-o-gece, uzun-1999-03-kirk-bes-saniye, uzun-1999-04-sabah, uzun-1999-05-neden, uzun-1999-06-fay, uzun-1999-07-sonra, uzun-1999-08-istanbul, uzun-1999-09-ne-yapmali, uzun-1999-10-anma
+10 bölümün 9'u hazır ve push edildi. **08 (İstanbul) için READY koymadım**, çünkü sesi bozuk.
+
+**Teslim edilenler:** 01, 02, 03, 04, 05, 06, 07, 09, 10. Hepsinde story.js, en az 2 tur kare kontrolü, sound.json, audio.py, READY, commit/push ve Durum satırı tamam. story.js'leri önceki oturum (9 Aralık) yazmış ama limit dolunca commit edememişti. Kontrol turlarında bulup düzelttiklerim:
+- **01:** Açılışta 4 sn sessizlik vardı. Pencere ve körfez çekimlerini kaydırıp bu arayı böldüm.
+- **02:** "5 KAT" binasına 1–5 kat numaraları ekledim. Fay oklarının görünmesi için kamerayı yükselttim.
+- **03:** Silüetlerin yüzünde göz ve kaş çiziliyordu, oysa PLAN yüzsüz silüet istiyor. Motorun bu bölümlere ait kopyasında (`engine/cast.js`) düzelttim; 10 bölümün hepsine uygulandı. Haritada kırpılan GÖLCÜK etiketini de düzelttim.
+- **04:** TBMM çekimi 7 sn hareketsizdi. Sayı artık 17.480'den 18.373'e sayarak çıkıyor.
+- **05:** İkinci bina, cümle bitince çöküyordu; artık "yere indi?" ile birlikte çöküyor. Etiketler altyazının altında kalıyordu, yukarı aldım. Proje kâğıdı kadrajdan taşıyordu, küçülttüm.
+- **06:** Sürtünme çekiminin kamerasını geri çektim. Üst üste binen etiketi kaldırdım. Son karede kırpılan Gölcük etiketini düzelttim.
+- **07:** Açılıştaki 4 sn sessizliğe ikinci bir masa açısı ekledim.
+- **10:** Son kartta aynı yazı hem ekranda hem altyazıda çıkıyordu; altyazıyı kaldırdım.
+
+**08 neden bekliyor:** `voice.wav` içinde 8,5–39,9 sn arasında 31 sn'lik bir boşluk var. Bunun 24–39 sn arası konuşma seviyesinde ama anlamsız TTS sesi. Bu haliyle render edilse videoda ~15 sn saçma ses olurdu. GOREV dosyası bu durumda `ses_uret.py`'yi yeniden çalıştırmayı söylüyor, ama sen ses dosyalarına dokunmamamı söyledin. O yüzden yalnız story.js'yi commit ettim. Durum bölümüne "BEKLİYOR" satırı ekledim.
+
+Sen `ses_uret.py cizgi/uzun-1999-08-istanbul` çalıştırırsan ya da bana izin verirsen gerisi kısa sürer. story.js kelime sırasına göre çalıştığı için yeni sese kendiliğinden uyar; geriye sound.json yazıp READY koymak kalıyor.
+
+**Sese dokunmadığım için uygulayamadıklarım:**
+- 10'da PLAN anma cümlesinden sonra 2 sn sessizlik istiyor; seste bu ara 0,4 sn. Olduğu gibi bıraktım ve PLAN.md'ye not düştüm.
+- 02 ve 06'daki sarsıntı anları kısa şema animasyonları; buralarda müzik kesilmiyor, çünkü audio.py müziğe tek bir başlangıç/bitiş penceresi veriyor. 03'teki asıl sarsıntı bölümünde müzik yok.
+
+Her bölümün PLAN.md'sine çekim tablosunu ekledim. GOREV dosyasının "Bilinen tuzaklar" bölümüne üç yeni satır yazdım: yüzsüz silüette kaşlar, sessiz araları bölme, panoların kenardan kırpılması.
