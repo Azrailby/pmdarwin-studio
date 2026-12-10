@@ -906,3 +906,14 @@ Sen `ses_uret.py cizgi/uzun-1999-08-istanbul` çalıştırırsan ya da bana izin
 Her bölümün PLAN.md'sine çekim tablosunu ekledim. GOREV dosyasının "Bilinen tuzaklar" bölümüne üç yeni satır yazdım: yüzsüz silüette kaşlar, sessiz araları bölme, panoların kenardan kırpılması.
 
 ===== 2026-12-10 19:42 başlatıldı: uzun-1999-08-istanbul
+`uzun-1999-08-istanbul` bitti ve push edildi. Bekleyen başka iş yok: `PLAN.md` olup `READY` olmayan klasör kalmadı.
+
+- **Ses:** `ses_uret.py` ile yeniden üretildi. Eski sesteki 31 saniyelik anlamsız TTS bölümü yok. Yeni ses 22,04 sn, cümleler arasında anormal boşluk yok.
+- **Hizalama:** Üretim 10 dakikalık süre sınırına takılıp durduruldu. Ses ve zamanlama dosyaları yazılmıştı ama Whisper hizalaması yapılmamıştı. ffmpeg'i geçici olarak PATH'e ekleyip yalnız `zamanla.py`'yi çalıştırdım: 50 kelimenin 48'i eşleşti.
+- **Kare kontrolü:** Hazır olan `story.js`'e dokunmadım, iki tur kare kontrolünde düzeltilecek bir şey çıkmadı. Kontrol edilenler: açılış, haritada kesikli kırmızı "KIRILMAMIŞ PARÇA" ve yük okları, gece İstanbul silüeti, "GÜN ? / SAAT ?", binaların tek tek yeşile dönmesi, "SORU: BİNALAR HAZIR MI?" yazısı, baştaki ve sondaki 0,4 sn geçiş.
+- **Ses miksi:** `sound.json` öteki bölümlerle aynı müzik tarzında ve seviyede (-20 dB), efektler kelime zamanlarına yerleştirildi. `audio.py` hatasız çalıştı. `meta.json` zaten doğruydu ("1999 Bolum 08").
+- **Commit ve push:** Çekim planını `PLAN.md`'ye tablo olarak ekledim, `READY` oluşturdum, commit edip push ettim. Durum satırını "hazır (10.12 20:07)" diye güncelledim. "Bilinen tuzaklar"a bir satır ekledim: ses üretimi süre sınırına takılırsa sesi yeniden üretmeden yalnız `zamanla.py` çalıştırılmalı.
+
+Bilmeniz gereken bir nokta: bölüm 22 saniyede, PLAN.md'nin istediği sakin tempoya göre kısa kaldı. Bölüm 07 39,8 saniye. Cümle süreleri normal olduğu için sesi yeniden üretmedim. Daha yavaş bir okuma isterseniz yeniden üretilmesi gerekir.
+
+`voice.wav`, `script.txt`, müzik ve efekt dosyaları repoya eklenmedi. Videoyu `READY` dosyasını görünce render botu çıkaracak.

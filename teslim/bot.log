@@ -774,3 +774,6 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-10 20:09:10  uzun-1999-05-neden: bitti (307 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-10 20:10:02  uzun-1999-06-fay: başladı
 2026-12-10 21:37:40  uzun-1999-06-fay: bitti (5257 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-10 21:41:25  push başarısız (3 deneme)
+2026-12-10 21:41:25  uzun-1999-07-sonra: başladı
+2026-12-10 21:52:44  claude: önceki oturum bitti
