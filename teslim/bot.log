@@ -764,3 +764,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-10 19:42:53  claude: başlatıldı (pid 708) işler: uzun-1999-08-istanbul
 2026-12-10 19:43:01  uzun-1999-01-acilis: başladı
 2026-12-10 19:45:29  uzun-1999-01-acilis: bitti (149 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-10 19:46:02  uzun-1999-02-o-gece: başladı
+2026-12-10 19:50:13  uzun-1999-02-o-gece: bitti (251 sn) |   QA sayfas�: out/qa_sheet.jpg
