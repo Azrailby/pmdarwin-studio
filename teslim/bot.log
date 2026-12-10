@@ -837,3 +837,5 @@ HATA: ses dosyas� yok: .\work/voice.wav
 2026-12-11 00:48:25  1210c-okyanusdibi: başladı
 2026-12-11 00:48:27  1210c-okyanusdibi: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
 HATA: ses dosyas� yok: .\work/voice.wav
+2026-12-11 00:48:35  1211a-yildirimaraba: başladı
+2026-12-11 00:50:23  1211a-yildirimaraba: bitti (108 sn) |   QA sayfas�: out/qa_sheet.jpg
