@@ -796,3 +796,5 @@ HATA: ffmpeg ��zemedi:
     with open(os.path.join(out, f"f{f:05d}.jpg"), "wb") as fh: fh.write(base64.b64decode(url.split(",", 1)[1]))
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\1206a-ayi\\frames\\f00000.jpg'
+2026-12-11 00:43:27  1206b-gidiklama: başladı
+2026-12-11 00:46:31  1206b-gidiklama: bitti (185 sn) |   QA sayfas� atland�: [Errno 2] No such file or directory: 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\1206b-gidiklama\\frames\\f00000.jpg'
