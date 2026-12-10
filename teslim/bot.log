@@ -770,3 +770,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-10 19:56:38  uzun-1999-03-kirk-bes-saniye: bitti (357 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-10 19:57:47  uzun-1999-04-sabah: başladı
 2026-12-10 20:03:41  uzun-1999-04-sabah: bitti (354 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-10 20:04:03  uzun-1999-05-neden: başladı
+2026-12-10 20:09:10  uzun-1999-05-neden: bitti (307 sn) |   QA sayfas�: out/qa_sheet.jpg
