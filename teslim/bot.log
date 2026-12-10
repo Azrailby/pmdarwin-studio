@@ -784,3 +784,5 @@ subprocess.CalledProcessError: Command '['C:\\Users\\baris\\AppData\\Local\\Prog
 2026-12-10 21:58:45  uzun-1999-09-ne-yapmali: başladı
 2026-12-10 21:58:47  uzun-1999-09-ne-yapmali: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
 HATA: ffmpeg ��zemedi:
+2026-12-10 21:58:53  uzun-1999-10-anma: başladı
+2026-12-10 22:00:38  uzun-1999-10-anma: bitti (105 sn) |   QA sayfas�: out/qa_sheet.jpg
