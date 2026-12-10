@@ -1,0 +1,21 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 37.40 sn · 71 kelime · 19 parça · Whisper eşleşen 70/71
+  P00   0.06-  1.44  kare    2-  43  w0-3  Saat üçü iki geçiyor.
+  P01   1.86-  3.06  kare   56-  92  w4-6  Önce bir uğultu.
+  P02   5.06-  6.94  kare  152- 208  w7-12  Uzaktan gelen bir tren sesi gibi.
+  P03   7.41-  8.76  kare  222- 263  w13-16  Sonra yatak yerinden oynuyor.
+  P04   9.13-  9.98  kare  274- 299  w17-18  Birinci saniye:
+  P05   9.98- 12.28  kare  299- 368  w19-23  Uyanıyorsun ama ne olduğunu anlamıyorsun.
+  P06  12.75- 13.62  kare  382- 409  w24-25  Beşinci saniye:
+  P07  13.62- 14.94  kare  409- 448  w26-28  Dolap kapıları açılıyor,
+  P08  15.20- 16.20  kare  456- 486  w29-30  bardaklar düşüyor.
+  P09  16.55- 17.48  kare  496- 524  w31-32  Onuncu saniye:
+  P10  17.48- 18.56  kare  524- 557  w33-34  Ayakta duramıyorsun.
+  P11  19.50- 20.52  kare  585- 616  w35-38  Bina sağa sola değil,
+  P12  20.78- 22.36  kare  623- 671  w39-44  sanki dört bir yana birden çekiliyor.
+  P13  25.26- 26.20  kare  758- 786  w45-46  Yirminci saniye:
+  P14  26.20- 27.26  kare  786- 818  w47-48  Elektrik gidiyor.
+  P15  27.67- 28.18  kare  830- 845  w49-49  Karanlık.
+  P16  28.53- 31.84  kare  856- 955  w50-59  Bu 45 saniyede yer altında ne olduğunu birazdan anlatacağım.
+  P17  32.20- 34.30  kare  966-1029  w60-65  Şimdilik bilmen gereken tek şey şu:
+  P18  34.89- 37.14  kare 1047-1114  w66-70  Sarsıntı Ankara'dan İzmir'e kadar hissedildi.
+toplam kare (30 fps): 1153

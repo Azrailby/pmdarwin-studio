@@ -258,7 +258,7 @@ const big45 = (p) => (g, w, h) => {
 // Geçiş: bölüm başında ve sonunda 0,4 sn siyahtan/siyaha yumuşak geçiş (birleştirme için).
 let SHOTS = null, END = 900, SW = [], SHOT_F = {}, SENT = [];
 async function loadPhrases(E) {
-  if (E.CAST && E.CAST.FACES) E.CAST.FACES.blank = { eye: "none", brow: [0, 0], mouth: "none" }; // silüet: yüz detayı yok
+  if (E.CAST && E.CAST.FACES) E.CAST.FACES.blank = { eye: "none", brow: null, mouth: "none" }; // silüet: yüz detayı yok
   let ph = [];
   try { const r = await fetch("../work/phrases.json?v=" + Date.now()); if (r.ok) ph = await r.json(); } catch (e) {}
   // virgül/iki nokta ile bölünmüş parçaları cümleye birleştir

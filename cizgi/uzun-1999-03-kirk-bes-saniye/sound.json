@@ -1,0 +1,123 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 38.43,
+ "music": {
+  "style": "mystery",
+  "start": 28.6,
+  "stop": 38.43,
+  "sting": false,
+  "level_db": -20.0
+ },
+ "sfx": [
+  {
+   "t": 0.1,
+   "kind": "tick",
+   "gain_db": -12
+  },
+  {
+   "t": 1.1,
+   "kind": "tick",
+   "gain_db": -12
+  },
+  {
+   "t": 1.85,
+   "kind": "rumble",
+   "gain_db": -12
+  },
+  {
+   "t": 3.9,
+   "kind": "rumble",
+   "gain_db": -9
+  },
+  {
+   "t": 5.4,
+   "kind": "rumble",
+   "gain_db": -7
+  },
+  {
+   "t": 7.3,
+   "kind": "quake",
+   "gain_db": -8
+  },
+  {
+   "t": 9.6,
+   "kind": "quake",
+   "gain_db": -7
+  },
+  {
+   "t": 11.9,
+   "kind": "quake",
+   "gain_db": -6
+  },
+  {
+   "t": 13.7,
+   "kind": "door",
+   "gain_db": -8
+  },
+  {
+   "t": 14.0,
+   "kind": "door",
+   "gain_db": -9
+  },
+  {
+   "t": 14.2,
+   "kind": "quake",
+   "gain_db": -4
+  },
+  {
+   "t": 15.25,
+   "kind": "glass",
+   "gain_db": -6
+  },
+  {
+   "t": 15.6,
+   "kind": "glass",
+   "gain_db": -7
+  },
+  {
+   "t": 15.7,
+   "kind": "crash",
+   "gain_db": -9
+  },
+  {
+   "t": 16.5,
+   "kind": "quake",
+   "gain_db": -3
+  },
+  {
+   "t": 18.8,
+   "kind": "quake",
+   "gain_db": -2
+  },
+  {
+   "t": 21.1,
+   "kind": "quake",
+   "gain_db": -2
+  },
+  {
+   "t": 23.4,
+   "kind": "quake",
+   "gain_db": -3
+  },
+  {
+   "t": 25.4,
+   "kind": "quake",
+   "gain_db": -4
+  },
+  {
+   "t": 26.4,
+   "kind": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 27.0,
+   "kind": "rumble",
+   "gain_db": -8
+  },
+  {
+   "t": 28.6,
+   "kind": "whoosh",
+   "gain_db": -18
+  }
+ ]
+}

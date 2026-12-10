@@ -382,8 +382,8 @@ export function drawChar(g, spec, st = {}) {
   const uu = headA / 50, look = st.look ?? F.look ?? 0, ey = hc + 6 * uu, ex = 17 * uu, mx = cx + look * 5 * uu, my = hc + 30 * uu;
   drawEye(p, F.eye, cx - ex, ey, uu, -1, look, st.blink || 0);
   drawEye(p, F.eye, cx + ex, ey, uu, 1, look, st.blink || 0);
-  const [bi, bo] = F.brow;
-  for (const side of [-1, 1]) taper(p, [cx + side * (ex - 7 * uu) + look * 3 * uu, ey - 13 * uu + bi * uu * 0.6], [cx + side * (ex + 8 * uu) + look * 3 * uu, ey - 14 * uu + bo * uu * 0.6], 4 * uu, 2.6 * uu);
+  const [bi, bo] = F.brow || [0, 0];
+  if (F.brow) for (const side of [-1, 1]) taper(p, [cx + side * (ex - 7 * uu) + look * 3 * uu, ey - 13 * uu + bi * uu * 0.6], [cx + side * (ex + 8 * uu) + look * 3 * uu, ey - 14 * uu + bo * uu * 0.6], 4 * uu, 2.6 * uu);
   if (spec.glasses) { for (const side of [-1, 1]) p.ell(cx + side * ex + look * 3 * uu, ey, 11 * uu, 10 * uu, null, 2.4 * uu); p.stroke([[cx - ex + 11 * uu, ey], [cx + ex - 11 * uu, ey]], 2.4 * uu); }
   if (spec.moustache) {
     const mc = spec.moustache;

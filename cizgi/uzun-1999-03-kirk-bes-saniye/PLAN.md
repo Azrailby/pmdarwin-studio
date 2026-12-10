@@ -11,3 +11,16 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Önizlemedeki sarsıntı sahnesi (sayaç 1-5-10-20) özenli hâliyle. Müzik yok, yalnız derin uğultu. Son iki cümlede Türkiye haritası: Gölcük'ten halkalar yayılır, Ankara ve İzmir işaretlenir. Ekran yazısı (küçük): 'Kandilli: 7,4 · USGS: 7,6 · Süre: ~45 sn'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-03-kirk-bes-saniye.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Saat üçü iki geçiyor. | Saat yakın plan, '03:02' |
+| Önce bir uğultu. Uzaktan gelen bir tren sesi gibi. | Komodinde su bardağı titrer; ikinci açı, hafif kamera titremesi |
+| Sonra yatak yerinden oynuyor. | Yatak ve oda sallanır |
+| Birinci saniye: Uyanıyorsun… | Sayaç '1 SN'; yatakta doğrulan silüet (yüz yok) |
+| Beşinci saniye: Dolap kapıları açılıyor, bardaklar düşüyor. | Sayaç '5 SN'; dolap kapakları açılır, bardaklar düşer |
+| Onuncu saniye: Ayakta duramıyorsun. | Sayaç '10 SN'; silüet duvara tutunur |
+| Bina sağa sola değil, sanki dört bir yana birden çekiliyor. | Geniş plan, dört yöne oklar, güçlü sarsıntı |
+| Yirminci saniye: Elektrik gidiyor. Karanlık. | Sayaç '20 SN'; lamba titreyip söner, ekran kararır |
+| Bu 45 saniyede… / Sarsıntı Ankara'dan İzmir'e kadar hissedildi. | Türkiye haritası: Gölcük'ten halkalar, Ankara ve İzmir işaretlenir; küçük not 'Kandilli: 7,4 · USGS: 7,6 · Süre: ~45 sn' |
