@@ -1,0 +1,23 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 24.17,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 24.0,
+  "sting": false,
+  "level_db": -26.0
+ },
+ "sfx": [
+  {
+   "t": 7.66,
+   "kind": "whoosh",
+   "gain_db": -22
+  },
+  {
+   "t": 10.32,
+   "kind": "rumble",
+   "gain_db": -20
+  }
+ ]
+}

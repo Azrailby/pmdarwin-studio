@@ -11,3 +11,15 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Siyah ekran, beyaz sade yazı, müzik çok alçak. Anma cümlesinden sonra 2 sn sessizlik (tek mum ışığı simgesi olabilir). Sonra Türkiye haritası: güneydoğuda Doğu Anadolu Fayı çizgisi yanar, '6 ŞUBAT 2023 · 04:17'. Son kare: 'Sen o gece neredeydin?' ve kararma. CTA rozeti yok.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-10-anma.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| 17 Ağustos 1999'da hayatını kaybeden herkesi saygıyla anıyoruz. | Siyah zemin, tek mum; '17 AĞUSTOS 1999 · HAYATINI KAYBEDEN HERKESİ SAYGIYLA ANIYORUZ' |
+| 1999'dan 24 yıl sonra, | Mum yakın plan, yavaş yaklaşma |
+| başka bir fay üzerinde, başka bir gece. | Türkiye haritası: 1999 noktası soluk; güneydoğuda Doğu Anadolu Fayı çizgisi yanar |
+| Altı şubat iki bin yirmi üç, saat dört on yedi. | '6 ŞUBAT 2023 · 04:17' |
+| O gecenin hikayesini bir sonraki videoda anlatacağım. | Fay yakın plan, 'BİR SONRAKİ VİDEODA' |
+| Sen o gece neredeydin? Yorumlara yazabilirsin. | Siyah ekran, beyaz yazı (altyazı tekrar edilmez), kararma |
+
+Not: Anma cümlesinden sonraki 2 sn sessizlik seste yok (0,4 sn); ses dosyasına dokunulmadığı için olduğu gibi bırakıldı.

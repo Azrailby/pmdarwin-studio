@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.31 sn · 52 kelime · 9 parça · Whisper eşleşen 52/52
+  P00   0.04-  4.88  kare    1- 146  w0-12  17 Ağustos 1999'da hayatını kaybeden herkesi saygıyla anıyoruz.
+  P01   5.26-  7.54  kare  158- 226  w13-21  1999'dan 24 yıl sonra,
+  P02   7.86-  9.02  kare  236- 271  w22-25  başka bir fay üzerinde,
+  P03   9.32-  9.92  kare  280- 298  w26-28  başka bir gece.
+  P04  10.32- 11.98  kare  310- 359  w29-34  Altı şubat iki bin yirmi üç,
+  P05  12.33- 13.40  kare  370- 402  w35-38  saat dört on yedi.
+  P06  15.69- 18.88  kare  471- 566  w39-45  O gecenin hikayesini bir sonraki videoda anlatacağım.
+  P07  19.29- 20.34  kare  579- 610  w46-49  Sen o gece neredeydin?
+  P08  20.68- 21.96  kare  620- 659  w50-51  Yorumlara yazabilirsin.
+toplam kare (30 fps): 700
