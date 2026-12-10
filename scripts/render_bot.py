@@ -116,6 +116,7 @@ def one_pass():
         made = [f for f in os.listdir(os.path.join(proj, "out")) if f.endswith(".mp4")]
         made.sort(key=lambda f: os.path.getmtime(os.path.join(proj, "out", f)))
         shutil.copy2(os.path.join(proj, "out", made[-1]), out_mp4)
+        shrink_if_big(out_mp4, name)
         qa = os.path.join(proj, "out", "qa_sheet.jpg")
         if os.path.isfile(qa):
             shutil.copy2(qa, os.path.join(ROOT, "teslim", f"{name}_qa.jpg"))
@@ -244,6 +245,26 @@ def maybe_start_claude():
     json.dump({"pid": pr.pid, "t": time.time(), "jobs": jobs}, open(LOCK, "w", encoding="utf-8"))
     log(f"claude: başlatıldı (pid {pr.pid}) işler: {', '.join(jobs)}")
     push("claude başlatıldı", ["teslim/bot.log", "teslim/claude.log"])
+
+
+MAX_MB = 95  # GitHub 100 MB'tan büyük dosyayı reddeder; reddedilen commit sonraki tüm push'ları da kilitler
+
+
+def shrink_if_big(path, name):
+    """teslim/ videosu MAX_MB'ı aşarsa CRF'yi artırarak yeniden sıkıştır (görüntü/ses süresi aynı kalır)."""
+    mb = os.path.getsize(path) / 1048576
+    if mb <= MAX_MB:
+        return
+    import imageio_ffmpeg
+    ff = shutil.which("ffmpeg") or imageio_ffmpeg.get_ffmpeg_exe()
+    tmp = path + ".tmp.mp4"
+    for crf in (23, 26, 29):
+        subprocess.run([ff, "-v", "error", "-y", "-i", path, "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
+                        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", tmp], check=True, **NOWIN)
+        if os.path.getsize(tmp) / 1048576 <= MAX_MB:
+            break
+    os.replace(tmp, path)
+    log(f"{name}: {mb:.0f} MB -> {os.path.getsize(path) / 1048576:.0f} MB sıkıştırıldı (crf {crf})")
 
 
 def push(msg, files):
