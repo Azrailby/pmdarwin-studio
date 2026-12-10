@@ -11,3 +11,16 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Öğretici, adım adım: karakter ÇÖK · KAPAN · TUTUN pozlarını yapar (büyük etiketler). Merdiven/balkon/asansör üzerinde kırmızı X. 'Deprem gelmeden önce' kartı, ardından 4 madde ikonlarla: bina belgesi, duvara vidalanan dolap, deprem çantası, harita üstünde buluşma noktası. Köşede küçük 'Kaynak: AFAD'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-09-ne-yapmali.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| O gece sen olsaydın ne yapmalıydın? | Odada ayakta silüet (yüz yok), 'O GECE SEN OLSAYDIN?' |
+| Deprem anında AFAD'ın önerdiği hareket: Çök, kapan, tutun. | Silüet yakın plan; ÇÖK · KAPAN · TUTUN etiketleri sözle birlikte; köşede 'Kaynak: AFAD' |
+| Sağlam bir eşyanın yanında dizlerinin üstüne çök, | Masanın yanında diz çöken silüet, 'ÇÖK' |
+| başını ve enseni koru, | Kollar başın üstünde, 'KAPAN' |
+| düşmemek için sabit bir yere tutun. | Masa ayağına tutunan silüet, 'TUTUN' |
+| Sarsıntı sürerken merdivenlere ve balkona koşma. | Merdiven + kırmızı X 'MERDİVENE KOŞMA'; balkon kapısı + X 'BALKONA KOŞMA' |
+| Asansöre binme. | Asansör kapısı + X 'ASANSÖRE BİNME' |
+| Ve en önemlisi, deprem gelmeden önce: | Kart 'EN ÖNEMLİSİ · DEPREM GELMEDEN ÖNCE' |
+| Oturduğun binanın zeminini… / Dolapları… / Deprem çantası… / Buluşma noktası… | 4 ikonlu kart sırayla: BİNANI TANI, DOLAPLARI SABİTLE, DEPREM ÇANTASI, BULUŞMA NOKTASI |

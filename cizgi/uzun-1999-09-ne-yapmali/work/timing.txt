@@ -1,0 +1,18 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 33.17 sn · 63 kelime · 16 parça · Whisper eşleşen 61/63
+  P00   0.04-  1.96  kare    1-  59  w0-5  O gece sen olsaydın ne yapmalıydın?
+  P01   2.30-  4.68  kare   69- 140  w6-10  Deprem anında AFAD'ın önerdiği hareket:
+  P02   4.84-  5.04  kare  145- 151  w11-11  Çök,
+  P03   5.21-  5.48  kare  156- 164  w12-12  kapan,
+  P04   5.67-  5.90  kare  170- 177  w13-13  tutun.
+  P05   6.23-  9.74  kare  187- 292  w14-20  Sağlam bir eşyanın yanında dizlerinin üstüne çök,
+  P06  10.14- 11.34  kare  304- 340  w21-24  başını ve enseni koru,
+  P07  11.73- 13.62  kare  352- 409  w25-30  düşmemek için sabit bir yere tutun.
+  P08  13.99- 16.70  kare  420- 501  w31-36  Sarsıntı sürerken merdivenlere ve balkona koşma.
+  P09  17.17- 17.86  kare  515- 536  w37-38  Asansöre binme.
+  P10  18.21- 19.04  kare  546- 571  w39-41  Ve en önemlisi,
+  P11  19.04- 20.32  kare  571- 610  w42-44  deprem gelmeden önce:
+  P12  20.32- 23.22  kare  610- 697  w45-51  Oturduğun binanın zeminini ve yapım yılını öğren.
+  P13  23.60- 24.96  kare  708- 749  w52-54  Dolapları duvara sabitle.
+  P14  25.30- 27.00  kare  759- 810  w55-58  Bir deprem çantası hazırla.
+  P15  30.97- 33.17  kare  929- 995  w59-62  Ailenle buluşma noktası belirle.
+toplam kare (30 fps): 1026
