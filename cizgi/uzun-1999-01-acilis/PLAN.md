@@ -11,3 +11,16 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Önizlemedeki açılışın aynısı ama daha özenli. Saat 03:01, '17 AĞUSTOS 1999 · GÖLCÜK'. 'Kırk beş saniye sürecek' sonrası 0,5 sn sessizlik ve siyah ekranda büyük başlık '45 SANİYE' (videonun başlık kartı, 2 sn kalsın).
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-01-acilis.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Saat üçe geliyor. | Karanlık oda, duvar saati yakın plan, '17 AĞUSTOS 1999 · GÖLCÜK' + '03:01' |
+| (sessizlik) Pencere açık, hava sıcak. | Açık pencere, dalgalanan perdeler, masada takvim |
+| (sessizlik) | Pencereden gece körfezi, tersane vinçleri, uzak ışıklar |
+| Yan odada kardeşin uyuyor. | Aralık kapıdan yan oda, yatakta silüet (yüz yok) |
+| Yarın salı. | Takvim yakın plan '17 SALI' |
+| Her şey sıradan. | Sakin oda genel plan, uyuyan silüet |
+| Bir dakika sonra… | Saat yakın plan, saniye ibresi ilerler |
+| …17.500 insan hayatını kaybedecek. | Marmara haritası, şehir ışıkları söner, '≈ 17.500' |
+| Ve bu, sadece 45 saniye sürecek. | Komodinde durgun su bardağı → 0,5 sn siyah → '45 SANİYE' başlık kartı (2 sn) |

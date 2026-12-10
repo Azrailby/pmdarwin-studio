@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.81 sn · 37 kelime · 9 parça · Whisper eşleşen 36/37
+  P00   0.14-  1.10  kare    4-  33  w0-2  Saat üçe geliyor.
+  P01   5.42-  6.12  kare  163- 184  w3-4  Pencere açık,
+  P02   6.39-  6.98  kare  192- 209  w5-6  hava sıcak.
+  P03  10.80- 12.24  kare  324- 367  w7-10  Yan odada kardeşin uyuyor.
+  P04  12.62- 13.38  kare  379- 401  w11-12  Yarın salı.
+  P05  13.73- 14.46  kare  412- 434  w13-15  Her şey sıradan.
+  P06  16.20- 21.86  kare  486- 656  w16-29  Bir dakika sonra Marmara Bölgesi'nde yaklaşık 17.500 insan hayatını kaybedecek.
+  P07  22.15- 22.52  kare  664- 676  w30-31  Ve bu,
+  P08  22.83- 24.52  kare  685- 736  w32-36  sadece 45 saniye sürecek.
+toplam kare (30 fps): 775

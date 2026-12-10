@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Saat üçe geliyor.",
+  "s": 0.14,
+  "e": 1.1,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Pencere açık,",
+  "s": 5.42,
+  "e": 6.12,
+  "w0": 3,
+  "w1": 4
+ },
+ {
+  "text": "hava sıcak.",
+  "s": 6.39,
+  "e": 6.98,
+  "w0": 5,
+  "w1": 6
+ },
+ {
+  "text": "Yan odada kardeşin uyuyor.",
+  "s": 10.8,
+  "e": 12.24,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Yarın salı.",
+  "s": 12.62,
+  "e": 13.38,
+  "w0": 11,
+  "w1": 12
+ },
+ {
+  "text": "Her şey sıradan.",
+  "s": 13.73,
+  "e": 14.46,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Bir dakika sonra Marmara Bölgesi'nde yaklaşık 17.500 insan hayatını kaybedecek.",
+  "s": 16.2,
+  "e": 21.86,
+  "w0": 16,
+  "w1": 29
+ },
+ {
+  "text": "Ve bu,",
+  "s": 22.15,
+  "e": 22.52,
+  "w0": 30,
+  "w1": 31
+ },
+ {
+  "text": "sadece 45 saniye sürecek.",
+  "s": 22.83,
+  "e": 24.52,
+  "w0": 32,
+  "w1": 36
+ }
+]

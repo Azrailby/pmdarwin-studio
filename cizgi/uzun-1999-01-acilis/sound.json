@@ -1,0 +1,48 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 27.53,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 24.52,
+  "sting": false,
+  "level_db": -20.0
+ },
+ "sfx": [
+  {
+   "t": 0.5,
+   "kind": "tick",
+   "gain_db": -14
+  },
+  {
+   "t": 1.5,
+   "kind": "tick",
+   "gain_db": -14
+  },
+  {
+   "t": 2.5,
+   "kind": "tick",
+   "gain_db": -15
+  },
+  {
+   "t": 16.25,
+   "kind": "tick",
+   "gain_db": -14
+  },
+  {
+   "t": 17.25,
+   "kind": "tick",
+   "gain_db": -15
+  },
+  {
+   "t": 18.66,
+   "kind": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t": 25.05,
+   "kind": "thud",
+   "gain_db": -10
+  }
+ ]
+}
