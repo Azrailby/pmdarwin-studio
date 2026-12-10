@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Sabah olduğunda şehir tanınmaz haldeydi.",
+  "s": 0.07,
+  "e": 2.42,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "İzmit'teki Tüpraş rafinerisinde çıkan yangın günlerce sürdü.",
+  "s": 2.78,
+  "e": 6.28,
+  "w0": 5,
+  "w1": 11
+ },
+ {
+  "text": "Gölcük'te,",
+  "s": 6.62,
+  "e": 7.2,
+  "w0": 12,
+  "w1": 12
+ },
+ {
+  "text": "Değirmendere'de,",
+  "s": 7.71,
+  "e": 8.66,
+  "w0": 13,
+  "w1": 13
+ },
+ {
+  "text": "Karamürsel'de sahile yakın bazı yerler denizin altında kalmıştı.",
+  "s": 8.84,
+  "e": 12.32,
+  "w0": 14,
+  "w1": 21
+ },
+ {
+  "text": "Haberleşme çöktü.",
+  "s": 12.71,
+  "e": 13.7,
+  "w0": 22,
+  "w1": 23
+ },
+ {
+  "text": "İlk saatlerde enkazı kazıyan insanların çoğu kurtarma ekibi değil,",
+  "s": 14.05,
+  "e": 18.0,
+  "w0": 24,
+  "w1": 32
+ },
+ {
+  "text": "komşulardı.",
+  "s": 18.19,
+  "e": 18.8,
+  "w0": 33,
+  "w1": 33
+ },
+ {
+  "text": "Resmi rakamlara göre 17.480 kişi hayatını kaybetti,",
+  "s": 19.19,
+  "e": 23.18,
+  "w0": 34,
+  "w1": 45
+ },
+ {
+  "text": "43.953 kişi yaralandı.",
+  "s": 23.66,
+  "e": 25.86,
+  "w0": 46,
+  "w1": 54
+ },
+ {
+  "text": "2010'da yapılan Meclis araştırması kayıp sayısını 18.373 olarak güncelledi.",
+  "s": 30.15,
+  "e": 35.92,
+  "w0": 55,
+  "w1": 71
+ },
+ {
+  "text": "285 binden fazla konut hasar gördü,",
+  "s": 37.08,
+  "e": 39.9,
+  "w0": 72,
+  "w1": 80
+ },
+ {
+  "text": "yüz binlerce kişi evsiz kaldı.",
+  "s": 40.37,
+  "e": 42.08,
+  "w0": 81,
+  "w1": 85
+ }
+]

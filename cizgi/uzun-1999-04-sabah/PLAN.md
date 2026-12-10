@@ -11,3 +11,16 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Şafak, toz bulutu, uzaktan siluetler; YÜZ YOK, enkaz ayrıntısı yok. Rafineri uzaktan: ufukta turuncu ışık ve duman (alev yakın plan yok). Sahil çizgisi suyun altında kalmış iskele. El fenerli siluetler (komşular). Rakamlar siyah zeminde tek tek, sessizce belirir; altında küçük 'Kaynak: resmi veriler / TBMM 2010'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-04-sabah.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Sabah olduğunda şehir tanınmaz haldeydi. | Şafak, toz bulutu içinde uzak bina silüetleri; '17 AĞUSTOS 1999 · SABAH' |
+| İzmit'teki Tüpraş rafinerisinde çıkan yangın günlerce sürdü. | Uzaktan rafineri, ufukta turuncu ışık ve duman → gece, '2. GÜN' |
+| Gölcük'te, Değirmendere'de, Karamürsel'de… denizin altında kalmıştı. | Sahil, suya gömülmüş iskele ve fenerler, 'ESKİ KIYI ÇİZGİSİ' kesik çizgi |
+| Haberleşme çöktü. | Eğik direkler, kopuk teller, sönük sinyal simgesi |
+| İlk saatlerde… komşulardı. | El fenerli komşu silüetleri (yüz yok), uzak ve yakın plan |
+| Resmi rakamlara göre 17.480… 43.953… | Siyah zemin, rakamlar tek tek, 'Kaynak: resmi veriler' |
+| 2010'da yapılan Meclis araştırması… 18.373 | '2010 · TBMM ARAŞTIRMASI', 17.480 → 18.373 sayaç, 'Kaynak: TBMM 2010' |
+| 285 binden fazla konut hasar gördü, | Ev simgeleri ızgarası, '285.000+' |
+| yüz binlerce kişi evsiz kaldı. | Alacakaranlıkta çadır kenti, 'YÜZ BİNLERCE KİŞİ EVSİZ' |
