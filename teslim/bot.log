@@ -874,3 +874,5 @@ HATA: ses dosyas� yok: .\work/voice.wav
                ^^^^^^^^^^^^^^^^^^^^^
   File "<frozen os>", line 859, in fsdecode
 TypeError: expected str, bytes or os.PathLike object, not NoneType
+2026-12-11 00:55:40  1213c-yilanbaligi: başladı
+2026-12-11 00:57:53  1213c-yilanbaligi: bitti (134 sn) |   QA sayfas�: out/qa_sheet.jpg
