@@ -1,7 +1,0 @@
-C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/render.py . frames --resume başarısız:
-  File "C:\Users\baris\OneDrive\Masa�st�\pmdarwin-studio\cizgi\1206a-ayi\tools\render.py", line 79, in <module>
-    main()
-  File "C:\Users\baris\OneDrive\Masa�st�\pmdarwin-studio\cizgi\1206a-ayi\tools\render.py", line 70, in main
-    with open(os.path.join(out, f"f{f:05d}.jpg"), "wb") as fh: fh.write(base64.b64decode(url.split(",", 1)[1]))
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\baris\\OneDrive\\Masa�st�\\pmdarwin-studio\\cizgi\\1206a-ayi\\frames\\f00000.jpg'
