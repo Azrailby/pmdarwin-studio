@@ -866,3 +866,11 @@ HATA: ses dosyas� yok: .\work/voice.wav
 2026-12-11 00:54:47  1213a-bogulma: başladı
 2026-12-11 00:54:48  1213a-bogulma: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
 HATA: ses dosyas� yok: .\work/voice.wav
+2026-12-11 00:54:56  1213b-parmak: başladı
+2026-12-11 00:55:33  1213b-parmak: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/finish.py . Burusan Parmaklar başarısız:
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\baris\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 608, in list2cmdline
+    for arg in map(os.fsdecode, seq):
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 859, in fsdecode
+TypeError: expected str, bytes or os.PathLike object, not NoneType
