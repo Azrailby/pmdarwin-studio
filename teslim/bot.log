@@ -813,3 +813,6 @@ HATA: ses dosyas� yok: .\work/voice.wav
 2026-12-11 00:47:16  1208a-bataklik: başladı
 2026-12-11 00:47:17  1208a-bataklik: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
 HATA: ses dosyas� yok: .\work/voice.wav
+2026-12-11 00:47:24  1208b-aci: başladı
+2026-12-11 00:47:26  1208b-aci: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
+HATA: ses dosyas� yok: .\work/voice.wav
