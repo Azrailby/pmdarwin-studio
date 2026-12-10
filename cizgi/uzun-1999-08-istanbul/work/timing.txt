@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.04 sn · 50 kelime · 9 parça · Whisper eşleşen 48/50
+  P00   0.05-  4.24  kare    2- 127  w0-11  1999'dan hemen sonra bilim insanları bir uyarıda bulundu:
+  P01   4.68-  5.56  kare  140- 167  w12-13  Gölcük depremi,
+  P02   5.81-  9.22  kare  174- 277  w14-20  fayın batıdaki kırılmamış parçasının üzerindeki yükü artırdı.
+  P03   9.91- 13.50  kare  297- 405  w21-29  O parça Marmara Denizi'nin altında ve İstanbul'a çok yakın.
+  P04  13.87- 15.06  kare  416- 452  w30-32  Kimse depremin gününü,
+  P05  15.47- 16.32  kare  464- 490  w33-34  saatini bilemez.
+  P06  16.68- 19.00  kare  500- 570  w35-40  Ama bilim insanları aynı şeyi söylüyor:
+  P07  19.42- 20.36  kare  583- 611  w41-44  Soru olacak mı değil,
+  P08  20.58- 21.76  kare  617- 653  w45-49  o gün binalar hazır mı.
+toplam kare (30 fps): 692

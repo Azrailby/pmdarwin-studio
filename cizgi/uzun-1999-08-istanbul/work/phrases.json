@@ -1,0 +1,65 @@
+[
+ {
+  "text": "1999'dan hemen sonra bilim insanları bir uyarıda bulundu:",
+  "s": 0.05,
+  "e": 4.24,
+  "w0": 0,
+  "w1": 11
+ },
+ {
+  "text": "Gölcük depremi,",
+  "s": 4.68,
+  "e": 5.56,
+  "w0": 12,
+  "w1": 13
+ },
+ {
+  "text": "fayın batıdaki kırılmamış parçasının üzerindeki yükü artırdı.",
+  "s": 5.81,
+  "e": 9.22,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "O parça Marmara Denizi'nin altında ve İstanbul'a çok yakın.",
+  "s": 9.91,
+  "e": 13.5,
+  "w0": 21,
+  "w1": 29
+ },
+ {
+  "text": "Kimse depremin gününü,",
+  "s": 13.87,
+  "e": 15.06,
+  "w0": 30,
+  "w1": 32
+ },
+ {
+  "text": "saatini bilemez.",
+  "s": 15.47,
+  "e": 16.32,
+  "w0": 33,
+  "w1": 34
+ },
+ {
+  "text": "Ama bilim insanları aynı şeyi söylüyor:",
+  "s": 16.68,
+  "e": 19.0,
+  "w0": 35,
+  "w1": 40
+ },
+ {
+  "text": "Soru olacak mı değil,",
+  "s": 19.42,
+  "e": 20.36,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "o gün binalar hazır mı.",
+  "s": 20.58,
+  "e": 21.76,
+  "w0": 45,
+  "w1": 49
+ }
+]
