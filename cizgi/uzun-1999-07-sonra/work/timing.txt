@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 39.82 sn · 71 kelime · 11 parça · Whisper eşleşen 69/71
+  P00   0.04-  1.40  kare    1-  42  w0-4  1999,
+  P01   1.62-  3.96  kare   49- 119  w5-9  Türkiye'de deprem hakkındaki düşünceyi değiştirdi.
+  P02   8.17- 12.02  kare  245- 361  w10-18  Depremden yalnızca dört ay sonra Zorunlu Deprem Sigortası kuruldu.
+  P03  12.32- 16.86  kare  370- 506  w19-31  1999'da deprem sigortalı konut sayısı yaklaşık 500 bindi.
+  P04  19.23- 21.42  kare  577- 643  w32-38  2001'de Yapı Denetimi Kanunu çıktı.
+  P05  21.82- 22.70  kare  655- 681  w39-41  Artık bir bina,
+  P06  23.03- 26.46  kare  691- 794  w42-48  inşaatın her aşamasında bağımsız olarak kontrol edilecekti.
+  P07  26.73- 28.42  kare  802- 853  w49-52  Deprem yönetmelikleri de yenilendi.
+  P08  28.77- 29.50  kare  863- 885  w53-54  Ama kanun,
+  P09  29.50- 31.14  kare  885- 934  w55-58  ancak uygulandığı kadar korur.
+  P10  33.18- 39.48  kare  995-1184  w59-70  Bugün bile Türkiye'deki konutların yaklaşık %42'sinde zorunlu deprem sigortası yok.
+toplam kare (30 fps): 1225

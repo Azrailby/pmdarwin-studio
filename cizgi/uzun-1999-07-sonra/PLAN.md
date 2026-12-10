@@ -11,3 +11,17 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Sade simgeler: takvim yaprağı (Aralık 1999), sigorta poliçesi, kanun kitabı (2001), baretli mühendis binayı kontrol eder, şantiye. Son cümlede bir mahalle çizimi: evlerin yaklaşık yarısında yeşil tik, diğerlerinde boş/gri. Ekranda '%42 sigortasız'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-07-sonra.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| 1999, Türkiye'de deprem hakkındaki düşünceyi değiştirdi. | Masa genel plan: takvim, poliçe, kanun kitabı; '1999 SONRASI · NE DEĞİŞTİ?' |
+| (sessizlik) | Masadaki belgelerin üzerinden yavaş yan kayma |
+| Depremden yalnızca dört ay sonra… | Takvim yaprakları Eylül→Aralık 1999, '4 AY SONRA' |
+| Zorunlu Deprem Sigortası kuruldu. | Sigorta poliçesi yakın plan, 'ARALIK 1999' damgası |
+| 1999'da deprem sigortalı konut sayısı yaklaşık 500 bindi. | Masa üstü, '1999' '≈ 500.000 SİGORTALI KONUT' |
+| 2001'de Yapı Denetimi Kanunu çıktı. | Kanun kitabı yakın plan '2001' |
+| Artık bir bina… bağımsız olarak kontrol edilecekti. | Şantiye, baretli mühendis silüeti, kontrol listesi TEMEL/KOLONLAR/KATLAR işaretlenir |
+| Deprem yönetmelikleri de yenilendi. | 'DEPREM YÖNETMELİĞİ · YENİ' kitap, 'YENİLENDİ' |
+| Ama kanun, ancak uygulandığı kadar korur. | Kanun kitabı, kararan ışık, 'ANCAK UYGULANDIĞI KADAR' |
+| Bugün bile… %42'sinde zorunlu deprem sigortası yok. | Mahalle üstten: evlerde yeşil tik / gri boş, '%42 SİGORTASIZ', lejant |

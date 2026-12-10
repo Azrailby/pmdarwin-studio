@@ -1,0 +1,79 @@
+[
+ {
+  "text": "1999,",
+  "s": 0.04,
+  "e": 1.4,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Türkiye'de deprem hakkındaki düşünceyi değiştirdi.",
+  "s": 1.62,
+  "e": 3.96,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Depremden yalnızca dört ay sonra Zorunlu Deprem Sigortası kuruldu.",
+  "s": 8.17,
+  "e": 12.02,
+  "w0": 10,
+  "w1": 18
+ },
+ {
+  "text": "1999'da deprem sigortalı konut sayısı yaklaşık 500 bindi.",
+  "s": 12.32,
+  "e": 16.86,
+  "w0": 19,
+  "w1": 31
+ },
+ {
+  "text": "2001'de Yapı Denetimi Kanunu çıktı.",
+  "s": 19.23,
+  "e": 21.42,
+  "w0": 32,
+  "w1": 38
+ },
+ {
+  "text": "Artık bir bina,",
+  "s": 21.82,
+  "e": 22.7,
+  "w0": 39,
+  "w1": 41
+ },
+ {
+  "text": "inşaatın her aşamasında bağımsız olarak kontrol edilecekti.",
+  "s": 23.03,
+  "e": 26.46,
+  "w0": 42,
+  "w1": 48
+ },
+ {
+  "text": "Deprem yönetmelikleri de yenilendi.",
+  "s": 26.73,
+  "e": 28.42,
+  "w0": 49,
+  "w1": 52
+ },
+ {
+  "text": "Ama kanun,",
+  "s": 28.77,
+  "e": 29.5,
+  "w0": 53,
+  "w1": 54
+ },
+ {
+  "text": "ancak uygulandığı kadar korur.",
+  "s": 29.5,
+  "e": 31.14,
+  "w0": 55,
+  "w1": 58
+ },
+ {
+  "text": "Bugün bile Türkiye'deki konutların yaklaşık %42'sinde zorunlu deprem sigortası yok.",
+  "s": 33.18,
+  "e": 39.48,
+  "w0": 59,
+  "w1": 70
+ }
+]
