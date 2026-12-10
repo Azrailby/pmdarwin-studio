@@ -1,0 +1,7 @@
+C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/finish.py . Ay Yok Olsa başarısız:
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\baris\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 608, in list2cmdline
+    for arg in map(os.fsdecode, seq):
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 859, in fsdecode
+TypeError: expected str, bytes or os.PathLike object, not NoneType
