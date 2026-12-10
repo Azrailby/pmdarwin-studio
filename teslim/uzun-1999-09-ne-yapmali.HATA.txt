@@ -1,2 +1,0 @@
-C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
-HATA: ffmpeg ��zemedi:
