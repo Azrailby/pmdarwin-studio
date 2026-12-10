@@ -1,0 +1,18 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.68 sn · 52 kelime · 16 parça · Whisper eşleşen 51/52
+  P00   0.05-  2.28  kare    2-  68  w0-5  1999'un ağustosu.
+  P01   3.13-  5.40  kare   94- 162  w6-9  İzmit Körfezi'nin kıyısında Gölcük,
+  P02   5.58-  6.26  kare  167- 188  w10-10  Değirmendere,
+  P03   6.48-  7.06  kare  194- 212  w11-11  Karamürsel.
+  P04   7.39-  7.96  kare  222- 239  w12-12  Fabrikalar,
+  P05   8.43-  8.94  kare  253- 268  w13-13  tersane,
+  P06   9.42- 11.40  kare  283- 342  w14-17  yaz sıcağından bunalmış apartmanlar.
+  P07  11.91- 13.90  kare  357- 417  w18-21  Sen o apartmanlardan birindesin.
+  P08  14.29- 14.96  kare  429- 449  w22-23  Beş katlı,
+  P09  15.15- 16.28  kare  454- 488  w24-27  yirmi yıllık bir bina.
+  P10  16.72- 18.66  kare  502- 560  w28-32  Kimse onun nasıl yapıldığını sormamış.
+  P11  19.21- 20.72  kare  576- 622  w33-35  Sormak aklına gelmemiş.
+  P12  21.11- 22.22  kare  633- 667  w36-37  Ayaklarının altında,
+  P13  22.38- 23.58  kare  671- 707  w38-40  birkaç kilometre derinde,
+  P14  24.14- 26.20  kare  724- 786  w41-46  bir kaya kütlesi yıllardır gerilip duruyor.
+  P15  27.81- 29.36  kare  834- 881  w47-51  Bu gece o gerilim boşalacak.
+toplam kare (30 fps): 921

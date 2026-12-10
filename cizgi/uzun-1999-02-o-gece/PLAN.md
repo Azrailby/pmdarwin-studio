@@ -11,3 +11,17 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Gece çizimi: Kocaeli kıyısı, körfez, sönük ışıklar, tersane vinçleri, apartmanlar. Beş katlı binanın dış cephesi, pencerende ışık. Sonra kamera zeminin altına iner: kesit, kaya katmanları, gerilen iki blok (oklar, hafif titreşim).
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-02-o-gece.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| 1999'un ağustosu. | Gece havadan körfez kıyısı, apartmanlar, fabrika; 'AĞUSTOS 1999 · İZMİT KÖRFEZİ' |
+| İzmit Körfezi'nin kıyısında Gölcük, Değirmendere, Karamürsel. | Körfez haritası, ilçeler sözle birlikte belirir |
+| Fabrikalar, tersane, | Tersane vinçleri gece silüet |
+| yaz sıcağından bunalmış apartmanlar. | Alttan apartman sırası, yer yer yanan pencereler |
+| Sen o apartmanlardan birindesin. | Kamera senin ışıklı pencerene yaklaşır |
+| Beş katlı, yirmi yıllık bir bina. | Bina cephesi, kat numaraları 1–5, '5 KAT' '20 YILLIK' |
+| Kimse onun nasıl yapıldığını sormamış. Sormak aklına gelmemiş. | Alttan bina, soru işaretleri; pencerendeki ışık söner |
+| Ayaklarının altında, birkaç kilometre derinde, | Kesit dioraması: yüzeyden aşağı, derinlik cetveli |
+| bir kaya kütlesi yıllardır gerilip duruyor. | İki kaya bloğu, zıt oklar, 'GERİLİM' göstergesi |
+| Bu gece o gerilim boşalacak. | Üstten blok + fay çizgisi kızarır, hafif titreşim |
