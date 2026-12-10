@@ -801,3 +801,6 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\baris\\OneDr
 2026-12-11 00:46:41  1206c-dunyadursa: başladı
 2026-12-11 00:46:43  1206c-dunyadursa: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
 HATA: ses dosyas� yok: .\work/voice.wav
+2026-12-11 00:46:50  1207a-yilan: başladı
+2026-12-11 00:46:51  1207a-yilan: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/audio.py . başarısız:
+HATA: ses dosyas� yok: .\work/voice.wav
