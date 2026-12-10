@@ -234,6 +234,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-1999-06-fay: hazır (10.12 19:28)
 - uzun-1999-07-sonra: hazır (10.12 19:30)
 - uzun-1999-09-ne-yapmali: hazır (10.12 19:33)
+- uzun-1999-10-anma: hazır (10.12 19:34)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
