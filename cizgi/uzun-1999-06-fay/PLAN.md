@@ -11,3 +11,18 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Animasyon ağırlıklı, en bilimsel bölüm: Türkiye haritası, kuzeyde kırmızı fay çizgisi (Karlıova→Saros). Fayın iki bloğu yan yana kayar; sürtünme, yay gibi gerilme, bir anda boşalma. Yıllar sırayla yanar: 1939 Erzincan … 1967 … 1999; batıya ilerleyen ok. 1999 parçası ~145 km. Son: çizginin batı ucu Marmara'nın altında durur, büyük soru işareti, üstünde İstanbul ışıkları.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-1999-06-fay.mp4 (yatay). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Türkiye'nin kuzeyinde… 1.200 kilometrelik bir kırık var: | Türkiye haritası, Karlıova→Saros kırmızı çizgi çizilir, '≈ 1.200 KM' |
+| Kuzey Anadolu Fayı. | Yakınlaşma, 'KUZEY ANADOLU FAYI' etiketi |
+| Bu fayın iki yakası birbirinin yanından kayarak ilerlemek istiyor. | Blok dioraması üstten, zıt oklar, 'İKİ YAKA · ZIT YÖNLER' |
+| Ama sürtünme onları tutuyor. | Alçak açı, 'SÜRTÜNME TUTUYOR' |
+| Gerilim yıllarca birikiyor, sonra bir anda boşalıyor. | Yollar yay gibi bükülür, 'GERİLİM BİRİKİR' → anlık kayma, 'BİR ANDA BOŞALIR' |
+| İşte deprem bu. | Kopmuş/kaymış yollar, sarsıntı, 'DEPREM' |
+| Asıl şaşırtıcı olan şu: | Harita, 'ASIL ŞAŞIRTICI OLAN' |
+| 1939'da Erzincan'da… adım adım ilerledi. | Yıllar sırayla yanar 1939→1942→1943→1944→1957→1967, 'DOĞUDAN BATIYA' oku |
+| 1999 depremi bu dizinin yedinci halkasıydı. | 1999 parçası yanar, sayaç 7 |
+| O gece fay, Gölcük çevresinde yaklaşık 145 kilometre… | Marmara yakın plan, sarı yırtılma çizgisi, '≈ 145 KM' |
+| Peki dizi nerede durdu? / Marmara Denizi'nin hemen altında, İstanbul'un… güneyinde. | Batı ucu Marmara'da kesik çizgi, büyük soru işareti, üstte İstanbul ışıkları |

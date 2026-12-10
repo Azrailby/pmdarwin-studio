@@ -1,0 +1,19 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 46.37 sn · 102 kelime · 17 parça · Whisper eşleşen 85/102
+  P00   0.04-  1.22  kare    1-  37  w0-1  Türkiye'nin kuzeyinde,
+  P01   1.22-  6.80  kare   37- 204  w2-14  Karlıova'dan Saros Körfezi'ne kadar uzanan yaklaşık 1.200 kilometrelik bir kırık var:
+  P02   6.80-  8.14  kare  204- 244  w15-17  Kuzey Anadolu Fayı.
+  P03   9.23- 12.48  kare  277- 374  w18-26  Bu fayın iki yakası birbirinin yanından kayarak ilerlemek istiyor.
+  P04  12.78- 14.32  kare  383- 430  w27-30  Ama sürtünme onları tutuyor.
+  P05  14.73- 16.26  kare  442- 488  w31-33  Gerilim yıllarca birikiyor,
+  P06  16.58- 17.74  kare  497- 532  w34-37  sonra bir anda boşalıyor.
+  P07  18.28- 19.06  kare  548- 572  w38-40  İşte deprem bu.
+  P08  19.46- 20.86  kare  584- 626  w41-44  Asıl şaşırtıcı olan şu:
+  P09  21.34- 24.62  kare  640- 739  w45-53  1939'da Erzincan'da başlayan büyük depremler,
+  P10  25.01- 28.88  kare  750- 866  w54-64  60 yıl boyunca fayın üzerinde doğudan batıya doğru adım adım ilerledi.
+  P11  29.62- 33.22  kare  889- 997  w65-74  1999 depremi bu dizinin yedinci halkasıydı.
+  P12  33.95- 34.70  kare 1019-1041  w75-77  O gece fay,
+  P13  35.16- 39.38  kare 1055-1181  w78-88  Gölcük çevresinde yaklaşık 145 kilometre boyunca yüzeye kadar yırtıldı.
+  P14  39.77- 41.00  kare 1193-1230  w89-92  Peki dizi nerede durdu?
+  P15  41.42- 43.32  kare 1243-1300  w93-96  Marmara Denizi'nin hemen altında,
+  P16  43.32- 46.04  kare 1300-1381  w97-101  İstanbul'un birkaç on kilometre güneyinde.
+toplam kare (30 fps): 1422

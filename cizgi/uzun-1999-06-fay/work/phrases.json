@@ -1,0 +1,121 @@
+[
+ {
+  "text": "Türkiye'nin kuzeyinde,",
+  "s": 0.04,
+  "e": 1.22,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "Karlıova'dan Saros Körfezi'ne kadar uzanan yaklaşık 1.200 kilometrelik bir kırık var:",
+  "s": 1.22,
+  "e": 6.8,
+  "w0": 2,
+  "w1": 14
+ },
+ {
+  "text": "Kuzey Anadolu Fayı.",
+  "s": 6.8,
+  "e": 8.14,
+  "w0": 15,
+  "w1": 17
+ },
+ {
+  "text": "Bu fayın iki yakası birbirinin yanından kayarak ilerlemek istiyor.",
+  "s": 9.23,
+  "e": 12.48,
+  "w0": 18,
+  "w1": 26
+ },
+ {
+  "text": "Ama sürtünme onları tutuyor.",
+  "s": 12.78,
+  "e": 14.32,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "Gerilim yıllarca birikiyor,",
+  "s": 14.73,
+  "e": 16.26,
+  "w0": 31,
+  "w1": 33
+ },
+ {
+  "text": "sonra bir anda boşalıyor.",
+  "s": 16.58,
+  "e": 17.74,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "İşte deprem bu.",
+  "s": 18.28,
+  "e": 19.06,
+  "w0": 38,
+  "w1": 40
+ },
+ {
+  "text": "Asıl şaşırtıcı olan şu:",
+  "s": 19.46,
+  "e": 20.86,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "1939'da Erzincan'da başlayan büyük depremler,",
+  "s": 21.34,
+  "e": 24.62,
+  "w0": 45,
+  "w1": 53
+ },
+ {
+  "text": "60 yıl boyunca fayın üzerinde doğudan batıya doğru adım adım ilerledi.",
+  "s": 25.01,
+  "e": 28.88,
+  "w0": 54,
+  "w1": 64
+ },
+ {
+  "text": "1999 depremi bu dizinin yedinci halkasıydı.",
+  "s": 29.62,
+  "e": 33.22,
+  "w0": 65,
+  "w1": 74
+ },
+ {
+  "text": "O gece fay,",
+  "s": 33.95,
+  "e": 34.7,
+  "w0": 75,
+  "w1": 77
+ },
+ {
+  "text": "Gölcük çevresinde yaklaşık 145 kilometre boyunca yüzeye kadar yırtıldı.",
+  "s": 35.16,
+  "e": 39.38,
+  "w0": 78,
+  "w1": 88
+ },
+ {
+  "text": "Peki dizi nerede durdu?",
+  "s": 39.77,
+  "e": 41.0,
+  "w0": 89,
+  "w1": 92
+ },
+ {
+  "text": "Marmara Denizi'nin hemen altında,",
+  "s": 41.42,
+  "e": 43.32,
+  "w0": 93,
+  "w1": 96
+ },
+ {
+  "text": "İstanbul'un birkaç on kilometre güneyinde.",
+  "s": 43.32,
+  "e": 46.04,
+  "w0": 97,
+  "w1": 101
+ }
+]
