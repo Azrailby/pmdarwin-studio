@@ -73,6 +73,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Yatay (16:9) proje: engine/index.html motoru `meta.w/meta.h` ile kurar (uzun-1999'da eklendi); overlay ölçeği k = h/1080, altyazı için `meta.capStyle: {size: 44, y: 0.87}`.
 - Silüet için `FACES.blank` (eye/mouth "none") kaşları yine çizer; cast.js'de `if (F.brow)` koruması var, blank'i `brow: null` ile tanımla (uzun-1999-03).
 - Sessiz aralar (cümleler arası 3–5 sn) tek çekimi uzatır: PLAN girdisine üçüncü değer olarak saniye kaydırması ver (`[10, "desk2", -3.7]`) ve araya ikinci açı koy (uzun-1999-01, 07).
+- `ses_uret.py` 10 dk'yı aşabilir; 10 dk zaman aşımıyla öldürülürse ses/timing yazılmış ama Whisper hizalaması yapılmamış olur ("Whisper hizalama" satırı yok) → ffmpeg'i PATH'e ekleyip yalnız `zamanla.py`'yi çalıştır, sesi yeniden üretme (uzun-1999-08).
 - Çok kartlı/kelime sayan 2D panolar kamera yaklaşınca kenardan kırpılır (z 5,55'te ~%10): içeriği tuvalin orta %80'inde tut (uzun-1999-05 proje paftası).
 
 ## Sıra (yayın tarihine göre)
@@ -238,7 +239,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-1999-07-sonra: hazır (10.12 19:30)
 - uzun-1999-09-ne-yapmali: hazır (10.12 19:33)
 - uzun-1999-10-anma: hazır (10.12 19:34)
-- uzun-1999-08-istanbul: BEKLİYOR — voice.wav'da P02→P03 arası 31 sn boşluk, 24–39 sn arası anlamsız TTS sesi. `ses_uret.py cizgi/uzun-1999-08-istanbul` ile ses yeniden üretilmeli; story.js hazır (kelime indeksli), sonra sound.json + READY.
+- uzun-1999-08-istanbul: hazır (10.12 20:07)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
