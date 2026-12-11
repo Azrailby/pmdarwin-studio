@@ -1,7 +1,7 @@
 {
  "voice": "work/voice.wav",
- "duration": 48.27,
- "music": {"style": "mystery", "start": 0.0, "stop": 47.9, "sting": false, "level_db": -20.0},
+ "duration": 47.7,
+ "music": {"style": "mystery", "start": 0.0, "stop": 47.4, "sting": false, "level_db": -20.0},
  "sfx": [
   {"t": 4.2, "kind": "whoosh", "gain_db": -22},
   {"t": 9.6, "kind": "whoosh", "gain_db": -20},

@@ -2,7 +2,7 @@
 // 1999'un fay bölümüyle aynı harita dili: Kuzey Anadolu Fayı soluk → Doğu Anadolu Fayı parlak kırmızı. Arap Levhası okları kuzeye,
 // Anadolu batıya kayar. Fay parçaları sırayla kırılır; 290 km ve 130 km etiketli iki çizgi. Zeytinlik duvarı fay boyunca 6,5 m kayar.
 // Son: Gölcük + Düzce çizgileri ile 2023 çizgileri yan yana (2023 daha uzun). CTA yok, döngü sonu yok; başta/sonda 0,4 sn geçiş.
-export const meta = { fps: 30, w: 1920, h: 1080, tail: 1.5, captions: false };
+export const meta = { fps: 30, w: 1920, h: 1080, tail: 0.95, captions: false };
 
 const PLAN = [[0, "naf"], [10, "naf2", -3.6], [10, "eaf"], [17, "plates"], [24, "anatolia"], [32, "len"], [46, "segs"], [58, "rup2"], [75, "offset"], [83, "compare"]];
 const TX = -60, SX = 60, OX = 0; // Türkiye haritası, güneydoğu haritası, zeytinlik dioraması

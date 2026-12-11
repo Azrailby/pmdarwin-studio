@@ -76,6 +76,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - `ses_uret.py` 10 dk'yı aşabilir; 10 dk zaman aşımıyla öldürülürse ses/timing yazılmış ama Whisper hizalaması yapılmamış olur ("Whisper hizalama" satırı yok) → ffmpeg'i PATH'e ekleyip yalnız `zamanla.py`'yi çalıştır, sesi yeniden üretme (uzun-1999-08).
 - Çok kartlı/kelime sayan 2D panolar kamera yaklaşınca kenardan kırpılır (z 5,55'te ~%10): içeriği tuvalin orta %80'inde tut (uzun-1999-05 proje paftası).
 - `words.json` kelimeleri SÖYLENDİĞİ gibidir ("on bir" = 2 kelime); okunus.json rakamları yalnız phrases/altyazıda. PLAN/WF indekslerini words.json'dan say, script.txt'den değil (uzun-2023-01).
+- voice.wav son kelimeden sonra birkaç sn anlamsız ses içerebilir (uzun-2023-06: son kelime 46,7 sn, ses 52,6 sn). Sese dokunmadan `meta.tail`'i kısalt (END = son kelime + tail); finish.py `-shortest` ile videoda keser.
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
