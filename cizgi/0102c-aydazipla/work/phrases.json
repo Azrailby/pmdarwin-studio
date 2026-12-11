@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Dünya'da 50 cm zıplıyorsan,",
+  "s": 0.04,
+  "e": 2.12,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Ay'da yaklaşık 3 metre zıplarsın.",
+  "s": 2.51,
+  "e": 4.54,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "Çünkü Ay'ın yerçekimi Dünya'nınkinin altıda biri.",
+  "s": 4.87,
+  "e": 7.62,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Aynı güçle altı kat yükseğe çıkarsın ve havada çok daha uzun kalırsın.",
+  "s": 8.01,
+  "e": 12.3,
+  "w0": 15,
+  "w1": 26
+ },
+ {
+  "text": "Ama astronotlar ağır kıyafetleri yüzünden yüksek zıplamak yerine,",
+  "s": 12.77,
+  "e": 16.98,
+  "w0": 27,
+  "w1": 34
+ },
+ {
+  "text": "tavşan gibi hoplayarak ilerlediler.",
+  "s": 17.26,
+  "e": 18.94,
+  "w0": 35,
+  "w1": 38
+ },
+ {
+  "text": "Sen Ay'da ilk ne yapardın?",
+  "s": 19.38,
+  "e": 20.64,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.98,
+  "e": 21.76,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "takip et.",
+  "s": 21.94,
+  "e": 22.44,
+  "w0": 46,
+  "w1": 47
+ }
+]

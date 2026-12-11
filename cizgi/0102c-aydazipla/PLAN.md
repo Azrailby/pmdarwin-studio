@@ -18,3 +18,11 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Ay'ın yerçekimi Dünya'nın yaklaşık 1/6'sı. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — Ay yüzeyinde 3 m'lik ölçü direğinin yanında astronot havada, "AY'DA ZIPLASAN NE KADAR YÜKSEĞE ÇIKARSIN?"
+- gravity — uzay: Dünya ve Ay, yerçekimi okları, "1/6"
+- six — Dünya'da 50 cm zıplayan adam, sonra Ay'da 6 kat yükseğe + havada kalma süresi
+- hop — ağır kıyafetli astronotlar tavşan gibi hoplayarak ilerler, "AĞIR KIYAFET"
+- you — "SEN AY'DA İLK NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

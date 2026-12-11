@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.16 sn · 48 kelime · 9 parça · Whisper eşleşen 46/48
+  P00   0.04-  2.12  kare    1-  64  w0-3  Dünya'da 50 cm zıplıyorsan,
+  P01   2.51-  4.54  kare   75- 136  w4-8  Ay'da yaklaşık 3 metre zıplarsın.
+  P02   4.87-  7.62  kare  146- 229  w9-14  Çünkü Ay'ın yerçekimi Dünya'nınkinin altıda biri.
+  P03   8.01- 12.30  kare  240- 369  w15-26  Aynı güçle altı kat yükseğe çıkarsın ve havada çok daha uzun kalırsın.
+  P04  12.77- 16.98  kare  383- 509  w27-34  Ama astronotlar ağır kıyafetleri yüzünden yüksek zıplamak yerine,
+  P05  17.26- 18.94  kare  518- 568  w35-38  tavşan gibi hoplayarak ilerlediler.
+  P06  19.38- 20.64  kare  581- 619  w39-43  Sen Ay'da ilk ne yapardın?
+  P07  20.98- 21.76  kare  629- 653  w44-45  Yorumlara yaz,
+  P08  21.94- 22.44  kare  658- 673  w46-47  takip et.
+toplam kare (30 fps): 905

@@ -257,6 +257,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0101c-gunessonse: hazır (11.12 19:59)
 - 0102a-buzlugol: hazır (11.12 20:01)
 - 0102b-dildemir: hazır (11.12 20:03)
+- 0102c-aydazipla: hazır (11.12 20:05)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
