@@ -1,0 +1,23 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 30.23,
+ "music": {"style": "mystery", "start": 0.0, "stop": 29.9, "sting": false, "level_db": -20.0},
+ "sfx": [
+  {"t": 2.96, "kind": "thud", "gain_db": -18},
+  {"t": 3.4, "kind": "thud", "gain_db": -18},
+  {"t": 3.94, "kind": "thud", "gain_db": -18},
+  {"t": 4.4, "kind": "whoosh", "gain_db": -22},
+  {"t": 8.2, "kind": "zip", "gain_db": -18},
+  {"t": 8.8, "kind": "pop", "gain_db": -20},
+  {"t": 9.7, "kind": "pop", "gain_db": -20},
+  {"t": 10.3, "kind": "pop", "gain_db": -18},
+  {"t": 10.9, "kind": "pop", "gain_db": -20},
+  {"t": 11.8, "kind": "pop", "gain_db": -20},
+  {"t": 13.2, "kind": "pop", "gain_db": -20},
+  {"t": 14.4, "kind": "whoosh", "gain_db": -22},
+  {"t": 20.8, "kind": "paper", "gain_db": -18},
+  {"t": 23.5, "kind": "ding", "gain_db": -22},
+  {"t": 25.4, "kind": "ding", "gain_db": -22},
+  {"t": 26.4, "kind": "ding", "gain_db": -22}
+ ]
+}

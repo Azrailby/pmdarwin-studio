@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Deprem anında AFAD'ın önerdiği hareket değişmedi:",
+  "s": 0.04,
+  "e": 2.6,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Çök,",
+  "s": 2.96,
+  "e": 3.16,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "kapan,",
+  "s": 3.4,
+  "e": 3.7,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "tutun.",
+  "s": 3.94,
+  "e": 4.16,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "Ama 6 Şubat bir şeyi daha öğretti:",
+  "s": 4.48,
+  "e": 6.66,
+  "w0": 9,
+  "w1": 15
+ },
+ {
+  "text": "Deprem kışın da gelir.",
+  "s": 6.93,
+  "e": 7.88,
+  "w0": 16,
+  "w1": 19
+ },
+ {
+  "text": "Deprem çantana su ve yiyeceğin yanında bir düdük,",
+  "s": 8.26,
+  "e": 10.74,
+  "w0": 20,
+  "w1": 27
+ },
+ {
+  "text": "el feneri,",
+  "s": 10.92,
+  "e": 11.52,
+  "w0": 28,
+  "w1": 29
+ },
+ {
+  "text": "yedek pil ve sıcak tutacak bir battaniye koy.",
+  "s": 11.79,
+  "e": 14.06,
+  "w0": 30,
+  "w1": 37
+ },
+ {
+  "text": "Enkaz altında kalan biri için düdük,",
+  "s": 14.44,
+  "e": 16.48,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "bağırmaktan çok daha uzağa ulaşır ve daha az güç harcatır.",
+  "s": 16.79,
+  "e": 20.5,
+  "w0": 44,
+  "w1": 53
+ },
+ {
+  "text": "Ve en önemlisi yine deprem gelmeden önce:",
+  "s": 20.84,
+  "e": 23.02,
+  "w0": 54,
+  "w1": 60
+ },
+ {
+  "text": "Oturduğun binanın zeminini,",
+  "s": 23.53,
+  "e": 25.06,
+  "w0": 61,
+  "w1": 63
+ },
+ {
+  "text": "yapım yılını ve projesine uygun yapılıp yapılmadığını öğren.",
+  "s": 25.44,
+  "e": 28.62,
+  "w0": 64,
+  "w1": 71
+ }
+]

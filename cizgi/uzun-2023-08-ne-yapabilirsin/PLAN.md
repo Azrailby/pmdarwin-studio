@@ -11,3 +11,13 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Öğretici, adım adım: karakter ÇÖK · KAPAN · TUTUN pozları (büyük etiketler). Deprem çantası açılır, eşyalar tek tek içine girer (su, yiyecek, DÜDÜK vurgulu, el feneri, pil, battaniye). Düdük ses dalgası uzağa yayılır, bağırma dalgası kısa kalır. Son: bina belgesi/zemin raporu kartı. Köşede 'Kaynak: AFAD'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-08-ne-yapabilirsin.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Deprem anında AFAD'ın önerdiği hareket değişmedi: | Kış odası, ayakta silüet; 'DEPREM ANINDA'; köşede 'Kaynak: AFAD' |
+| Çök, kapan, tutun. | Silüet masanın yanında çöker, başını kapatır, masa ayağına tutunur; ÇÖK · KAPAN · TUTUN etiketleri sırayla |
+| Ama 6 Şubat bir şeyi daha öğretti: Deprem kışın da gelir. | Karlı pencere, kar yağışı; '6 ŞUBAT', 'DEPREM KIŞIN DA GELİR' |
+| Deprem çantana … battaniye koy. | Deprem çantası açılır; su, yiyecek, DÜDÜK (vurgulu), el feneri, yedek pil, battaniye tek tek içine girer |
+| Enkaz altında kalan biri için düdük, … az güç harcatır. | Düdük ses dalgası uzağa yayılır, bağırma dalgası kısa kalır; 'ÇOK DAHA UZAĞA', 'DAHA AZ GÜÇ' |
+| Ve en önemlisi … öğren. | 'DEPREM GELMEDEN ÖNCE': 'OTURDUĞUN BİNA' kartı, zemini · yapım yılı · projeye uygun mu? işaretlenir; 'ÖĞREN' |

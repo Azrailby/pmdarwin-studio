@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.98 sn · 72 kelime · 14 parça · Whisper eşleşen 71/72
+  P00   0.04-  2.60  kare    1-  78  w0-5  Deprem anında AFAD'ın önerdiği hareket değişmedi:
+  P01   2.96-  3.16  kare   89-  95  w6-6  Çök,
+  P02   3.40-  3.70  kare  102- 111  w7-7  kapan,
+  P03   3.94-  4.16  kare  118- 125  w8-8  tutun.
+  P04   4.48-  6.66  kare  134- 200  w9-15  Ama 6 Şubat bir şeyi daha öğretti:
+  P05   6.93-  7.88  kare  208- 236  w16-19  Deprem kışın da gelir.
+  P06   8.26- 10.74  kare  248- 322  w20-27  Deprem çantana su ve yiyeceğin yanında bir düdük,
+  P07  10.92- 11.52  kare  328- 346  w28-29  el feneri,
+  P08  11.79- 14.06  kare  354- 422  w30-37  yedek pil ve sıcak tutacak bir battaniye koy.
+  P09  14.44- 16.48  kare  433- 494  w38-43  Enkaz altında kalan biri için düdük,
+  P10  16.79- 20.50  kare  504- 615  w44-53  bağırmaktan çok daha uzağa ulaşır ve daha az güç harcatır.
+  P11  20.84- 23.02  kare  625- 691  w54-60  Ve en önemlisi yine deprem gelmeden önce:
+  P12  23.53- 25.06  kare  706- 752  w61-63  Oturduğun binanın zeminini,
+  P13  25.44- 28.62  kare  763- 859  w64-71  yapım yılını ve projesine uygun yapılıp yapılmadığını öğren.
+toplam kare (30 fps): 900
