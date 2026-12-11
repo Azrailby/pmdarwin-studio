@@ -1,0 +1,21 @@
+# Okyanusta Orka Gelse Sana Saldırır mı? — Çar 27 Oca 09:30
+Başlık (meta.json file_title): "Orka Saldirir mi"
+YouTube başlığı: "Okyanusta Orka Gelse Sana Saldırır mı? #shorts"
+Dizi: "Yaparsan Ne Olur?" (Ocak 2027). Süre EN FAZLA 30 sn (konuşma temposu normal; 30 sn'yi geçerse çekim/bekleme sürelerini kısalt, metni DEĞİŞTİRME).
+Ses: ÖNCE `scripts/ses_uret.py cizgi/0127a-orka` ile Barış anlatıcı sesini üret (CLAUDE_CODE_GOREV.md "Ses"). Son cümleler ('... ?' sorusu + 'Yorumlara yaz, takip et.') soru soran, samimi tonda.
+Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasarımı" kuralları). Her cümle için ayrı, somut, hareketli bir çekim.
+
+| Söz (cümle) | Çekim |
+|---|---|
+| Okyanusta yüzerken yanına bir orka gelse sana saldırır mı? | KANCA (kare 0): 'OKYANUSTA ORKA GELSE SANA SALDIRIR MI?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
+| Orkalar köpekbalıklarını bile avlayan güçlü avcılar. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Ama vahşi doğada bir orkanın insan öldürdüğü kayıtlı bir vaka yok. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Bilinen ölümlerin tamamı, tutsak tutulan orkalarla oldu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Yine de vahşi bir hayvan; mesafeni koru. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Sen olsan yanında yüzer miydin? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
+
+KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
+Doğrulanmış bilgi (değiştirme): Vahşi orkaların insan öldürdüğü kayıtlı vaka yok. Kaynak: NOAA, Whale and Dolphin Conservation
+
+Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
