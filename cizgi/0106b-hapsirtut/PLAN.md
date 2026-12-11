@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Hapşırığı tutan bir adamda nefes borusu yırtığı vakası. Kaynak: BMJ Case Reports, 2024 (Dundee, İskoçya)
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — burnunu ve ağzını kapatıp hapşırığı tutan adam, yüzü kızarır, basınç çubuğu dolar; "HAPŞIRIĞINI TUTARSAN NE OLUR?"
+- scot — İskoç sokağında yürüyen adam "İSKOÇYA · BMJ 2024"; sonra nefes borusu şeması, çatlak çizgisi "YIRTIK"
+- air — şema: hava parçacıkları borudan hızla fırlar, "YÜKSEK BASINÇ"
+- trap — borunun ağzı kapanır, parçacıklar içeride çarpışır, boru şişer, "BASINÇ İÇERİDE KALIR"
+- ear — kulağın yanında patlama simgesi, "NADİR" notu, "KULAK ZARI DA ZARAR GÖREBİLİR"
+- elbow — adam dirseğinin içine hapşırır, onay işareti
+- you — "SEN HAPŞIRIĞINI TUTAR MISIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
