@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): 1-10-1 kuralı: 1 dk soğuk şok, ~10 dk etkili hareket, ~1 saat bilinç. Kaynak: Prof. Gordon Giesbrecht, Minnesota DNR
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — buz deliğinde çırpınan adam, "BUZLU GÖLE DÜŞSEN / NASIL ÇIKARSIN?" + 1:00 sayaç
+- shock — yakın plan: hızlı nefes buharı "SOĞUK ŞOK!", sonra sakinleşir "PANİK YAPMA · NEFESİNİ KONTROL ET"
+- ten — çapraz açı, kollar çalışıyor: "SONRAKİ 10 DAKİKA KASLARIN ÇALIŞIR", "KAÇIŞ SÜREN" damgası
+- out — üstten: geldiği yöne ok; yandan: kollar buzda, tekmeleyip çıkıyor + 3 madde
+- roll — "AYAĞA KALKMA" damgası, sonra buzda yuvarlanarak uzaklaşır
+- you — kıyıda düşünen adam, "SEN OLSAN NE YAPARDIN?"
+- cta — el sallar, "YORUMLARA YAZ!"; son 0,7 sn delik kadrajına döner

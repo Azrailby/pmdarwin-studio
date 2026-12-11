@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Buzlu göle düşersen ilk bir dakika en tehlikelisi.",
+  "s": 0.04,
+  "e": 3.16,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Soğuk şok seni hızlı hızlı nefes aldırır;",
+  "s": 3.57,
+  "e": 6.14,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "panik yapma,",
+  "s": 6.26,
+  "e": 6.88,
+  "w0": 15,
+  "w1": 16
+ },
+ {
+  "text": "nefesini kontrol et.",
+  "s": 6.98,
+  "e": 8.04,
+  "w0": 17,
+  "w1": 19
+ },
+ {
+  "text": "Sonraki on dakikada kasların hâlâ çalışır,",
+  "s": 8.49,
+  "e": 11.22,
+  "w0": 20,
+  "w1": 25
+ },
+ {
+  "text": "bu senin kaçış süren.",
+  "s": 11.41,
+  "e": 12.42,
+  "w0": 26,
+  "w1": 29
+ },
+ {
+  "text": "Geldiğin yöne dön,",
+  "s": 14.45,
+  "e": 15.46,
+  "w0": 30,
+  "w1": 32
+ },
+ {
+  "text": "kollarını buzun üstüne koy,",
+  "s": 15.87,
+  "e": 17.22,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "ayaklarınla tekmeleyerek kendini buza çek.",
+  "s": 17.47,
+  "e": 19.94,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Sonra ayağa kalkma,",
+  "s": 20.29,
+  "e": 21.42,
+  "w0": 42,
+  "w1": 44
+ },
+ {
+  "text": "yuvarlanarak uzaklaş.",
+  "s": 21.66,
+  "e": 22.8,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 23.24,
+  "e": 24.54,
+  "w0": 47,
+  "w1": 50
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.89,
+  "e": 25.64,
+  "w0": 51,
+  "w1": 52
+ },
+ {
+  "text": "takip et.",
+  "s": 25.76,
+  "e": 26.26,
+  "w0": 53,
+  "w1": 54
+ }
+]

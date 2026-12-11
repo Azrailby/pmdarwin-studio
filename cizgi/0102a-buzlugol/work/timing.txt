@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.43 sn · 55 kelime · 14 parça · Whisper eşleşen 55/55
+  P00   0.04-  3.16  kare    1-  95  w0-7  Buzlu göle düşersen ilk bir dakika en tehlikelisi.
+  P01   3.57-  6.14  kare  107- 184  w8-14  Soğuk şok seni hızlı hızlı nefes aldırır;
+  P02   6.26-  6.88  kare  188- 206  w15-16  panik yapma,
+  P03   6.98-  8.04  kare  209- 241  w17-19  nefesini kontrol et.
+  P04   8.49- 11.22  kare  255- 337  w20-25  Sonraki on dakikada kasların hâlâ çalışır,
+  P05  11.41- 12.42  kare  342- 373  w26-29  bu senin kaçış süren.
+  P06  14.45- 15.46  kare  434- 464  w30-32  Geldiğin yöne dön,
+  P07  15.87- 17.22  kare  476- 517  w33-36  kollarını buzun üstüne koy,
+  P08  17.47- 19.94  kare  524- 598  w37-41  ayaklarınla tekmeleyerek kendini buza çek.
+  P09  20.29- 21.42  kare  609- 643  w42-44  Sonra ayağa kalkma,
+  P10  21.66- 22.80  kare  650- 684  w45-46  yuvarlanarak uzaklaş.
+  P11  23.24- 24.54  kare  697- 736  w47-50  Sen olsan ne yapardın?
+  P12  24.89- 25.64  kare  747- 769  w51-52  Yorumlara yaz,
+  P13  25.76- 26.26  kare  773- 788  w53-54  takip et.
+toplam kare (30 fps): 1003
