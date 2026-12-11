@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Kar yemek vücut ısısını düşürür; eritip içmek önerilir. Kaynak: ABD Ulusal Park Servisi, hayatta kalma kılavuzları
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — karlı dağda boş şişeli yürüyüşçü, elinde kar topu; "KAR YEMEK SUSUZLUĞUNU GİDERİR Mİ?"
+- ask — kar topunu ağzına götürür, "KAR YEMEK MANTIKLI MI?"
+- no — "HAYIR!" damgası
+- heat — titreyen adam, vücut ısısı çubuğu düşer, "ERİTMEK İÇİN VÜCUDUN ISI HARCAR"
+- little — masada kar yığını eriyip küçük bir bardak suya dönüşür, "ÇOK AZ SU VERİR"
+- melt — ateşte kapta kar erir, adam bardakla içer + maddeler
+- you — "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

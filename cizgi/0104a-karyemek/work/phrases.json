@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Dağda suyun bitti,",
+  "s": 0.09,
+  "e": 1.0,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "etraf kar dolu.",
+  "s": 1.0,
+  "e": 2.0,
+  "w0": 3,
+  "w1": 5
+ },
+ {
+  "text": "Kar yemek mantıklı mı?",
+  "s": 2.33,
+  "e": 3.54,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "Hayır.",
+  "s": 5.86,
+  "e": 6.06,
+  "w0": 10,
+  "w1": 10
+ },
+ {
+  "text": "Karı yediğinde vücudun onu eritmek için ısı harcar;",
+  "s": 6.53,
+  "e": 9.78,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "zaten üşüyorsan vücut ısın daha da düşer.",
+  "s": 9.95,
+  "e": 12.7,
+  "w0": 19,
+  "w1": 25
+ },
+ {
+  "text": "Üstelik bir avuç kar çok az su verir.",
+  "s": 14.45,
+  "e": 16.5,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Doğrusu önce eritmek:",
+  "s": 16.84,
+  "e": 18.0,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "Bir kapta ya da ateşte erit,",
+  "s": 18.22,
+  "e": 19.94,
+  "w0": 37,
+  "w1": 42
+ },
+ {
+  "text": "sonra iç.",
+  "s": 20.09,
+  "e": 20.62,
+  "w0": 43,
+  "w1": 44
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 21.08,
+  "e": 22.34,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.56,
+  "e": 26.36,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 26.74,
+  "e": 27.22,
+  "w0": 51,
+  "w1": 52
+ }
+]
