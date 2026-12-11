@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.13 sn · 53 kelime · 13 parça · Whisper eşleşen 53/53
+  P00   0.04-  3.22  kare    1-  97  w0-6  Eksi derecede dilini demire değdirirsen gerçekten yapışır.
+  P01   3.61-  4.72  kare  108- 142  w7-9  Çünkü dilin ıslak.
+  P02   5.06-  6.64  kare  152- 199  w10-14  Metal ısıyı çok hızlı çeker,
+  P03   7.26- 10.66  kare  218- 320  w15-24  dilindeki nem bir anda donar ve buzdan bir yapıştırıcıya dönüşür.
+  P04  11.26- 12.92  kare  338- 388  w25-28  Sakın çekip koparmaya çalışma,
+  P05  13.17- 13.98  kare  395- 419  w29-30  dilin yaralanır.
+  P06  14.28- 16.26  kare  428- 488  w31-35  Yapıştığı yere ılık su dök;
+  P07  16.48- 17.18  kare  494- 515  w36-37  buz erir,
+  P08  17.35- 19.16  kare  520- 575  w38-40  dilin kendiliğinden kurtulur.
+  P09  19.53- 21.36  kare  586- 641  w41-44  Ahşaba değdirseydin bu olmazdı.
+  P10  21.74- 22.90  kare  652- 687  w45-48  Sen olsan ne yapardın?
+  P11  23.23- 24.00  kare  697- 720  w49-50  Yorumlara yaz,
+  P12  24.32- 24.82  kare  730- 745  w51-52  takip et.
+toplam kare (30 fps): 784

@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Eksi derecede dilini demire değdirirsen gerçekten yapışır.",
+  "s": 0.04,
+  "e": 3.22,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Çünkü dilin ıslak.",
+  "s": 3.61,
+  "e": 4.72,
+  "w0": 7,
+  "w1": 9
+ },
+ {
+  "text": "Metal ısıyı çok hızlı çeker,",
+  "s": 5.06,
+  "e": 6.64,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "dilindeki nem bir anda donar ve buzdan bir yapıştırıcıya dönüşür.",
+  "s": 7.26,
+  "e": 10.66,
+  "w0": 15,
+  "w1": 24
+ },
+ {
+  "text": "Sakın çekip koparmaya çalışma,",
+  "s": 11.26,
+  "e": 12.92,
+  "w0": 25,
+  "w1": 28
+ },
+ {
+  "text": "dilin yaralanır.",
+  "s": 13.17,
+  "e": 13.98,
+  "w0": 29,
+  "w1": 30
+ },
+ {
+  "text": "Yapıştığı yere ılık su dök;",
+  "s": 14.28,
+  "e": 16.26,
+  "w0": 31,
+  "w1": 35
+ },
+ {
+  "text": "buz erir,",
+  "s": 16.48,
+  "e": 17.18,
+  "w0": 36,
+  "w1": 37
+ },
+ {
+  "text": "dilin kendiliğinden kurtulur.",
+  "s": 17.35,
+  "e": 19.16,
+  "w0": 38,
+  "w1": 40
+ },
+ {
+  "text": "Ahşaba değdirseydin bu olmazdı.",
+  "s": 19.53,
+  "e": 21.36,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 21.74,
+  "e": 22.9,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.23,
+  "e": 24.0,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 24.32,
+  "e": 24.82,
+  "w0": 51,
+  "w1": 52
+ }
+]

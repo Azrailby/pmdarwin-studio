@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Metal ısıyı hızla iletir, dildeki nem donup yapıştırır; ılık su ile çözülür. Kaynak: Scientific American
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — karlı bahçede çocuğun dili demir direğe yapışmış, "SOĞUKTA DİLİNİ DEMİRE DEĞDİRSEN YAPIŞIR MI?"
+- wet — yakın plan ıslak dil, "ÇÜNKÜ DİLİN ISLAK"
+- freeze — dil mavileşip buz tutar, "NEM BİR ANDA DONAR · BUZ = YAPIŞTIRICI"
+- dontpull — "SAKIN ÇEKME!" damgası, çocuk panikte
+- water — anne ılık su döker, buz erir, dil kurtulur + maddeler
+- wood — ahşap direk, yapışmaz, onay işareti
+- you — "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
