@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.77 sn · 57 kelime · 12 parça · Whisper eşleşen 57/57
+  P00   0.09-  0.54  kare    3-  16  w0-0  Şubat.
+  P01   0.96-  1.62  kare   29-  49  w1-2  Gece soğuk,
+  P02   1.86-  3.20  kare   56-  96  w3-5  kalorifer çoktan sönmüş.
+  P03   3.58-  5.52  kare  107- 166  w6-9  Yorganı başına kadar çekmişsin.
+  P04   5.88-  6.92  kare  176- 208  w10-11  Bugün pazartesi;
+  P05   7.57-  9.60  kare  227- 288  w12-17  birkaç saat sonra çalar saat çalacak.
+  P06   9.98- 14.10  kare  299- 423  w18-29  Bir dakika sonra 11 ilde 14 milyon insanın hayatı değişecek.
+  P07  14.81- 15.26  kare  444- 458  w30-32  Ve o gün,
+  P08  15.47- 16.94  kare  464- 508  w33-38  bir değil iki büyük deprem olacak.
+  P09  17.38- 18.86  kare  521- 566  w39-43  Bu hikâyeyi sonuna kadar izle.
+  P10  19.21- 22.14  kare  576- 664  w44-50  Ve eğer bu tür videoların çoğalmasını istiyorsan,
+  P11  22.43- 24.46  kare  673- 734  w51-56  şimdiden beğen ve kanalı takip et.
+toplam kare (30 fps): 774
