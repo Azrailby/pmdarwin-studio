@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Yardım her yerden geldi.",
+  "s": 0.09,
+  "e": 1.48,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Türkiye'nin dört bir yanından gönüllüler,",
+  "s": 1.86,
+  "e": 3.88,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "onlarca ülkeden arama kurtarma ekipleri.",
+  "s": 4.11,
+  "e": 6.22,
+  "w0": 9,
+  "w1": 13
+ },
+ {
+  "text": "Ama kış,",
+  "s": 8.54,
+  "e": 9.12,
+  "w0": 14,
+  "w1": 15
+ },
+ {
+  "text": "kapanan yollar ve yıkımın genişliği,",
+  "s": 9.35,
+  "e": 11.38,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "ilk saatleri çok zorlaştırdı.",
+  "s": 11.74,
+  "e": 13.32,
+  "w0": 21,
+  "w1": 24
+ },
+ {
+  "text": "Resmi rakamlara göre 53.537 kişi hayatını kaybetti,",
+  "s": 13.69,
+  "e": 17.66,
+  "w0": 25,
+  "w1": 37
+ },
+ {
+  "text": "107.213 kişi yaralandı.",
+  "s": 18.21,
+  "e": 20.16,
+  "w0": 38,
+  "w1": 46
+ },
+ {
+  "text": "Deprem gününde 38.901 bina yıkıldı.",
+  "s": 20.47,
+  "e": 23.86,
+  "w0": 47,
+  "w1": 56
+ },
+ {
+  "text": "Yıkılan ya da ağır hasar alan konut sayısı ise yüz binleri buldu.",
+  "s": 24.61,
+  "e": 28.58,
+  "w0": 57,
+  "w1": 68
+ },
+ {
+  "text": "En ağır kayıp Hatay'daydı.",
+  "s": 28.9,
+  "e": 30.48,
+  "w0": 69,
+  "w1": 72
+ },
+ {
+  "text": "Sınırın öbür yanında,",
+  "s": 33.17,
+  "e": 34.28,
+  "w0": 73,
+  "w1": 75
+ },
+ {
+  "text": "Suriye'de de binlerce insan hayatını kaybetti.",
+  "s": 34.28,
+  "e": 36.8,
+  "w0": 76,
+  "w1": 81
+ }
+]

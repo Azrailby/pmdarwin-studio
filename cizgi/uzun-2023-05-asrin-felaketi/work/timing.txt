@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 37.16 sn · 82 kelime · 13 parça · Whisper eşleşen 81/82
+  P00   0.09-  1.48  kare    3-  44  w0-3  Yardım her yerden geldi.
+  P01   1.86-  3.88  kare   56- 116  w4-8  Türkiye'nin dört bir yanından gönüllüler,
+  P02   4.11-  6.22  kare  123- 187  w9-13  onlarca ülkeden arama kurtarma ekipleri.
+  P03   8.54-  9.12  kare  256- 274  w14-15  Ama kış,
+  P04   9.35- 11.38  kare  280- 341  w16-20  kapanan yollar ve yıkımın genişliği,
+  P05  11.74- 13.32  kare  352- 400  w21-24  ilk saatleri çok zorlaştırdı.
+  P06  13.69- 17.66  kare  411- 530  w25-37  Resmi rakamlara göre 53.537 kişi hayatını kaybetti,
+  P07  18.21- 20.16  kare  546- 605  w38-46  107.213 kişi yaralandı.
+  P08  20.47- 23.86  kare  614- 716  w47-56  Deprem gününde 38.901 bina yıkıldı.
+  P09  24.61- 28.58  kare  738- 857  w57-68  Yıkılan ya da ağır hasar alan konut sayısı ise yüz binleri buldu.
+  P10  28.90- 30.48  kare  867- 914  w69-72  En ağır kayıp Hatay'daydı.
+  P11  33.17- 34.28  kare  995-1028  w73-75  Sınırın öbür yanında,
+  P12  34.28- 36.80  kare 1028-1104  w76-81  Suriye'de de binlerce insan hayatını kaybetti.
+toplam kare (30 fps): 1145

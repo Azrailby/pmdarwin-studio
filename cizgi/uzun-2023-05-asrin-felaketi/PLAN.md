@@ -11,3 +11,13 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Şafak, toz bulutu, uzaktan siluetler; YÜZ YOK, enkaz ayrıntısı yok. Haritaya her yönden akan küçük ışıklar (gönüllüler, yabancı ekipler: uçak ve kamyon simgeleri). Karla kapanmış yol. Rakamlar siyah zeminde tek tek, sessizce belirir; altında küçük 'Kaynak: İçişleri Bakanlığı / AFAD'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-05-asrin-felaketi.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Yardım her yerden geldi. | Şafak, hafif toz, uzak şehir silüeti, uzaktan silüetler (yüz yok); '6 ŞUBAT · ŞAFAK' |
+| Türkiye'nin dört bir yanından gönüllüler, onlarca ülkeden arama kurtarma ekipleri. | Türkiye haritası: her yönden güneydoğuya akan ışıklar, sonra harita kenarlarından gelen uçak simgeleri; 'GÖNÜLLÜLER', 'ONLARCA ÜLKEDEN EKİP' |
+| Ama kış, kapanan yollar ve yıkımın genişliği, ilk saatleri çok zorlaştırdı. | Karla kapanmış dağ yolu, kar seddi önünde kuyruk olmuş kamyonlar, yoğun kar; 'YOLLAR KAPALI' |
+| Resmi rakamlara göre … buldu. | Siyah zemin, müzik yok: 53.537 · 107.213 · 38.901 · YÜZ BİNLERCE tek tek belirir; 'Kaynak: İçişleri Bakanlığı / AFAD' |
+| En ağır kayıp Hatay'daydı. | Güneydoğu + sınır haritası, Hatay halkası; 'EN AĞIR KAYIP' |
+| Sınırın öbür yanında, Suriye'de de binlerce insan hayatını kaybetti. | Kamera sınırın öbür yanına; Suriye tarafı vurgulanır; 'BİNLERCE KAYIP' |
