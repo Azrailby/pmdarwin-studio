@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.97 sn · 46 kelime · 10 parça · Whisper eşleşen 44/46
+  P00   0.04-  1.88  kare    1-  56  w0-3  Ay'a yürüyerek gitmek isteseydin,
+  P01   2.22-  3.58  kare   67- 107  w4-7  yaklaşık 9 yıl sürerdi.
+  P02   3.93-  7.58  kare  118- 227  w8-17  Ay bize ortalama 384.000 km uzakta.
+  P03   7.92-  9.56  kare  238- 287  w18-21  Saatte 5 km hızla,
+  P04   9.91- 10.56  kare  297- 317  w22-23  hiç uyumadan,
+  P05  10.78- 12.58  kare  323- 377  w24-29  hiç durmadan yürüsen bile 9 yıl.
+  P06  12.88- 15.94  kare  386- 478  w30-36  Apollo astronotları bu yolu 3 günde aldı.
+  P07  18.86- 20.52  kare  566- 616  w37-41  Sen Ay'a yürüyerek gider miydin?
+  P08  20.87- 21.72  kare  626- 652  w42-43  Yorumlara yaz,
+  P09  22.06- 22.58  kare  662- 677  w44-45  takip et.
+toplam kare (30 fps): 719

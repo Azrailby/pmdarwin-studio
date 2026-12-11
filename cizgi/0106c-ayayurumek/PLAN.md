@@ -18,3 +18,11 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Ay'a ortalama uzaklık ~384.400 km; 5 km/sa ile ~8,8 yıl. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — gece, ufukta dev Ay; sırt çantalı adam Ay'a doğru uzanan yolda yürüyor; "AY'A YÜRÜYEREK KAÇ YILDA VARIRSIN?", "≈ 9 YIL"
+- dist — uzay: Dünya ile Ay arasında kesikli çizgi uzar, "384.000 KM"
+- walk — yürüyen adamın yanında yıl sayacı 0→9, maddeler "5 KM/SA · UYKU YOK · MOLA YOK"
+- apollo — roket Dünya'dan Ay'a uçar "3 GÜN"; sessiz arada iniş + "3 GÜN ↔ 9 YIL" karşılaştırması
+- you — "SEN AY'A YÜRÜYEREK GİDER MİYDİN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
