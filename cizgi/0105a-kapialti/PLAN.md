@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Modern binalarda kapı kasası daha güvenli değil; doğrusu Çök-Kapan-Tutun. Kaynak: AFAD, ABD Kızılhaçı
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — sarsılan oturma odası, adam kapı kasasının altına sığınmış, lamba sallanır, kitaplar düşer; "DEPREM ANINDA KAPI ALTINA SAKLANMAK İŞE YARAR MI?"
+- myth — kapı altındaki adam, "EFSANE" damgası; sessiz arada sarsıntı geniş planı "PEKİ NEDEN?" + kapı kasasına yakın plan "KAPI KASASI?"
+- old — köyde kerpiç ev "ESKİDEN: KERPİÇ EV", sonra modern apartman "BUGÜN: ÖYLE DEĞİL" damgası
+- door — sallanan kapı kanadı adama çarpar, "SALLANAN KAPI YARALAR"
+- afad — adam sırayla çöker, başını kapatır, tutunur: "ÇÖK · KAPAN · TUTUN"
+- table — sağlam masanın yanında çökmüş, başını korur, masa ayağına tutunur + 3 madde
+- you — "SEN OLSAN NEREYE KOŞARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

@@ -1,0 +1,17 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.19 sn · 52 kelime · 15 parça · Whisper eşleşen 51/52
+  P00   0.05-  3.06  kare    2-  92  w0-7  Deprem olunca kapı altına koşmak hâlâ çok yaygın.
+  P01   3.39-  4.74  kare  102- 142  w8-12  Ama bu eski bir efsane.
+  P02  10.39- 14.48  kare  312- 434  w13-21  Eskiden kerpiç evlerde kapı kasası en sağlam yer olabilirdi;
+  P03  14.94- 16.58  kare  448- 497  w22-25  bugünkü binalarda öyle değil.
+  P04  16.95- 19.00  kare  508- 570  w26-30  Üstelik sallanan kapı seni yaralayabilir.
+  P05  19.36- 20.26  kare  581- 608  w31-32  AFAD'ın önerisi:
+  P06  20.26- 20.68  kare  608- 620  w33-33  Çök,
+  P07  20.88- 21.20  kare  626- 636  w34-34  kapan,
+  P08  21.42- 21.66  kare  643- 650  w35-35  tutun.
+  P09  22.02- 23.68  kare  661- 710  w36-40  Sağlam bir masanın yanına çök,
+  P10  23.93- 24.68  kare  718- 740  w41-42  başını koru,
+  P11  24.93- 25.18  kare  748- 755  w43-43  tutun.
+  P12  25.62- 26.92  kare  769- 808  w44-47  Sen olsan nereye koşardın?
+  P13  27.24- 27.98  kare  817- 839  w48-49  Yorumlara yaz,
+  P14  28.36- 28.84  kare  851- 865  w50-51  takip et.
+toplam kare (30 fps): 906
