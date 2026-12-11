@@ -926,3 +926,25 @@ You've hit your 5-hour limit · resets 2:50pm (Europe/Istanbul)
 You've hit your 5-hour limit · resets 2:50pm (Europe/Istanbul)
 
 ===== 2026-12-11 14:52 başlatıldı: uzun-2023-03-altmis-bes-saniye, uzun-2023-04-dokuz-saat-sonra, uzun-2023-05-asrin-felaketi, uzun-2023-06-fay, uzun-2023-07-neden-yine, uzun-2023-08-ne-yapabilirsin, uzun-2023-09-anma-kapanis
+Yedi bölümün yedisi de bitti. Her biri için story.js yazıldı, kareler en az iki tur kontrol edildi, sound.json ile meta.json hazırlandı, audio.py çalıştırıldı, READY bırakıldı ve commit'lenip push edildi. Durum satırları CLAUDE_CODE_GOREV.md'ye eklendi. Videoları henüz kendim render etmedim; render botu READY dosyalarını görünce çıkaracak.
+
+| Bölüm | Kare kontrolünde düzelttiklerim |
+|---|---|
+| 03 altmış beş saniye | Kelime indeksleri yanlıştı: script.txt'ten sayılmıştı, words.json'dan sayılması gerekiyordu. Bu yüzden her çekim 3 kelime erken kesiliyordu; düzelttim. 9,5 sn'lik tek harita çekimini üç kameraya böldüm. Yataktaki silüet yandan görünüyor. Yazıların sayaçla ve altyazıyla çakışmasını giderdim. |
+| 04 dokuz saat sonra | Katlanan binayı ağaç ve sokak saati kapatıyordu, kaldırdım. Çöküşün başlangıcını öne aldım; önceden son 2,9 sn'ye sıkışıyordu. Kamerayı geniş plana aldım. "ARTÇI DEĞİL" damgası artık etiketle çakışmıyor. |
+| 05 asrın felaketi | Rakamlar sahnesinin başına "RESMİ RAKAMLAR" başlığını ekledim; önceden ilk 1,2 sn boş siyah kalıyordu. |
+| 06 fay | İlk cümleden sonraki 4,3 sn'lik sessiz araya fay boyunca kayan bir çekim ekledim. Kesilen etiketleri ve çubuklara sığmayan "DÜZCE" yazısını düzelttim. |
+| 07 neden yine | Rapor kartı ve kolon kesiti etiketleri altyazının altında kalıyordu, yukarı aldım. |
+| 08 ne yapabilirsin | Çantanın kapağı ekranda çapraz bir çubuk gibi görünüyordu, düzelttim. "DAHA AZ GÜÇ" ve "ÖĞREN" yazılarını altyazının üstüne aldım. |
+| 09 anma ve kapanış | 9,5 sn'lik sessiz araya iki mum, "17 AĞUSTOS 1999 · 6 ŞUBAT 2023" ve "UNUTMADIK" yazısından oluşan bir anma çekimi ekledim. Ekrandan taşan 1999 kartını genişlettim. |
+
+**Sesle ilgili iki sorun var.** Ses dosyalarına dokunmadım:
+- **09:** 16–20,5 sn arasında seslendirme senaryoda olmayan bir tekrar içeriyor. Whisper bu aralığı "biri 1999'da, biri 1999'da" olarak çözdü. Sesi yeniden üretemeyeceğim için bu projenin `tools/audio.py` dosyasına `voice_mute` seçeneğini ekledim. Bu aralık ve 37 sn sonrasındaki kısa artık miksten susturuldu; mikste o aralıkta yalnız müzik kaldığını ölçerek doğruladım. Daha temiz bir sonuç isterseniz bu bölümün sesini `ses_uret.py` ile yeniden üretmeniz gerekir.
+- **06:** Son kelimeden sonra yaklaşık 4 sn anlamsız ses var. Videoyu bu ses başlamadan bitecek şekilde kısalttım.
+- Diğer bölümlerin cümle aralıklarını da taradım. 05'teki şüpheli ses gerçek bir kelimeymiş ("Ama"), 03'tekisi bir nefes; sorun yok.
+
+İki konuda emin değilim:
+- 06 ve 09 için READY'yi düzeltmelerden önce koymuştum. Render botu araya girdiyse 06 eski haliyle render edilmiş olabilir; o zaman videonun son yarım saniyesinde hafif bir artık duyulur. `teslim/bot.log`'a bakmak gerekir.
+- 05'te müzik 13,4 sn'de, rakamlar sahnesiyle bitiyor ve Hatay/Suriye kısmında geri gelmiyor. Bu önceki oturumdan kalan bir tercih, değiştirmedim.
+
+Bilinen tuzaklar bölümüne iki satır ekledim: biri sesin sonundaki artığa karşı kuyruğun kısaltılması, diğeri uzun sessizliklerdeki TTS tekrarının `voice_mute` ile susturulması.
