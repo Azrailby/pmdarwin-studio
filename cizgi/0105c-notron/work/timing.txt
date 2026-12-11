@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.01 sn · 56 kelime · 11 parça · Whisper eşleşen 56/56
+  P00   0.04-  2.86  kare    1-  86  w0-5  Nötron yıldızından bir çay kaşığı alsan,
+  P01   3.39-  5.64  kare  102- 169  w6-11  Dünya'da yaklaşık 1 milyar ton gelirdi.
+  P02   6.02-  6.20  kare  181- 186  w12-12  Bu,
+  P03   6.44-  8.82  kare  193- 265  w13-17  bütün insanların toplam ağırlığından fazla.
+  P04   9.26- 13.24  kare  278- 397  w18-27  Bir nötron yıldızı Güneş'ten ağır ama sadece bir şehir büyüklüğünde.
+  P05  13.65- 17.90  kare  410- 537  w28-37  Maddesi o kadar sıkışmış ki atomların arasındaki boşluk bile kalmamış.
+  P06  18.26- 19.62  kare  548- 589  w38-41  O kaşığı yere bıraksan,
+  P07  19.91- 21.70  kare  597- 651  w42-46  zemini yarıp batmaya devam ederdi.
+  P08  22.07- 23.50  kare  662- 705  w47-51  Sen o kaşığı nereye koyardın?
+  P09  26.10- 26.90  kare  783- 807  w52-53  Yorumlara yaz,
+  P10  27.12- 27.66  kare  814- 830  w54-55  takip et.
+toplam kare (30 fps): 871

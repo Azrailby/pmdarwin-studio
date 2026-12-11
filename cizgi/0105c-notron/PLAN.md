@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Nötron yıldızı maddesinin bir çay kaşığı ~1 milyar ton. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — laboratuvarda parlayan kaşığı tutan bilim insanı, kaşık ağırlıkla masayı çökertiyor; "NÖTRON YILDIZINDAN 1 KAŞIK NE KADAR AĞIR?", "1 MİLYAR TON"
+- people — dev terazi: bir yanda kaşık, öbür yanda insan kalabalığı; terazi kaşık tarafına çöker, "BÜTÜN İNSANLARDAN AĞIR"
+- city — uzay: dev Güneş ve ışın saçan küçük nötron yıldızı "GÜNEŞ'TEN AĞIR"; sonra şehir üstünde yıldız boyutu halkası "ŞEHİR BÜYÜKLÜĞÜNDE"
+- atoms — boşluklu atomlar sıkışıp birbirine yapışır, "BOŞLUK BİLE KALMAMIŞ"
+- sink — kaşık yere bırakılır, zemin çatlar, kaşık delikten batar
+- you — "SEN O KAŞIĞI NEREYE KOYARDIN?"; sessiz arada parlayan delik "HÂLÂ BATIYOR…"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

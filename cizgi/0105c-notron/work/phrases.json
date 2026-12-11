@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Nötron yıldızından bir çay kaşığı alsan,",
+  "s": 0.04,
+  "e": 2.86,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Dünya'da yaklaşık 1 milyar ton gelirdi.",
+  "s": 3.39,
+  "e": 5.64,
+  "w0": 6,
+  "w1": 11
+ },
+ {
+  "text": "Bu,",
+  "s": 6.02,
+  "e": 6.2,
+  "w0": 12,
+  "w1": 12
+ },
+ {
+  "text": "bütün insanların toplam ağırlığından fazla.",
+  "s": 6.44,
+  "e": 8.82,
+  "w0": 13,
+  "w1": 17
+ },
+ {
+  "text": "Bir nötron yıldızı Güneş'ten ağır ama sadece bir şehir büyüklüğünde.",
+  "s": 9.26,
+  "e": 13.24,
+  "w0": 18,
+  "w1": 27
+ },
+ {
+  "text": "Maddesi o kadar sıkışmış ki atomların arasındaki boşluk bile kalmamış.",
+  "s": 13.65,
+  "e": 17.9,
+  "w0": 28,
+  "w1": 37
+ },
+ {
+  "text": "O kaşığı yere bıraksan,",
+  "s": 18.26,
+  "e": 19.62,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "zemini yarıp batmaya devam ederdi.",
+  "s": 19.91,
+  "e": 21.7,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Sen o kaşığı nereye koyardın?",
+  "s": 22.07,
+  "e": 23.5,
+  "w0": 47,
+  "w1": 51
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 26.1,
+  "e": 26.9,
+  "w0": 52,
+  "w1": 53
+ },
+ {
+  "text": "takip et.",
+  "s": 27.12,
+  "e": 27.66,
+  "w0": 54,
+  "w1": 55
+ }
+]
