@@ -77,6 +77,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Çok kartlı/kelime sayan 2D panolar kamera yaklaşınca kenardan kırpılır (z 5,55'te ~%10): içeriği tuvalin orta %80'inde tut (uzun-1999-05 proje paftası).
 - `words.json` kelimeleri SÖYLENDİĞİ gibidir ("on bir" = 2 kelime); okunus.json rakamları yalnız phrases/altyazıda. PLAN/WF indekslerini words.json'dan say, script.txt'den değil (uzun-2023-01).
 - voice.wav son kelimeden sonra birkaç sn anlamsız ses içerebilir (uzun-2023-06: son kelime 46,7 sn, ses 52,6 sn). Sese dokunmadan `meta.tail`'i kısalt (END = son kelime + tail); finish.py `-shortest` ile videoda keser.
+- Cümleler arası uzun boşlukta enerji varsa (RMS > 0,05) TTS senaryoda olmayan bir tekrar eklemiş olabilir (uzun-2023-09: 16–20,5 sn "biri 1999'da" ×2; Whisper ile doğrulandı). Ses yeniden üretilemiyorsa sound.json `"voice_mute": [[a, b], …]` ile miksten sustur (uzun-2023-09 tools/audio.py'de var; başka projeye gerekirse o dosyadan kopyala).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -250,6 +251,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-2023-06-fay: hazır (11.12 15:04)
 - uzun-2023-07-neden-yine: hazır (11.12 15:07)
 - uzun-2023-08-ne-yapabilirsin: hazır (11.12 15:09)
+- uzun-2023-09-anma-kapanis: hazır (11.12 15:13)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
