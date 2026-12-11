@@ -249,6 +249,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-2023-05-asrin-felaketi: hazır (11.12 15:02)
 - uzun-2023-06-fay: hazır (11.12 15:04)
 - uzun-2023-07-neden-yine: hazır (11.12 15:07)
+- uzun-2023-08-ne-yapabilirsin: hazır (11.12 15:09)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
