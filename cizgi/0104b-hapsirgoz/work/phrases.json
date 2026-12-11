@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Hapşırırken gözünü açık tutarsan gözün fırlar mı?",
+  "s": 0.09,
+  "e": 2.76,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Hayır,",
+  "s": 3.12,
+  "e": 3.32,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "bu bir efsane.",
+  "s": 3.68,
+  "e": 4.48,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Göz kapakların hapşırırken refleksle kapanır,",
+  "s": 9.34,
+  "e": 11.7,
+  "w0": 11,
+  "w1": 15
+ },
+ {
+  "text": "ama gözünü yerinde tutan şey göz kapağı değil;",
+  "s": 11.88,
+  "e": 13.98,
+  "w0": 16,
+  "w1": 23
+ },
+ {
+  "text": "göz kasların ve göz çukurun.",
+  "s": 14.51,
+  "e": 15.88,
+  "w0": 24,
+  "w1": 28
+ },
+ {
+  "text": "Hapşırıkta gözün arkasında onu dışarı itecek bir basınç oluşmaz.",
+  "s": 17.14,
+  "e": 20.92,
+  "w0": 29,
+  "w1": 37
+ },
+ {
+  "text": "Sadece gözünü açık tutmak çok zor.",
+  "s": 21.31,
+  "e": 23.56,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "Sen hiç denedin mi?",
+  "s": 23.99,
+  "e": 24.96,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 29.17,
+  "e": 29.96,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 30.3,
+  "e": 30.82,
+  "w0": 50,
+  "w1": 51
+ }
+]

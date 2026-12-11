@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Hapşırırken göz kırpma bir reflekstir; açık tutmak gözü yerinden çıkarmaz. Kaynak: Library of Congress Everyday Mysteries
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — odada hapşıran adam, "HAPŞU!" patlaması; "HAPŞIRIRKEN GÖZÜNÜ AÇIK TUTSAN GÖZÜN FIRLAR MI?"
+- myth — kollar kavuşmuş adam, "HAYIR! EFSANE" damgası; sessiz arada hapşırık tekrarı "PEKİ NEDEN FIRLAMAZ?" + dönen göz modeli "GÖZÜ YERİNDE NE TUTAR?"
+- hold — hapşırıkta göz kapağı kapanır; göz modeli: kaslar + göz çukuru, "KAPAK DEĞİL" + maddeler
+- press — gözün arkası, basınç oku belirmez, "GÖZÜN ARKASINDA BASINÇ YOK"
+- hard — zorlanan adam yakın plan, "AÇIK TUTMAK ÇOK ZOR"
+- you — "SEN HİÇ DENEDİN Mİ?"; sessiz arada deneme: "GÖZLER AÇIK… 3 2 1" → "HAPŞU!" → "KAPANDI!"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

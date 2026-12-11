@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 35.00 sn · 52 kelime · 11 parça · Whisper eşleşen 52/52
+  P00   0.09-  2.76  kare    3-  83  w0-6  Hapşırırken gözünü açık tutarsan gözün fırlar mı?
+  P01   3.12-  3.32  kare   94- 100  w7-7  Hayır,
+  P02   3.68-  4.48  kare  110- 134  w8-10  bu bir efsane.
+  P03   9.34- 11.70  kare  280- 351  w11-15  Göz kapakların hapşırırken refleksle kapanır,
+  P04  11.88- 13.98  kare  356- 419  w16-23  ama gözünü yerinde tutan şey göz kapağı değil;
+  P05  14.51- 15.88  kare  435- 476  w24-28  göz kasların ve göz çukurun.
+  P06  17.14- 20.92  kare  514- 628  w29-37  Hapşırıkta gözün arkasında onu dışarı itecek bir basınç oluşmaz.
+  P07  21.31- 23.56  kare  639- 707  w38-43  Sadece gözünü açık tutmak çok zor.
+  P08  23.99- 24.96  kare  720- 749  w44-47  Sen hiç denedin mi?
+  P09  29.17- 29.96  kare  875- 899  w48-49  Yorumlara yaz,
+  P10  30.30- 30.82  kare  909- 925  w50-51  takip et.
+toplam kare (30 fps): 1080
