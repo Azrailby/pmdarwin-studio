@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Hapşırık kalp ritmini anlık değiştirebilir ama kalbi durdurmaz. Kaynak: Library of Congress Everyday Mysteries, Cleveland Clinic
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — salonda hapşıran adam, "HAPŞU!" patlaması, altta düzleşen EKG şeridi; "HAPŞIRIRKEN KALBİN DURUR MU?"
+- no — rahatlayan adam, "HAYIR!" damgası
+- chest — büyük kalp modeli, göğüs basıncı okları; EKG yavaşlayıp hızlanır
+- pause — adam elini göğsüne koyar, "DURAKLAMA GİBİ HİSSEDERSİN"
+- beat — kalp kıvılcımlarla atmaya devam eder, EKG düzenli, "KALBİN DURMAZ · ELEKTRİK SİSTEMİ ÇALIŞIR"
+- bless — arkadaşı "ÇOK YAŞA!" der, "KALBİ GERİ GETİRMEK İÇİN DEĞİL" damgası
+- you — "SEN BUNU DUYMUŞ MUYDUN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

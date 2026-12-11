@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Hapşırırken kalbin bir anlığına durur mu?",
+  "s": 0.06,
+  "e": 2.8,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Hayır.",
+  "s": 3.26,
+  "e": 3.44,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "Hapşırıkta göğsünün içindeki basınç birden değişir;",
+  "s": 3.95,
+  "e": 6.9,
+  "w0": 7,
+  "w1": 12
+ },
+ {
+  "text": "kalbinin ritmi bir an yavaşlayıp hızlanabilir.",
+  "s": 7.35,
+  "e": 10.02,
+  "w0": 13,
+  "w1": 18
+ },
+ {
+  "text": "Bunu bir duraklama gibi hissedebilirsin.",
+  "s": 10.45,
+  "e": 12.54,
+  "w0": 19,
+  "w1": 23
+ },
+ {
+  "text": "Ama kalbin durmaz,",
+  "s": 12.89,
+  "e": 13.98,
+  "w0": 24,
+  "w1": 26
+ },
+ {
+  "text": "elektrik sistemi çalışmaya devam eder.",
+  "s": 14.13,
+  "e": 16.12,
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "text": "Yani çok yaşa demek,",
+  "s": 16.51,
+  "e": 17.52,
+  "w0": 32,
+  "w1": 35
+ },
+ {
+  "text": "kalbini geri getirmek için değil.",
+  "s": 18.04,
+  "e": 19.52,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "Sen bunu duymuş muydun?",
+  "s": 19.91,
+  "e": 21.24,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.11,
+  "e": 22.92,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 23.35,
+  "e": 23.9,
+  "w0": 47,
+  "w1": 48
+ }
+]

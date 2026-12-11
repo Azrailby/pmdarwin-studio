@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.69 sn · 49 kelime · 12 parça · Whisper eşleşen 49/49
+  P00   0.06-  2.80  kare    2-  84  w0-5  Hapşırırken kalbin bir anlığına durur mu?
+  P01   3.26-  3.44  kare   98- 103  w6-6  Hayır.
+  P02   3.95-  6.90  kare  118- 207  w7-12  Hapşırıkta göğsünün içindeki basınç birden değişir;
+  P03   7.35- 10.02  kare  220- 301  w13-18  kalbinin ritmi bir an yavaşlayıp hızlanabilir.
+  P04  10.45- 12.54  kare  314- 376  w19-23  Bunu bir duraklama gibi hissedebilirsin.
+  P05  12.89- 13.98  kare  387- 419  w24-26  Ama kalbin durmaz,
+  P06  14.13- 16.12  kare  424- 484  w27-31  elektrik sistemi çalışmaya devam eder.
+  P07  16.51- 17.52  kare  495- 526  w32-35  Yani çok yaşa demek,
+  P08  18.04- 19.52  kare  541- 586  w36-40  kalbini geri getirmek için değil.
+  P09  19.91- 21.24  kare  597- 637  w41-44  Sen bunu duymuş muydun?
+  P10  22.11- 22.92  kare  663- 688  w45-46  Yorumlara yaz,
+  P11  23.35- 23.90  kare  700- 717  w47-48  takip et.
+toplam kare (30 fps): 891
