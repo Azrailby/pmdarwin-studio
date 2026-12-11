@@ -1,0 +1,83 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 28.4,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 27.6,
+  "sting": false,
+  "level_db": -20.0
+ },
+ "sfx": [
+  {
+   "t": 0.04,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 1.14,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 1.65,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 2.34,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 3.15,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 3.81,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 4.61,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 5.23,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 5.65,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 6.46,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 7.18,
+   "kind": "tick",
+   "gain_db": -20
+  },
+  {
+   "t": 21.95,
+   "kind": "whoosh",
+   "gain_db": -18
+  },
+  {
+   "t": 24.74,
+   "kind": "rumble",
+   "gain_db": -16
+  },
+  {
+   "t": 26.2,
+   "kind": "rumble",
+   "gain_db": -15
+  }
+ ]
+}

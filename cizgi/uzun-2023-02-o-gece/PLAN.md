@@ -11,3 +11,15 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Gece çizimi: Güneydoğu'da karla kaplı dağlar, uyuyan şehir ışıkları. Haritada 11 il adı okunurken tek tek yanar. Bir apartman cephesi, pencerende ışık. 1999 cümlesinde kısa, soluk bir TV kesiti (1999 belgeselindeki Marmara haritası). Son cümlede kamera zeminin altına iner: kesit, kaya katmanları, gerilen bloklar.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-02-o-gece.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Kahramanmaraş, Hatay, … Elazığ. | Güneydoğu haritası (gece), her il adı okunurken o ilin ışıkları yanar; '6 ŞUBAT 2023 · GECE' |
+| Sen bu şehirlerden birindesin. | Karlı dağlar önünde uyuyan şehir, havadan, kar yağışı |
+| Belki yeni bir sitede, | Yüksek, açık renk site kuleleri, 'YENİ SİTE' |
+| belki 30 yıllık bir apartmanda. | Eski 5 katlı apartman, kamera ışığı yanan pencerene yaklaşır, '30 YILLIK' |
+| 1999'u hatırlıyorsun, haberlerde izlemiştin. | Karanlık oturma odası, TV'de soluk 1999 haberi (Marmara haritası, '17 AĞUSTOS 1999') |
+| Ama o, başka bir faydı. Başka bir yerdeydi. | Türkiye haritası: Kuzey Anadolu Fayı soluk '1999 · GÖLCÜK' → kamera güneydoğuya, '2023' bölgesi; 'BAŞKA BİR FAY' / 'BAŞKA BİR YER' |
+| Ayaklarının altında ise yüzlerce kilometrelik bir kırık, | Kamera yerin altına iner: karlı yüzey, kaya katmanları kesiti, derinlik cetveli |
+| yüzyıllardır sessizce bekliyor. | İki kaya bloğu, zıt oklar, gerilim çubuğu dolar, fay çizgisi kızarır; 'YÜZLERCE KM' |
