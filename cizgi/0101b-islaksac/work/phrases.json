@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Islak saçla dışarı çıkarsan hasta olur musun?",
+  "s": 0.04,
+  "e": 2.5,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Annen kızacak ama bilim başka diyor.",
+  "s": 2.9,
+  "e": 4.76,
+  "w0": 7,
+  "w1": 12
+ },
+ {
+  "text": "Soğuk algınlığını soğuk değil,",
+  "s": 8.08,
+  "e": 9.6,
+  "w0": 13,
+  "w1": 16
+ },
+ {
+  "text": "virüsler yapar.",
+  "s": 9.96,
+  "e": 10.76,
+  "w0": 17,
+  "w1": 18
+ },
+ {
+  "text": "Ortamda virüs yoksa,",
+  "s": 11.07,
+  "e": 12.42,
+  "w0": 19,
+  "w1": 21
+ },
+ {
+  "text": "ıslak saçla dışarı çıksan bile nezle olmazsın.",
+  "s": 12.79,
+  "e": 15.54,
+  "w0": 22,
+  "w1": 28
+ },
+ {
+  "text": "Üşümek savunmanı biraz zayıflatabilir ama hastalığı getiren virüstür.",
+  "s": 15.9,
+  "e": 19.9,
+  "w0": 29,
+  "w1": 36
+ },
+ {
+  "text": "Kışın daha çok hastalanmamızın sebebi,",
+  "s": 20.25,
+  "e": 22.62,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "kapalı odalarda birbirimize yakın olmamız.",
+  "s": 23.13,
+  "e": 25.34,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Sen saçını kurutur muydun?",
+  "s": 25.78,
+  "e": 27.16,
+  "w0": 47,
+  "w1": 50
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 27.5,
+  "e": 28.48,
+  "w0": 51,
+  "w1": 52
+ },
+ {
+  "text": "takip et.",
+  "s": 28.85,
+  "e": 29.34,
+  "w0": 53,
+  "w1": 54
+ }
+]

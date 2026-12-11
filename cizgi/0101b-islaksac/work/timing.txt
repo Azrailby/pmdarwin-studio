@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.85 sn · 55 kelime · 12 parça · Whisper eşleşen 55/55
+  P00   0.04-  2.50  kare    1-  75  w0-6  Islak saçla dışarı çıkarsan hasta olur musun?
+  P01   2.90-  4.76  kare   87- 143  w7-12  Annen kızacak ama bilim başka diyor.
+  P02   8.08-  9.60  kare  242- 288  w13-16  Soğuk algınlığını soğuk değil,
+  P03   9.96- 10.76  kare  299- 323  w17-18  virüsler yapar.
+  P04  11.07- 12.42  kare  332- 373  w19-21  Ortamda virüs yoksa,
+  P05  12.79- 15.54  kare  384- 466  w22-28  ıslak saçla dışarı çıksan bile nezle olmazsın.
+  P06  15.90- 19.90  kare  477- 597  w29-36  Üşümek savunmanı biraz zayıflatabilir ama hastalığı getiren virüstür.
+  P07  20.25- 22.62  kare  608- 679  w37-41  Kışın daha çok hastalanmamızın sebebi,
+  P08  23.13- 25.34  kare  694- 760  w42-46  kapalı odalarda birbirimize yakın olmamız.
+  P09  25.78- 27.16  kare  773- 815  w47-50  Sen saçını kurutur muydun?
+  P10  27.50- 28.48  kare  825- 854  w51-52  Yorumlara yaz,
+  P11  28.85- 29.34  kare  866- 880  w53-54  takip et.
+toplam kare (30 fps): 1016
