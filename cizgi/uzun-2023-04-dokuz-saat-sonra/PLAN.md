@@ -11,3 +11,17 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: Gün ışığı, karlı sokak, battaniyeye sarılı siluetler (yüz yok), uzakta çadırlar. Saat 13:24'e döner. Haritada kuzeyde ikinci kırmızı çizgi (Elbistan). İki saat yan yana: 04:17 ve 13:24. Son cümlede çatlak ama ayakta bir bina, ikinci sarsıntıda yavaşça katlanır (insan yok).
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-04-dokuz-saat-sonra.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Sabah olmuş. | Gün ışığı, karlı sokak, çatlak binalar, uzakta çadırlar; '6 ŞUBAT · SABAH' |
+| Sokaktasın. Üşüyorsun. | Battaniyeye sarılı silüetler (yüz yok), kar |
+| Artçılar bitmiyor, ama … düşünüyorsun. | Hafif sarsıntı, silüetler çatlak binaya bakar; 'ARTÇILAR' |
+| Saat 13.24. | Sokak saati yakın plan, ibreler 13:24'e gelir, '13:24' |
+| Bu kez merkez üssü Elbistan. Büyüklüğü 7,6. | Harita: 04:17 Pazarcık kırığı soluk; kuzeyde ikinci kırmızı çizgi (Elbistan) iki yöne açılır; 'BÜYÜKLÜK 7,6' |
+| Bu bir artçı değil. Başka bir fay kolunda, bağımsız ikinci bir büyük deprem. | 'ARTÇI DEĞİL' damgası, 'AYRI FAY KOLU' |
+| Aynı gün, dokuz saat arayla, iki büyük deprem. | İki saat yan yana 04:17 · 13:24, '9 SAAT' köprüsü |
+| Bilim insanları için bile çok nadir görülen bir olay. | Sismogram şeridi: iki büyük patlama (04:17, 13:24), 'ÇOK NADİR' |
+| İkinci deprem yaklaşık 45 saniye sürdü. | Çatlak ama ayakta bina sarsılır, saniye sayacı, '≈ 45 SANİYE' (müzik yok) |
+| İlk depremde hasar alıp … bu ikinci sarsıntıda yıkıldı. | Aynı bina 'sarsıntıda' yavaşça katlanır, toz kalkar (insan yok) |

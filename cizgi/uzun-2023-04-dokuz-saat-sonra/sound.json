@@ -1,0 +1,68 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 36.84,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 26.47,
+  "sting": false,
+  "level_db": -20.0
+ },
+ "sfx": [
+  {
+   "t": 3.09,
+   "kind": "rumble",
+   "gain_db": -16
+  },
+  {
+   "t": 7.96,
+   "kind": "tick",
+   "gain_db": -14
+  },
+  {
+   "t": 8.2,
+   "kind": "tick",
+   "gain_db": -14
+  },
+  {
+   "t": 15.12,
+   "kind": "stamp",
+   "gain_db": -12
+  },
+  {
+   "t": 26.77,
+   "kind": "quake",
+   "gain_db": -12
+  },
+  {
+   "t": 28.1,
+   "kind": "quake",
+   "gain_db": -12
+  },
+  {
+   "t": 28.78,
+   "kind": "quake",
+   "gain_db": -13
+  },
+  {
+   "t": 31.22,
+   "kind": "rumble",
+   "gain_db": -15
+  },
+  {
+   "t": 33.2,
+   "kind": "quake",
+   "gain_db": -10
+  },
+  {
+   "t": 33.9,
+   "kind": "crash",
+   "gain_db": -11
+  },
+  {
+   "t": 35.64,
+   "kind": "rumble",
+   "gain_db": -15
+  }
+ ]
+}

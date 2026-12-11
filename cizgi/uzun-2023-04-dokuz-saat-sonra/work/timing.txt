@@ -1,0 +1,20 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 35.82 sn · 75 kelime · 18 parça · Whisper eşleşen 75/75
+  P00   0.04-  0.68  kare    1-  20  w0-1  Sabah olmuş.
+  P01   1.15-  1.78  kare   34-  53  w2-2  Sokaktasın.
+  P02   2.12-  2.64  kare   64-  79  w3-3  Üşüyorsun.
+  P03   3.09-  4.10  kare   93- 123  w4-5  Artçılar bitmiyor,
+  P04   4.45-  6.48  kare  134- 194  w6-10  ama en kötüsünün geçtiğini düşünüyorsun.
+  P05   6.94-  8.92  kare  208- 268  w11-16  Saat 13.24.
+  P06  10.76- 12.20  kare  323- 366  w17-21  Bu kez merkez üssü Elbistan.
+  P07  13.10- 14.50  kare  393- 435  w22-25  Büyüklüğü 7,6.
+  P08  14.85- 15.70  kare  446- 471  w26-29  Bu bir artçı değil.
+  P09  16.86- 18.14  kare  506- 544  w30-33  Başka bir fay kolunda,
+  P10  18.45- 20.10  kare  554- 603  w34-38  bağımsız ikinci bir büyük deprem.
+  P11  20.47- 20.92  kare  614- 628  w39-40  Aynı gün,
+  P12  21.15- 22.16  kare  634- 665  w41-43  dokuz saat arayla,
+  P13  22.37- 23.22  kare  671- 697  w44-46  iki büyük deprem.
+  P14  23.56- 26.42  kare  707- 793  w47-55  Bilim insanları için bile çok nadir görülen bir olay.
+  P15  26.77- 29.22  kare  803- 877  w56-62  İkinci deprem yaklaşık 45 saniye sürdü.
+  P16  30.47- 33.74  kare  914-1012  w63-70  İlk depremde hasar alıp ayakta kalan bazı binalar,
+  P17  34.07- 35.44  kare 1022-1063  w71-74  bu ikinci sarsıntıda yıkıldı.
+toplam kare (30 fps): 1105
