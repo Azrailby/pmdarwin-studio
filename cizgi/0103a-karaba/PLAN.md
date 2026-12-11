@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Karla tıkanan egzoz araç içine CO doldurur; saatte ~10 dk çalıştırıp camı aralamak önerilir. Kaynak: ABD Ulusal Hava Durumu Servisi, CDC
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — gece karda gömülü araba, egzozdan gaz, içeride tedirgin sürücü; 3 satır kanca sorusu
+- danger — arabanın arkası: egzoz kar yığınının içinde, "ASIL TEHLİKE" damgası, "EGZOZ KARDA!"
+- fill — CO molekülleri arabanın yanından kabine dolar, "EGZOZ TIKANIRSA · CO İÇERİ DOLAR"
+- sleep — cam arkasında sürücü uyuklar, ekran kararır, "KOKUSU YOK · FARK ETMEDEN UYURSUN"
+- advice — kürekle egzozu temizler, "10 DK / SAAT", cam aralanır + 3 madde
+- you — "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

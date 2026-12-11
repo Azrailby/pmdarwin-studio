@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.62 sn · 48 kelime · 12 parça · Whisper eşleşen 48/48
+  P00   0.06-  1.22  kare    2-  37  w0-2  Karda mahsur kaldın,
+  P01   1.36-  3.08  kare   41-  92  w3-6  ısınmak için motoru çalıştırdın.
+  P02   3.38-  5.08  kare  101- 152  w7-10  Asıl tehlike burada başlıyor.
+  P03   5.44-  7.16  kare  163- 215  w11-14  Egzoz borusu karla tıkanırsa,
+  P04   7.43-  9.64  kare  223- 289  w15-18  karbonmonoksit arabanın içine dolar.
+  P05   9.96- 10.50  kare  299- 315  w19-20  Kokusu yok;
+  P06  10.83- 12.10  kare  325- 363  w21-23  fark etmeden uyuyakalırsın.
+  P07  15.37- 18.58  kare  461- 557  w24-30  Motoru çalıştıracaksan önce egzozun önündeki karı temizle,
+  P08  19.04- 22.42  kare  571- 673  w31-39  saatte sadece on dakika çalıştır ve camı biraz arala.
+  P09  22.77- 23.90  kare  683- 717  w40-43  Sen olsan ne yapardın?
+  P10  24.25- 24.98  kare  728- 749  w44-45  Yorumlara yaz,
+  P11  25.30- 25.80  kare  759- 774  w46-47  takip et.
+toplam kare (30 fps): 829
