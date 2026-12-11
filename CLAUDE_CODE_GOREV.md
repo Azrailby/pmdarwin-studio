@@ -75,6 +75,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - Sessiz aralar (cümleler arası 3–5 sn) tek çekimi uzatır: PLAN girdisine üçüncü değer olarak saniye kaydırması ver (`[10, "desk2", -3.7]`) ve araya ikinci açı koy (uzun-1999-01, 07).
 - `ses_uret.py` 10 dk'yı aşabilir; 10 dk zaman aşımıyla öldürülürse ses/timing yazılmış ama Whisper hizalaması yapılmamış olur ("Whisper hizalama" satırı yok) → ffmpeg'i PATH'e ekleyip yalnız `zamanla.py`'yi çalıştır, sesi yeniden üretme (uzun-1999-08).
 - Çok kartlı/kelime sayan 2D panolar kamera yaklaşınca kenardan kırpılır (z 5,55'te ~%10): içeriği tuvalin orta %80'inde tut (uzun-1999-05 proje paftası).
+- `words.json` kelimeleri SÖYLENDİĞİ gibidir ("on bir" = 2 kelime); okunus.json rakamları yalnız phrases/altyazıda. PLAN/WF indekslerini words.json'dan say, script.txt'den değil (uzun-2023-01).
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -240,6 +241,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-1999-09-ne-yapmali: hazır (10.12 19:33)
 - uzun-1999-10-anma: hazır (10.12 19:34)
 - uzun-1999-08-istanbul: hazır (10.12 20:07)
+- uzun-2023-01-acilis: hazır (11.12 10:40)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
