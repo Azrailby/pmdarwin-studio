@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Jüpiter'in katı yüzeyi yok; Galileo sondası atmosferde ~58 dk veri gönderdi. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — turuncu Jüpiter bulutlarının arasından düşen astronot, "JÜPİTER'E DÜŞSEN NEREYE VARIRSIN?", "BASACAK YER YOK"
+- gas — uzaydan dönen bantlı Jüpiter, "BİR GAZ DEVİ", "KATI YÜZEY YOK" damgası
+- fall — bulutlar hızla yukarı akar, derinlik sayacı (-km)
+- crush — sonda kızarıp ezilir, ekran kızıllaşır, basınç çubuğu
+- galileo — paraşütlü Galileo sondası sinyal halkaları yayar, "≈ 1 SAAT", sonra "SİNYAL YOK"
+- you — "SEN BU YOLCULUĞA ÇIKAR MIYDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

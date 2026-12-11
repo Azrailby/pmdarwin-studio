@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.88 sn · 50 kelime · 10 parça · Whisper eşleşen 48/50
+  P00   0.05-  3.12  kare    2-  94  w0-6  Jüpiter'e düşersen ayağını basacak bir yer bulamazsın.
+  P01   5.37-  6.96  kare  161- 209  w7-11  Çünkü Jüpiter bir gaz devi;
+  P02   7.39-  8.38  kare  222- 251  w12-15  katı bir yüzeyi yok.
+  P03   8.73- 10.86  kare  262- 326  w16-20  Bulutların arasından düşmeye devam edersin.
+  P04  11.77- 13.84  kare  353- 415  w21-25  Basınç ve sıcaklık giderek artar,
+  P05  14.12- 16.04  kare  424- 481  w26-31  sonunda uzay aracı bile ezilip erir.
+  P06  17.63- 22.04  kare  529- 661  w32-40  Galileo sondası Jüpiter'e daldıktan yaklaşık 1 saat sonra sustu.
+  P07  23.66- 25.36  kare  710- 761  w41-45  Sen bu yolculuğa çıkar mıydın?
+  P08  25.72- 26.62  kare  772- 799  w46-47  Yorumlara yaz,
+  P09  27.04- 27.58  kare  811- 827  w48-49  takip et.
+toplam kare (30 fps): 867

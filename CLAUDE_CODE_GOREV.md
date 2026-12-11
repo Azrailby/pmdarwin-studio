@@ -263,6 +263,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0103c-venus: hazır (11.12 20:15)
 - 0104a-karyemek: hazır (11.12 20:16)
 - 0104b-hapsirgoz: hazır (11.12 20:17)
+- 0104c-jupiter: hazır (11.12 20:19)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
