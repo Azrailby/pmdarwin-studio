@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Saat 04.17.",
+  "s": 0.09,
+  "e": 1.72,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Merkez üssü Pazarcık.",
+  "s": 2.08,
+  "e": 3.28,
+  "w0": 5,
+  "w1": 7
+ },
+ {
+  "text": "Bu deprem tek bir sarsıntı gibi gelmiyor.",
+  "s": 3.67,
+  "e": 5.82,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Fay önce küçük bir parçada kırılıyor,",
+  "s": 6.26,
+  "e": 8.14,
+  "w0": 15,
+  "w1": 20
+ },
+ {
+  "text": "sonra kırılma iki yöne birden koşmaya başlıyor:",
+  "s": 8.43,
+  "e": 10.84,
+  "w0": 21,
+  "w1": 27
+ },
+ {
+  "text": "Kuzeydoğuya Malatya'ya doğru,",
+  "s": 10.84,
+  "e": 12.86,
+  "w0": 28,
+  "w1": 30
+ },
+ {
+  "text": "güneybatıya Hatay'a doğru.",
+  "s": 13.08,
+  "e": 14.44,
+  "w0": 31,
+  "w1": 33
+ },
+ {
+  "text": "Yani sen hangi şehirdeysen,",
+  "s": 15.75,
+  "e": 17.28,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "deprem sana doğru ilerliyor.",
+  "s": 17.4,
+  "e": 18.64,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Uzmanlara göre yıkıcı dalga Hatay'a yaklaşık 50 saniye sonra ulaştı.",
+  "s": 19.12,
+  "e": 23.26,
+  "w0": 42,
+  "w1": 51
+ },
+ {
+  "text": "Sarsıntı orada bittiğinde,",
+  "s": 23.62,
+  "e": 25.08,
+  "w0": 52,
+  "w1": 54
+ },
+ {
+  "text": "deprem başlayalı neredeyse bir dakika olmuştu.",
+  "s": 25.78,
+  "e": 28.0,
+  "w0": 55,
+  "w1": 60
+ }
+]

@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.33 sn · 61 kelime · 12 parça · Whisper eşleşen 57/61
+  P00   0.09-  1.72  kare    3-  52  w0-4  Saat 04.17.
+  P01   2.08-  3.28  kare   62-  98  w5-7  Merkez üssü Pazarcık.
+  P02   3.67-  5.82  kare  110- 175  w8-14  Bu deprem tek bir sarsıntı gibi gelmiyor.
+  P03   6.26-  8.14  kare  188- 244  w15-20  Fay önce küçük bir parçada kırılıyor,
+  P04   8.43- 10.84  kare  253- 325  w21-27  sonra kırılma iki yöne birden koşmaya başlıyor:
+  P05  10.84- 12.86  kare  325- 386  w28-30  Kuzeydoğuya Malatya'ya doğru,
+  P06  13.08- 14.44  kare  392- 433  w31-33  güneybatıya Hatay'a doğru.
+  P07  15.75- 17.28  kare  472- 518  w34-37  Yani sen hangi şehirdeysen,
+  P08  17.40- 18.64  kare  522- 559  w38-41  deprem sana doğru ilerliyor.
+  P09  19.12- 23.26  kare  574- 698  w42-51  Uzmanlara göre yıkıcı dalga Hatay'a yaklaşık 50 saniye sonra ulaştı.
+  P10  23.62- 25.08  kare  709- 752  w52-54  Sarsıntı orada bittiğinde,
+  P11  25.78- 28.00  kare  773- 840  w55-60  deprem başlayalı neredeyse bir dakika olmuştu.
+toplam kare (30 fps): 880

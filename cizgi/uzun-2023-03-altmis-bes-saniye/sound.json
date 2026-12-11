@@ -1,0 +1,27 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 29.4,
+ "music": {"style": "mystery", "start": 25.8, "stop": 29.1, "sting": false, "level_db": -20.0},
+ "sfx": [
+  {"t": 0.1, "kind": "tick", "gain_db": -12},
+  {"t": 1.1, "kind": "tick", "gain_db": -12},
+  {"t": 2.0, "kind": "rumble", "gain_db": -12},
+  {"t": 3.6, "kind": "rumble", "gain_db": -9},
+  {"t": 5.4, "kind": "quake", "gain_db": -8},
+  {"t": 7.6, "kind": "quake", "gain_db": -7},
+  {"t": 9.0, "kind": "whoosh", "gain_db": -18},
+  {"t": 10.0, "kind": "quake", "gain_db": -6},
+  {"t": 12.4, "kind": "quake", "gain_db": -6},
+  {"t": 14.8, "kind": "quake", "gain_db": -4},
+  {"t": 15.7, "kind": "door", "gain_db": -8},
+  {"t": 16.0, "kind": "door", "gain_db": -9},
+  {"t": 16.4, "kind": "glass", "gain_db": -6},
+  {"t": 16.7, "kind": "crash", "gain_db": -9},
+  {"t": 17.2, "kind": "quake", "gain_db": -3},
+  {"t": 19.5, "kind": "quake", "gain_db": -4},
+  {"t": 21.9, "kind": "quake", "gain_db": -5},
+  {"t": 24.2, "kind": "quake", "gain_db": -7},
+  {"t": 24.9, "kind": "click", "gain_db": -6},
+  {"t": 26.5, "kind": "rumble", "gain_db": -12}
+ ]
+}

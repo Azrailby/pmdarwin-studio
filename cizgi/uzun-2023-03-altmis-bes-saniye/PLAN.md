@@ -11,3 +11,18 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: 1999'daki sarsıntı sahnesi diliyle: oda sarsılır, çizim sade, müzik yok, yalnız derin uğultu. Sonra harita: Pazarcık'tan iki yöne yayılan kırmızı kırılma çizgisi (kuzeydoğu→Malatya, güneybatı→Hatay), yanında akan saniye sayacı. Ekran yazısı (küçük): 'AFAD: 7,7 · USGS: 7,8 · Etkili süre: ~65 sn'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-03-altmis-bes-saniye.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| Saat 04.17. | Kış odası duvar saati yakın plan, akrep 04:17'ye gelir; '04:17' |
+| Merkez üssü Pazarcık. | Komodindeki su bardağı titrer, yüzey dalgalanır; 'MERKEZ ÜSSÜ: PAZARCIK'; saniye sayacı başlar |
+| Bu deprem tek bir sarsıntı gibi gelmiyor. | Yatakta doğrulan silüet, oda sallanmaya başlar |
+| Fay önce küçük bir parçada kırılıyor, sonra … iki yöne birden … | Harita: Pazarcık'ta küçük kırık, sonra iki yöne koşan kırmızı çizgi; 'İKİ YÖNE BİRDEN'; köşede 'AFAD: 7,7 · USGS: 7,8 · Etkili süre: ~65 sn' |
+| Kuzeydoğuya Malatya'ya doğru, | Kamera kuzeydoğu koluna, Malatya etiketi |
+| güneybatıya Hatay'a doğru. | Kamera güneybatıya döner, kırık Hatay'a uzanır |
+| Yani sen hangi şehirdeysen, | Dolap kapakları açılır, bardaklar düşer (müzik yok, uğultu) |
+| deprem sana doğru ilerliyor. | Odanın ortasında ayakta sallanan silüet |
+| Uzmanlara göre … Hatay'a yaklaşık 50 saniye sonra ulaştı. | Harita güneybatıya iner, Hatay halkası yanar; '≈ 50 SANİYE' |
+| Sarsıntı orada bittiğinde, | Sallanan tavan lambası titreyip söner |
+| deprem başlayalı neredeyse bir dakika olmuştu. | Karanlık oda, sayaç 65'e ulaşır; '≈ 1 DAKİKA' |
