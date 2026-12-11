@@ -1,0 +1,121 @@
+[
+ {
+  "text": "1999'dan sonra çok şey değişmişti.",
+  "s": 0.04,
+  "e": 2.52,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Deprem sigortası,",
+  "s": 3.95,
+  "e": 5.04,
+  "w0": 9,
+  "w1": 10
+ },
+ {
+  "text": "Yapı Denetimi Kanunu,",
+  "s": 5.29,
+  "e": 6.46,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "yeni yönetmelikler.",
+  "s": 6.66,
+  "e": 7.74,
+  "w0": 14,
+  "w1": 15
+ },
+ {
+  "text": "Peki neden yine bu kadar yıkım oldu?",
+  "s": 8.08,
+  "e": 10.18,
+  "w0": 16,
+  "w1": 22
+ },
+ {
+  "text": "Cevabın bir kısmı depremin kendisinde:",
+  "s": 12.64,
+  "e": 14.7,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "İki büyük deprem,",
+  "s": 14.7,
+  "e": 15.56,
+  "w0": 28,
+  "w1": 30
+ },
+ {
+  "text": "çok geniş bir alan,",
+  "s": 15.66,
+  "e": 16.48,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "kayan zemin.",
+  "s": 16.71,
+  "e": 17.18,
+  "w0": 35,
+  "w1": 36
+ },
+ {
+  "text": "Ama AFAD'ın raporu açık konuşuyor:",
+  "s": 18.74,
+  "e": 20.9,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Yönetmelik kurallarına uyulmadan yapılan binalar ciddi hasar gördü.",
+  "s": 21.38,
+  "e": 25.0,
+  "w0": 42,
+  "w1": 49
+ },
+ {
+  "text": "Bölgede zemin sıvılaşması da yaygındı.",
+  "s": 25.33,
+  "e": 27.5,
+  "w0": 50,
+  "w1": 54
+ },
+ {
+  "text": "1999 videosunun sonunda söylediğimiz cümle burada da geçerli:",
+  "s": 27.81,
+  "e": 32.64,
+  "w0": 55,
+  "w1": 66
+ },
+ {
+  "text": "Kanun,",
+  "s": 32.64,
+  "e": 33.48,
+  "w0": 67,
+  "w1": 67
+ },
+ {
+  "text": "ancak uygulandığı kadar korur.",
+  "s": 33.62,
+  "e": 35.42,
+  "w0": 68,
+  "w1": 71
+ },
+ {
+  "text": "Aynı sokakta bir bina ayakta kalırken yanındakinin yıkılması,",
+  "s": 35.76,
+  "e": 39.3,
+  "w0": 72,
+  "w1": 79
+ },
+ {
+  "text": "büyük ölçüde bu farktan kaynaklandı.",
+  "s": 39.3,
+  "e": 41.74,
+  "w0": 80,
+  "w1": 84
+ }
+]

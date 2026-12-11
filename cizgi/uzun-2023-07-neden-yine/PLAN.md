@@ -11,3 +11,16 @@ TON: Saygılı belgesel. Kan, yaralı, ceset, gerçek enkaz/insan yüzü, ağlay
 Bu bölüm için yön: 1999'un 'neden' bölümündeki şema dili: iki bina yan yana kesit; biri ayakta kalır, diğeri katlanır (insan yok). Arkada 2001 tarihli kanun kitabı. Yönetmelik kartı: doğru donatı vs eksik donatı kesiti. Sıvılaşma: kum taneleri arasında su yükselir, bina eğilir. Kimseyi hedef göstermeyen sade dil; köşede 'Kaynak: AFAD arazi raporu'.
 Rakamlar ve bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/uzun-2023-07-neden-yine.mp4 (yatay). Dosya 95 MB'ı geçerse CRF'yi yükselterek küçült (GitHub 100 MB sınırı). Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (Claude Code)
+| Söz | Çekim |
+|---|---|
+| 1999'dan sonra çok şey değişmişti. | Zaman çizgisi 1999 → 2023, noktalar yanar; 'ÇOK ŞEY DEĞİŞTİ' |
+| Deprem sigortası, Yapı Denetimi Kanunu, yeni yönetmelikler. | Üç belge sırayla gelir: DEPREM SİGORTASI kartı, 2001 tarihli kanun kitabı, yönetmelik |
+| Peki neden yine bu kadar yıkım oldu? | İki bina kesiti yan yana, 'NEDEN YİNE?' |
+| Cevabın bir kısmı depremin kendisinde: … kayan zemin. | 'DEPREMİN KENDİSİ': iki dalga, geniş alan lekesi, kayan zemin blokları |
+| Ama AFAD'ın raporu açık konuşuyor: | Arazi raporu kartı; köşede 'Kaynak: AFAD arazi raporu' |
+| Yönetmelik kurallarına uyulmadan yapılan binalar ciddi hasar gördü. | Kolon kesiti: doğru donatı vs eksik donatı |
+| Bölgede zemin sıvılaşması da yaygındı. | Kum taneleri arasında su yükselir, bina eğilir; 'ZEMİN SIVILAŞMASI' |
+| 1999 videosunun sonunda söylediğimiz cümle … korur. | '1999 belgeselinin son cümlesi:' → “KANUN, ANCAK UYGULANDIĞI KADAR KORUR.” |
+| Aynı sokakta bir bina ayakta kalırken … kaynaklandı. | Aynı sokak: soldaki bina ayakta, sağdaki katlanır (insan yok); 'FARK: UYGULAMA' |

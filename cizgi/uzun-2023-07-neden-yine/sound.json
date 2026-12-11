@@ -1,0 +1,18 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 43.27,
+ "music": {"style": "mystery", "start": 0.0, "stop": 42.9, "sting": false, "level_db": -20.0},
+ "sfx": [
+  {"t": 3.9, "kind": "paper", "gain_db": -20},
+  {"t": 5.2, "kind": "paper", "gain_db": -20},
+  {"t": 6.6, "kind": "paper", "gain_db": -20},
+  {"t": 8.0, "kind": "whoosh", "gain_db": -22},
+  {"t": 14.7, "kind": "rumble", "gain_db": -18},
+  {"t": 16.7, "kind": "rumble", "gain_db": -18},
+  {"t": 18.6, "kind": "paper", "gain_db": -18},
+  {"t": 21.3, "kind": "whoosh", "gain_db": -22},
+  {"t": 25.8, "kind": "splash", "gain_db": -22},
+  {"t": 32.6, "kind": "stamp", "gain_db": -18},
+  {"t": 38.5, "kind": "rumble", "gain_db": -16}
+ ]
+}

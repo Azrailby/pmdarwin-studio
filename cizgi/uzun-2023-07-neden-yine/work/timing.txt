@@ -1,0 +1,19 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 41.99 sn · 85 kelime · 17 parça · Whisper eşleşen 74/85
+  P00   0.04-  2.52  kare    1-  76  w0-8  1999'dan sonra çok şey değişmişti.
+  P01   3.95-  5.04  kare  118- 151  w9-10  Deprem sigortası,
+  P02   5.29-  6.46  kare  159- 194  w11-13  Yapı Denetimi Kanunu,
+  P03   6.66-  7.74  kare  200- 232  w14-15  yeni yönetmelikler.
+  P04   8.08- 10.18  kare  242- 305  w16-22  Peki neden yine bu kadar yıkım oldu?
+  P05  12.64- 14.70  kare  379- 441  w23-27  Cevabın bir kısmı depremin kendisinde:
+  P06  14.70- 15.56  kare  441- 467  w28-30  İki büyük deprem,
+  P07  15.66- 16.48  kare  470- 494  w31-34  çok geniş bir alan,
+  P08  16.71- 17.18  kare  501- 515  w35-36  kayan zemin.
+  P09  18.74- 20.90  kare  562- 627  w37-41  Ama AFAD'ın raporu açık konuşuyor:
+  P10  21.38- 25.00  kare  641- 750  w42-49  Yönetmelik kurallarına uyulmadan yapılan binalar ciddi hasar gördü.
+  P11  25.33- 27.50  kare  760- 825  w50-54  Bölgede zemin sıvılaşması da yaygındı.
+  P12  27.81- 32.64  kare  834- 979  w55-66  1999 videosunun sonunda söylediğimiz cümle burada da geçerli:
+  P13  32.64- 33.48  kare  979-1004  w67-67  Kanun,
+  P14  33.62- 35.42  kare 1009-1063  w68-71  ancak uygulandığı kadar korur.
+  P15  35.76- 39.30  kare 1073-1179  w72-79  Aynı sokakta bir bina ayakta kalırken yanındakinin yıkılması,
+  P16  39.30- 41.74  kare 1179-1252  w80-84  büyük ölçüde bu farktan kaynaklandı.
+toplam kare (30 fps): 1290
