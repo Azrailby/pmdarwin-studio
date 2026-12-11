@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Venüs'e insen birkaç saniye bile dayanamazsın.",
+  "s": 0.04,
+  "e": 2.6,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Yüzey sıcaklığı 460 °C;",
+  "s": 2.94,
+  "e": 5.04,
+  "w0": 6,
+  "w1": 11
+ },
+ {
+  "text": "kurşunu eritecek kadar sıcak.",
+  "s": 5.46,
+  "e": 6.9,
+  "w0": 12,
+  "w1": 15
+ },
+ {
+  "text": "Hava basıncı Dünya'nın 90 katı;",
+  "s": 7.26,
+  "e": 9.28,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "denizin 1 km altındaymışsın gibi ezilirsin.",
+  "s": 9.69,
+  "e": 12.32,
+  "w0": 21,
+  "w1": 26
+ },
+ {
+  "text": "Gökyüzünde sülfürik asit bulutları var.",
+  "s": 13.91,
+  "e": 16.12,
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "text": "Oraya inen en dayanıklı Sovyet robotu bile ancak 2 saat çalışabildi.",
+  "s": 18.64,
+  "e": 22.78,
+  "w0": 32,
+  "w1": 42
+ },
+ {
+  "text": "Sen Venüs'e gider miydin?",
+  "s": 23.12,
+  "e": 24.36,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.71,
+  "e": 25.48,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 25.84,
+  "e": 26.34,
+  "w0": 49,
+  "w1": 50
+ }
+]

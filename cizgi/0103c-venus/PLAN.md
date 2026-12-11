@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Venüs yüzeyi ~460 °C, basınç ~90 bar; Venera 13 yüzeyde 127 dk çalıştı. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — turuncu Venüs yüzeyinde terleyen astronot, "VENÜS'E İNSEN KAÇ SANİYE YAŞARSIN?"
+- heat — kurşun blok erir, termometre 460 °C'ye fırlar
+- press — dört yandan basınç okları, teneke kutu ezilir, "DENİZİN 1 KM ALTI GİBİ EZİLİRSİN"
+- acid — sarı sülfürik asit bulutları altında astronot, "SÜLFÜRİK ASİT BULUTU"
+- probe — Sovyet iniş robotu, sayaç 2 saate kadar sayar, ışığı söner
+- you — "SEN VENÜS'E GİDER MİYDİN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

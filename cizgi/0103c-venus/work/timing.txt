@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.65 sn · 51 kelime · 10 parça · Whisper eşleşen 48/51
+  P00   0.04-  2.60  kare    1-  78  w0-5  Venüs'e insen birkaç saniye bile dayanamazsın.
+  P01   2.94-  5.04  kare   88- 151  w6-11  Yüzey sıcaklığı 460 °C;
+  P02   5.46-  6.90  kare  164- 207  w12-15  kurşunu eritecek kadar sıcak.
+  P03   7.26-  9.28  kare  218- 278  w16-20  Hava basıncı Dünya'nın 90 katı;
+  P04   9.69- 12.32  kare  291- 370  w21-26  denizin 1 km altındaymışsın gibi ezilirsin.
+  P05  13.91- 16.12  kare  417- 484  w27-31  Gökyüzünde sülfürik asit bulutları var.
+  P06  18.64- 22.78  kare  559- 683  w32-42  Oraya inen en dayanıklı Sovyet robotu bile ancak 2 saat çalışabildi.
+  P07  23.12- 24.36  kare  694- 731  w43-46  Sen Venüs'e gider miydin?
+  P08  24.71- 25.48  kare  741- 764  w47-48  Yorumlara yaz,
+  P09  25.84- 26.34  kare  775- 790  w49-50  takip et.
+toplam kare (30 fps): 830
