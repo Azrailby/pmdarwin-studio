@@ -1,0 +1,15 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 40.47,
+ "voice_mute": [[15.8, 20.62], [37.2, 40.47]],
+ "music": {"style": "mystery", "start": 0.0, "stop": 40.0, "sting": false, "level_db": -24.0},
+ "sfx": [
+  {"t": 5.2, "kind": "whoosh", "gain_db": -24},
+  {"t": 7.9, "kind": "rumble", "gain_db": -22},
+  {"t": 10.0, "kind": "rumble", "gain_db": -22},
+  {"t": 24.4, "kind": "pop", "gain_db": -20},
+  {"t": 28.1, "kind": "whoosh", "gain_db": -24},
+  {"t": 34.9, "kind": "pop", "gain_db": -18},
+  {"t": 35.1, "kind": "bell", "gain_db": -20}
+ ]
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "text": "6 Şubat 2023'te hayatını kaybeden herkesi saygıyla anıyoruz.",
+  "s": 0.06,
+  "e": 4.14,
+  "w0": 0,
+  "w1": 10
+ },
+ {
+  "text": "İki büyük fay,",
+  "s": 5.32,
+  "e": 6.08,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "iki büyük felaket.",
+  "s": 6.46,
+  "e": 7.54,
+  "w0": 14,
+  "w1": 16
+ },
+ {
+  "text": "Biri 1999'da,",
+  "s": 7.92,
+  "e": 9.76,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "biri 2023'te.",
+  "s": 10.07,
+  "e": 11.24,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Bu kanalda 17 Ağustos 1999'u da anlattım;",
+  "s": 20.81,
+  "e": 24.18,
+  "w0": 28,
+  "w1": 39
+ },
+ {
+  "text": "izlemediysen ekranda.",
+  "s": 24.41,
+  "e": 25.76,
+  "w0": 40,
+  "w1": 41
+ },
+ {
+  "text": "Sen o gece neredeydin?",
+  "s": 28.24,
+  "e": 29.3,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yazabilirsin.",
+  "s": 29.68,
+  "e": 30.76,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "Bu video sana bir şey öğrettiyse beğen ve kanalı takip et.",
+  "s": 31.14,
+  "e": 34.8,
+  "w0": 48,
+  "w1": 58
+ },
+ {
+  "text": "Bir sonraki hikâyeyi kaçırma.",
+  "s": 35.14,
+  "e": 36.84,
+  "w0": 59,
+  "w1": 62
+ }
+]

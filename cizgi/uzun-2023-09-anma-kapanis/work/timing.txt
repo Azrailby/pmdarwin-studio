@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 39.28 sn · 63 kelime · 11 parça · Whisper eşleşen 60/63
+  P00   0.06-  4.14  kare    2- 124  w0-10  6 Şubat 2023'te hayatını kaybeden herkesi saygıyla anıyoruz.
+  P01   5.32-  6.08  kare  160- 182  w11-13  İki büyük fay,
+  P02   6.46-  7.54  kare  194- 226  w14-16  iki büyük felaket.
+  P03   7.92-  9.76  kare  238- 293  w17-22  Biri 1999'da,
+  P04  10.07- 11.24  kare  302- 337  w23-27  biri 2023'te.
+  P05  20.81- 24.18  kare  624- 725  w28-39  Bu kanalda 17 Ağustos 1999'u da anlattım;
+  P06  24.41- 25.76  kare  732- 773  w40-41  izlemediysen ekranda.
+  P07  28.24- 29.30  kare  847- 879  w42-45  Sen o gece neredeydin?
+  P08  29.68- 30.76  kare  890- 923  w46-47  Yorumlara yazabilirsin.
+  P09  31.14- 34.80  kare  934-1044  w48-58  Bu video sana bir şey öğrettiyse beğen ve kanalı takip et.
+  P10  35.14- 36.84  kare 1054-1105  w59-62  Bir sonraki hikâyeyi kaçırma.
+toplam kare (30 fps): 1209
