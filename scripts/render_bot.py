@@ -158,12 +158,36 @@ def pid_alive(pid):
         return False
 
 
+def _awaiting_render(base):
+    # READY olan ama henüz teslim/ videosu olmayan (ve YAYINDA olmayan) projeler
+    return [n for n in os.listdir(base)
+            if os.path.isfile(os.path.join(base, n, "READY"))
+            and not os.path.isfile(os.path.join(base, n, "YAYINDA"))
+            and not os.path.isfile(os.path.join(ROOT, "teslim", f"{n}.mp4"))]
+
+
+def promote_queued(base):
+    # PLAN_SIRADA.md: sırada bekleyen işler. Önceki işlerin hepsi bitip teslim edilince
+    # (yazılacak ve render edilecek iş kalmayınca) PLAN.md'ye çevrilir ve üretime girer.
+    queued = [n for n in sorted(os.listdir(base)) if os.path.isfile(os.path.join(base, n, "PLAN_SIRADA.md"))]
+    if not queued or _awaiting_render(base):
+        return []
+    for n in queued:
+        os.replace(os.path.join(base, n, "PLAN_SIRADA.md"), os.path.join(base, n, "PLAN.md"))
+    log(f"sıradaki {len(queued)} iş üretime alındı (PLAN_SIRADA → PLAN)")
+    return queued
+
+
 def pending_jobs():
     base = os.path.join(ROOT, "cizgi")
     if not os.path.isdir(base):
         return []
-    return [n for n in sorted(os.listdir(base))
+    jobs = [n for n in sorted(os.listdir(base))
             if os.path.isfile(os.path.join(base, n, "PLAN.md")) and not os.path.isfile(os.path.join(base, n, "READY"))]
+    if not jobs and promote_queued(base):
+        jobs = [n for n in sorted(os.listdir(base))
+                if os.path.isfile(os.path.join(base, n, "PLAN.md")) and not os.path.isfile(os.path.join(base, n, "READY"))]
+    return jobs
 
 
 def pending_tasks():
