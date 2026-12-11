@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.90 sn · 52 kelime · 13 parça · Whisper eşleşen 52/52
+  P00   0.09-  3.24  kare    3-  97  w0-6  Sobalı evde uyuyorsan bu tehlikeyi asla koklayamazsın.
+  P01   3.56-  5.90  kare  107- 177  w7-10  Çünkü karbonmonoksitin kokusu yok,
+  P02   6.11-  6.58  kare  183- 197  w11-12  rengi yok.
+  P03   6.95-  9.42  kare  208- 283  w13-19  Soba iyi yanmazsa ya da baca tıkalıysa,
+  P04   9.64- 11.04  kare  289- 331  w20-23  gaz sessizce odaya dolar.
+  P05  11.39- 13.44  kare  342- 403  w24-29  Uykuda baş ağrısını bile fark etmezsin;
+  P06  13.61- 15.46  kare  408- 464  w30-34  beyin yavaş yavaş oksijensiz kalır.
+  P07  16.19- 17.64  kare  486- 529  w35-37  Yatmadan sobayı söndür,
+  P08  17.93- 18.86  kare  538- 566  w38-39  bacanı temizlet,
+  P09  19.14- 21.10  kare  574- 633  w40-43  bir karbonmonoksit dedektörü tak.
+  P10  21.51- 22.76  kare  645- 683  w44-47  Sen olsan ne yapardın?
+  P11  23.20- 24.08  kare  696- 722  w48-49  Yorumlara yaz,
+  P12  24.33- 24.90  kare  730- 747  w50-51  takip et.
+toplam kare (30 fps): 868
