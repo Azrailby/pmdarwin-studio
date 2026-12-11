@@ -267,6 +267,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0105a-kapialti: hazır (11.12 20:23)
 - 0105b-hapsirkalp: hazır (11.12 20:26)
 - 0105c-notron: hazır (11.12 20:33)
+- 0106a-cig: hazır (11.12 20:35)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

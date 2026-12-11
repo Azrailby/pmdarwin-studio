@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Çığ altında kalırsan en kritik süre ilk 15 dakika.",
+  "s": 0.05,
+  "e": 3.42,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "Bu sürede kurtarılanların büyük çoğunluğu hayatta kalıyor.",
+  "s": 3.84,
+  "e": 6.66,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "Sonra şans hızla düşüyor;",
+  "s": 7.06,
+  "e": 8.42,
+  "w0": 17,
+  "w1": 20
+ },
+ {
+  "text": "çünkü kar betona döner ve nefes alacak hava azalır.",
+  "s": 8.71,
+  "e": 11.56,
+  "w0": 21,
+  "w1": 29
+ },
+ {
+  "text": "Çığ dururken elinle yüzünün önünde bir hava boşluğu aç.",
+  "s": 11.9,
+  "e": 15.2,
+  "w0": 30,
+  "w1": 38
+ },
+ {
+  "text": "Bu yüzden karda hep ekiple git ve çığ vericisi taşı.",
+  "s": 15.66,
+  "e": 18.64,
+  "w0": 39,
+  "w1": 48
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 19.04,
+  "e": 20.18,
+  "w0": 49,
+  "w1": 52
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.53,
+  "e": 21.32,
+  "w0": 53,
+  "w1": 54
+ },
+ {
+  "text": "takip et.",
+  "s": 21.54,
+  "e": 22.06,
+  "w0": 55,
+  "w1": 56
+ }
+]

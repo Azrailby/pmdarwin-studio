@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.37 sn · 57 kelime · 9 parça · Whisper eşleşen 57/57
+  P00   0.05-  3.42  kare    2- 103  w0-9  Çığ altında kalırsan en kritik süre ilk 15 dakika.
+  P01   3.84-  6.66  kare  115- 200  w10-16  Bu sürede kurtarılanların büyük çoğunluğu hayatta kalıyor.
+  P02   7.06-  8.42  kare  212- 253  w17-20  Sonra şans hızla düşüyor;
+  P03   8.71- 11.56  kare  261- 347  w21-29  çünkü kar betona döner ve nefes alacak hava azalır.
+  P04  11.90- 15.20  kare  357- 456  w30-38  Çığ dururken elinle yüzünün önünde bir hava boşluğu aç.
+  P05  15.66- 18.64  kare  470- 559  w39-48  Bu yüzden karda hep ekiple git ve çığ vericisi taşı.
+  P06  19.04- 20.18  kare  571- 605  w49-52  Sen olsan ne yapardın?
+  P07  20.53- 21.32  kare  616- 640  w53-54  Yorumlara yaz,
+  P08  21.54- 22.06  kare  646- 662  w55-56  takip et.
+toplam kare (30 fps): 702

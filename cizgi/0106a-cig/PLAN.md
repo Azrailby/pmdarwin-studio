@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Çığda ilk ~15 dk içinde çıkarılanların ~%90'ı hayatta kalıyor. Kaynak: Brugger ve ark., Nature 1994; Avalanche Canada
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — karlı yamaçta kayakçının arkasından dev çığ dalgası geliyor; "ÇIĞ ALTINDA KALSAN KAÇ DAKİKAN VAR?", "İLK 15 DAKİKA"
+- survive — kurtarıcılar kürekle kazıp kayakçıyı çıkarıyor, "%90 HAYATTA"
+- drop — sayaç ilerler, şans çubuğu düşer; kesit: kar griye döner "KAR BETONA DÖNER · HAVA AZALIR"
+- air — kar kesitinde gömülü kayakçı elini yüzünün önüne koyar, hava boşluğu açılır
+- team — üç kişilik ekip, ellerinde çığ vericisi, sinyal halkaları + maddeler
+- you — "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
