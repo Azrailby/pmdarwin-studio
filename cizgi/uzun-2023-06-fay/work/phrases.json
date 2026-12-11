@@ -1,0 +1,107 @@
+[
+ {
+  "text": "1999 videosunda Kuzey Anadolu Fayı'nı anlatmıştım.",
+  "s": 0.04,
+  "e": 3.64,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "Bu kez sahne güneydoğu:",
+  "s": 7.94,
+  "e": 9.58,
+  "w0": 10,
+  "w1": 13
+ },
+ {
+  "text": "Doğu Anadolu Fayı.",
+  "s": 9.71,
+  "e": 10.7,
+  "w0": 14,
+  "w1": 16
+ },
+ {
+  "text": "Güneyden gelen Arap Levhası kuzeye doğru itiyor.",
+  "s": 11.04,
+  "e": 13.8,
+  "w0": 17,
+  "w1": 23
+ },
+ {
+  "text": "Anadolu ise bu baskıdan kaçmak için batıya kayıyor.",
+  "s": 14.19,
+  "e": 16.86,
+  "w0": 24,
+  "w1": 31
+ },
+ {
+  "text": "Doğu Anadolu Fayı,",
+  "s": 17.25,
+  "e": 18.44,
+  "w0": 32,
+  "w1": 34
+ },
+ {
+  "text": "bu iki parçanın sürtündüğü yaklaşık 550 kilometrelik bir sınır.",
+  "s": 18.83,
+  "e": 23.06,
+  "w0": 35,
+  "w1": 45
+ },
+ {
+  "text": "O gün fay yalnızca bir parçasından değil,",
+  "s": 23.42,
+  "e": 25.7,
+  "w0": 46,
+  "w1": 52
+ },
+ {
+  "text": "birden fazla parçasından birden kırıldı.",
+  "s": 26.0,
+  "e": 28.22,
+  "w0": 53,
+  "w1": 57
+ },
+ {
+  "text": "AFAD'ın arazi raporuna göre iki depremde yaklaşık 290 ve 130 kilometrelik yüzey kırıkları oluştu.",
+  "s": 28.58,
+  "e": 35.44,
+  "w0": 58,
+  "w1": 74
+ },
+ {
+  "text": "Bazı yerlerde yer,",
+  "s": 35.8,
+  "e": 36.86,
+  "w0": 75,
+  "w1": 77
+ },
+ {
+  "text": "6,5 metreye kadar kaydı.",
+  "s": 36.86,
+  "e": 38.72,
+  "w0": 78,
+  "w1": 82
+ },
+ {
+  "text": "Karşılaştırma için:",
+  "s": 39.04,
+  "e": 40.08,
+  "w0": 83,
+  "w1": 84
+ },
+ {
+  "text": "Bu kırıkların toplamı,",
+  "s": 40.08,
+  "e": 41.5,
+  "w0": 85,
+  "w1": 87
+ },
+ {
+  "text": "1999'daki Gölcük ve Düzce depremlerinin toplamından daha uzundu.",
+  "s": 41.5,
+  "e": 46.74,
+  "w0": 88,
+  "w1": 99
+ }
+]

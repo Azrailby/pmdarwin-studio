@@ -1,0 +1,17 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 52.55 sn · 100 kelime · 15 parça · Whisper eşleşen 80/100
+  P00   0.04-  3.64  kare    1- 109  w0-9  1999 videosunda Kuzey Anadolu Fayı'nı anlatmıştım.
+  P01   7.94-  9.58  kare  238- 287  w10-13  Bu kez sahne güneydoğu:
+  P02   9.71- 10.70  kare  291- 321  w14-16  Doğu Anadolu Fayı.
+  P03  11.04- 13.80  kare  331- 414  w17-23  Güneyden gelen Arap Levhası kuzeye doğru itiyor.
+  P04  14.19- 16.86  kare  426- 506  w24-31  Anadolu ise bu baskıdan kaçmak için batıya kayıyor.
+  P05  17.25- 18.44  kare  518- 553  w32-34  Doğu Anadolu Fayı,
+  P06  18.83- 23.06  kare  565- 692  w35-45  bu iki parçanın sürtündüğü yaklaşık 550 kilometrelik bir sınır.
+  P07  23.42- 25.70  kare  703- 771  w46-52  O gün fay yalnızca bir parçasından değil,
+  P08  26.00- 28.22  kare  780- 847  w53-57  birden fazla parçasından birden kırıldı.
+  P09  28.58- 35.44  kare  857-1063  w58-74  AFAD'ın arazi raporuna göre iki depremde yaklaşık 290 ve 130 kilometrelik yüzey kırıkları oluştu.
+  P10  35.80- 36.86  kare 1074-1106  w75-77  Bazı yerlerde yer,
+  P11  36.86- 38.72  kare 1106-1162  w78-82  6,5 metreye kadar kaydı.
+  P12  39.04- 40.08  kare 1171-1202  w83-84  Karşılaştırma için:
+  P13  40.08- 41.50  kare 1202-1245  w85-87  Bu kırıkların toplamı,
+  P14  41.50- 46.74  kare 1245-1402  w88-99  1999'daki Gölcük ve Düzce depremlerinin toplamından daha uzundu.
+toplam kare (30 fps): 1607
