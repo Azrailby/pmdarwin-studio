@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.19 sn · 57 kelime · 12 parça · Whisper eşleşen 56/57
+  P00   0.05-  1.42  kare    2-  43  w0-3  Güneş şu anda sönse,
+  P01   1.81-  4.26  kare   54- 128  w4-10  sekiz dakika boyunca hiçbir şey fark etmezsin.
+  P02   4.61-  8.10  kare  138- 243  w11-19  Çünkü Güneş'in ışığı bize 8 dakika 20 saniyede ulaşıyor.
+  P03   8.49- 10.12  kare  255- 304  w20-22  Gökyüzünde gördüğün Güneş,
+  P04  10.26- 12.30  kare  308- 369  w23-27  aslında sekiz dakika önceki Güneş.
+  P05  12.66- 15.88  kare  380- 476  w28-37  Dünya da o süre boyunca eski yörüngesinde dönmeye devam eder;
+  P06  16.21- 18.80  kare  486- 564  w38-44  çünkü yerçekimindeki değişim de ışık hızıyla gelir.
+  P07  19.27- 19.56  kare  578- 587  w45-45  Sonra,
+  P08  19.94- 20.46  kare  598- 614  w46-46  karanlık.
+  P09  20.83- 22.72  kare  625- 682  w47-52  Sen o sekiz dakikada ne yapardın?
+  P10  25.21- 26.08  kare  756- 782  w53-54  Yorumlara yaz,
+  P11  26.29- 26.86  kare  789- 806  w55-56  takip et.
+toplam kare (30 fps): 846

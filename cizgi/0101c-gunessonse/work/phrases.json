@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Güneş şu anda sönse,",
+  "s": 0.05,
+  "e": 1.42,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "sekiz dakika boyunca hiçbir şey fark etmezsin.",
+  "s": 1.81,
+  "e": 4.26,
+  "w0": 4,
+  "w1": 10
+ },
+ {
+  "text": "Çünkü Güneş'in ışığı bize 8 dakika 20 saniyede ulaşıyor.",
+  "s": 4.61,
+  "e": 8.1,
+  "w0": 11,
+  "w1": 19
+ },
+ {
+  "text": "Gökyüzünde gördüğün Güneş,",
+  "s": 8.49,
+  "e": 10.12,
+  "w0": 20,
+  "w1": 22
+ },
+ {
+  "text": "aslında sekiz dakika önceki Güneş.",
+  "s": 10.26,
+  "e": 12.3,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Dünya da o süre boyunca eski yörüngesinde dönmeye devam eder;",
+  "s": 12.66,
+  "e": 15.88,
+  "w0": 28,
+  "w1": 37
+ },
+ {
+  "text": "çünkü yerçekimindeki değişim de ışık hızıyla gelir.",
+  "s": 16.21,
+  "e": 18.8,
+  "w0": 38,
+  "w1": 44
+ },
+ {
+  "text": "Sonra,",
+  "s": 19.27,
+  "e": 19.56,
+  "w0": 45,
+  "w1": 45
+ },
+ {
+  "text": "karanlık.",
+  "s": 19.94,
+  "e": 20.46,
+  "w0": 46,
+  "w1": 46
+ },
+ {
+  "text": "Sen o sekiz dakikada ne yapardın?",
+  "s": 20.83,
+  "e": 22.72,
+  "w0": 47,
+  "w1": 52
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.21,
+  "e": 26.08,
+  "w0": 53,
+  "w1": 54
+ },
+ {
+  "text": "takip et.",
+  "s": 26.29,
+  "e": 26.86,
+  "w0": 55,
+  "w1": 56
+ }
+]

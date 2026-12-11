@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Güneş ışığı Dünya'ya yaklaşık 8 dk 20 sn'de ulaşır; yerçekimi değişimi de ışık hızında yayılır. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — parkta bankta oturan adam, arkada Güneş; "GÜNEŞ BİR ANDA SÖNSE / KAÇ DAKİKA FARK ETMEZSİN?" + 8:00 sayaç
+- light — uzay: Güneş'ten Dünya'ya uzanan ışık huzmesi, sayaç 0:00→8:20
+- past — adam gökyüzündeki Güneş'i gösterir, "8 DK ÖNCE" etiketi
+- orbit — sönmüş Güneş, Dünya eski yörüngesinde döner; mor yerçekimi dalgaları yayılır
+- dark — park kararır, "KARANLIK" damgası, adam korkar
+- you — adam düşünür, "O 8 DAKİKADA NE YAPARDIN?" + geri sayım
+- cta — el sallar, "YORUMLARA YAZ!" balonu; son 0,7 sn kanca kadrajına döner

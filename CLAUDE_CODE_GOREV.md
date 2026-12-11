@@ -254,6 +254,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - uzun-2023-09-anma-kapanis: hazır (11.12 15:13)
 - 0101a-soba: hazır (11.12 16:03)
 - 0101b-islaksac: hazır (11.12 16:10)
+- 0101c-gunessonse: hazır (11.12 19:59)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
