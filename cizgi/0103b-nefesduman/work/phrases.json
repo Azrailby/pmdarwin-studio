@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Kışın ağzından çıkan şey duman değil,",
+  "s": 0.05,
+  "e": 2.08,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "minik bir bulut.",
+  "s": 2.41,
+  "e": 3.2,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "Nefesin sıcak ve içinde su buharı var.",
+  "s": 3.96,
+  "e": 6.04,
+  "w0": 9,
+  "w1": 15
+ },
+ {
+  "text": "Soğuk havaya çıkınca bu buhar bir anda soğuyor ve küçücük su damlacıklarına dönüşüyor.",
+  "s": 6.52,
+  "e": 11.8,
+  "w0": 16,
+  "w1": 28
+ },
+ {
+  "text": "Gökyüzündeki bulutlar da tam olarak böyle oluşuyor.",
+  "s": 12.19,
+  "e": 14.94,
+  "w0": 29,
+  "w1": 35
+ },
+ {
+  "text": "Yani her nefeste kendi bulutunu yapıyorsun.",
+  "s": 15.27,
+  "e": 17.6,
+  "w0": 36,
+  "w1": 41
+ },
+ {
+  "text": "Sen bunu biliyor muydun?",
+  "s": 20.81,
+  "e": 22.06,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.4,
+  "e": 23.18,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 23.34,
+  "e": 23.9,
+  "w0": 48,
+  "w1": 49
+ }
+]

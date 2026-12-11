@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.35 sn · 50 kelime · 9 parça · Whisper eşleşen 50/50
+  P00   0.05-  2.08  kare    2-  62  w0-5  Kışın ağzından çıkan şey duman değil,
+  P01   2.41-  3.20  kare   72-  96  w6-8  minik bir bulut.
+  P02   3.96-  6.04  kare  119- 181  w9-15  Nefesin sıcak ve içinde su buharı var.
+  P03   6.52- 11.80  kare  196- 354  w16-28  Soğuk havaya çıkınca bu buhar bir anda soğuyor ve küçücük su damlacıklarına dönüşüyor.
+  P04  12.19- 14.94  kare  366- 448  w29-35  Gökyüzündeki bulutlar da tam olarak böyle oluşuyor.
+  P05  15.27- 17.60  kare  458- 528  w36-41  Yani her nefeste kendi bulutunu yapıyorsun.
+  P06  20.81- 22.06  kare  624- 662  w42-45  Sen bunu biliyor muydun?
+  P07  22.40- 23.18  kare  672- 695  w46-47  Yorumlara yaz,
+  P08  23.34- 23.90  kare  700- 717  w48-49  takip et.
+toplam kare (30 fps): 791

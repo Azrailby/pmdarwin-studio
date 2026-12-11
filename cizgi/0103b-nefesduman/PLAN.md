@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Nefesteki su buharı soğuk havada yoğuşarak görünür damlacıklara dönüşür. Kaynak: NOAA / Library of Congress Everyday Mysteries
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — karlı sokakta çocuk nefes verir, beyaz bulutçuk; "KIŞIN NEFESİN NEDEN DUMAN GİBİ ÇIKAR?", "DUMAN DEĞİL" damgası
+- vapor — mikroskop dairesi: sıcak, hızlı su buharı molekülleri, "NEFESİN SICAK · İÇİNDE SU BUHARI"
+- cool — moleküller yavaşlayıp damlacıklarda toplanır, "SOĞUK HAVADA BİR ANDA SOĞUR"
+- sky — çocuk gökyüzünü gösterir, kamera yukarı bulutlara döner, "TAM BÖYLE OLUŞUR"
+- own — çocuk nefes verir, mini bulut belirir, "HER NEFESTE KENDİ BULUTUN!"
+- you — "SEN BUNU BİLİYOR MUYDUN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
