@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Timsahın ağız kapama kası çok güçlü, açma kası zayıf; saldırıda göz/burun hedeflenir. Kaynak: Florida Balık ve Yaban Hayatı Komisyonu, Erickson ve ark. 2012
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — nehir kıyısı, timsah ağzını kocaman açıp korucuya doğru atılır, korucu korkmuş; "TİMSAH ISIRIRSA AĞZINI AÇABİLİR MİSİN?"; "güçlü"de çene kütüğe ÇAT diye kapanır
+- weak — timsah başı yakın plan, çene zorla birazcık açılıp kapanır; "AÇMA KASI ZAYIF"; sessiz arada iki ölçü çubuğu KAPAMA (dolu) / AÇMA (az)
+- hold — korucu kapalı çeneyi iki eliyle bastırır; "KAPALI AĞIZ ELLE TUTULABİLİR" + "BUNU DENEME" notu
+- noopen — timsah kütüğü ısırmış, korucu kütüğü çekiştirir, çene kımıldamaz; "BOŞUNA" damgası
+- defend — timsah başı, göz ve burunda hedef işaretleri; "GÖZÜNE · BURNUNA VUR"
+- far — korucu "TİMSAH VAR" tabelasından uzaklaşır; "EN İYİSİ: HİÇ YAKLAŞMA"
+- you — düşünen korucu "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

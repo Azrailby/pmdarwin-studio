@@ -279,6 +279,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0109a-yangin: hazır (13.12 22:20)
 - 0109b-havuc: hazır (13.12 22:26)
 - 0109c-iss: hazır (14.12 02:30)
+- 0110a-timsah: hazır (14.12 02:34)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

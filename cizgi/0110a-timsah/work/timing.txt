@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.54 sn · 47 kelime · 9 parça · Whisper eşleşen 46/47
+  P00   0.07-  3.37  kare    2- 101  w0-5  Timsahın ısırığı dünyanın en güçlü ısırıklarından.
+  P01   3.63-  5.78  kare  109- 173  w6-11  Ama ağzını açan kasları çok zayıf.
+  P02   8.79- 11.76  kare  264- 353  w12-19  Bu yüzden kapalı bir timsah ağzı elle tutulabilir.
+  P03  13.58- 16.56  kare  407- 497  w20-26  Ama ısırdıktan sonra ağzını açmaya uğraşmak boşuna.
+  P04  16.90- 20.36  kare  507- 611  w27-34  Uzmanlar saldırı anında gözüne ve burnuna vurmayı öneriyor.
+  P05  20.78- 22.64  kare  623- 679  w35-38  En iyisi hiç yaklaşmamak.
+  P06  22.97- 24.10  kare  689- 723  w39-42  Sen olsan ne yapardın?
+  P07  24.44- 25.36  kare  733- 761  w43-44  Yorumlara yaz,
+  P08  25.64- 26.18  kare  769- 785  w45-46  takip et.
+toplam kare (30 fps): 827
