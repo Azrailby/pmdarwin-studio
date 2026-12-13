@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.54 sn · 53 kelime · 10 parça · Whisper eşleşen 53/53
+  P00   0.04-  2.36  kare    1-  71  w0-4  Gökkuşağının sonuna gidip altın bulamazsın,
+  P01   2.88-  4.60  kare   86- 138  w5-9  çünkü gökkuşağının bir sonu yok.
+  P02   4.95-  5.70  kare  148- 171  w10-10  Gökkuşağı,
+  P03   6.25- 11.40  kare  188- 342  w11-24  güneş ışığının yağmur damlalarında kırılmasıyla oluşur ve hep sana göre belli bir açıda görünür.
+  P04  12.27- 15.26  kare  368- 458  w25-32  Sen yürüdükçe o açı da seninle birlikte kayar.
+  P05  15.58- 17.40  kare  467- 522  w33-37  Yani gökkuşağı hep senden kaçar.
+  P06  21.14- 23.84  kare  634- 715  w38-43  Yanındaki arkadaşın bile kendi gökkuşağını görür.
+  P07  24.15- 25.64  kare  724- 769  w44-48  Sen hiç peşinden koştun mu?
+  P08  28.64- 29.42  kare  859- 883  w49-50  Yorumlara yaz,
+  P09  29.42- 30.20  kare  883- 906  w51-52  takip et.
+toplam kare (30 fps): 947

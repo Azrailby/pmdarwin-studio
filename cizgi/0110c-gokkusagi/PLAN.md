@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Gökkuşağı gözlemciye göre ~42° açıda görünür; konumu gözlemciyle değişir. Kaynak: NOAA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — yağmur sonrası yeşil tepeler, dev gökkuşağı, genç altın kazanına doğru koşar; "GÖKKUŞAĞININ SONUNA GİDEBİLİR MİSİN?"; "sonu yok"ta "SONU YOK" damgası
+- how — şema: güneş ışını yağmur damlasına girer, renklere ayrılır, göze ~42° açıyla gelir; sonra genç + gökkuşağı, açı çizgisi "HEP SANA GÖRE"
+- walk — genç sağa yürür, gökkuşağı da onunla birlikte kayar; "SEN YÜRÜDÜKÇE O DA KAYAR"
+- flee — genç koşar, gökkuşağı uzakta kalır; sessiz arada yorulup oturur "HEP KAÇAR"
+- friend — iki arkadaş yan yana, her birinin üstünde kendi gökkuşağı; "HERKESİN KENDİ GÖKKUŞAĞI"
+- you — düşünen genç "SEN HİÇ PEŞİNDEN KOŞTUN MU?"; sessiz arada neşeyle koşar
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Gökkuşağının sonuna gidip altın bulamazsın,",
+  "s": 0.04,
+  "e": 2.36,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "çünkü gökkuşağının bir sonu yok.",
+  "s": 2.88,
+  "e": 4.6,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Gökkuşağı,",
+  "s": 4.95,
+  "e": 5.7,
+  "w0": 10,
+  "w1": 10
+ },
+ {
+  "text": "güneş ışığının yağmur damlalarında kırılmasıyla oluşur ve hep sana göre belli bir açıda görünür.",
+  "s": 6.25,
+  "e": 11.4,
+  "w0": 11,
+  "w1": 24
+ },
+ {
+  "text": "Sen yürüdükçe o açı da seninle birlikte kayar.",
+  "s": 12.27,
+  "e": 15.26,
+  "w0": 25,
+  "w1": 32
+ },
+ {
+  "text": "Yani gökkuşağı hep senden kaçar.",
+  "s": 15.58,
+  "e": 17.4,
+  "w0": 33,
+  "w1": 37
+ },
+ {
+  "text": "Yanındaki arkadaşın bile kendi gökkuşağını görür.",
+  "s": 21.14,
+  "e": 23.84,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "Sen hiç peşinden koştun mu?",
+  "s": 24.15,
+  "e": 25.64,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 28.64,
+  "e": 29.42,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 29.42,
+  "e": 30.2,
+  "w0": 51,
+  "w1": 52
+ }
+]
