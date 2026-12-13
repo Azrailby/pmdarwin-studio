@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.71 sn · 48 kelime · 14 parça · Whisper eşleşen 47/48
+  P00   0.05-  1.60  kare    2-  48  w0-2  Çernobil Nükleer Santrali,
+  P01   2.07-  3.38  kare   62- 101  w3-5  Sovyetler Birliği'nin gururu.
+  P02   3.70-  4.52  kare  111- 136  w6-7  Dört reaktör,
+  P03   4.69-  6.08  kare  141- 182  w8-10  milyonlarca eve elektrik.
+  P04   6.52-  7.20  kare  196- 216  w11-12  Hemen yanında,
+  P05   7.57- 10.36  kare  227- 311  w13-20  santral çalışanları için kurulmuş genç bir şehir var:
+  P06  10.60- 10.96  kare  318- 329  w21-21  Pripyat.
+  P07  11.37- 13.02  kare  341- 391  w22-26  Yaklaşık 50.000 kişi yaşıyor.
+  P08  15.10- 15.64  kare  453- 469  w27-27  Okullar,
+  P09  15.89- 16.86  kare  477- 506  w28-30  bir yüzme havuzu,
+  P10  17.27- 18.78  kare  518- 563  w31-34  yeni yapılmış bir lunapark.
+  P11  19.19- 21.40  kare  576- 642  w35-39  Lunaparkın açılışı birkaç gün sonra,
+  P12  21.68- 22.70  kare  650- 681  w40-42  1 Mayıs'ta yapılacak.
+  P13  23.03- 24.68  kare  691- 740  w43-47  O dönme dolap hiç dönmeyecek.
+toplam kare (30 fps): 862

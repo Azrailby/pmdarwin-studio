@@ -11,3 +11,8 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Gündüz Pripyat çizimi: Sovyet tipi apartman blokları, ağaçlı caddeler, çocuk parkı (siluet çocuklar, yüz yok), yüzme havuzu. Uzakta santralin bacaları. 'Dönme dolap' cümlesinde sarı dönme dolap yakın çekim, yavaşça sessizleşen ses. Haritada Ukrayna, Çernobil noktası.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-02-pripyat.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+- Gündüz santral geniş plan "SOVYETLER BİRLİĞİ'NİN GURURU" → dört reaktör bloğu 1-2-3-4 etiketleri → Ukrayna haritası, Çernobil noktası, elektrik hatları →
+- Pripyat: Sovyet apartmanları, ağaçlı cadde, uzakta santral bacası → "PRİPYAT" başlığı → caddede siluet aileler/çocuklar "≈50.000 KİŞİ" →
+- okul, yüzme havuzu, lunapark (sarı dönme dolap) → "1 MAYIS" afişi → dönme dolap yakın plan, renk solar, ses sessizleşir. CTA yok, döngü sonu yok.

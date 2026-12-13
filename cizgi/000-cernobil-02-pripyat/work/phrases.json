@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Çernobil Nükleer Santrali,",
+  "s": 0.05,
+  "e": 1.6,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Sovyetler Birliği'nin gururu.",
+  "s": 2.07,
+  "e": 3.38,
+  "w0": 3,
+  "w1": 5
+ },
+ {
+  "text": "Dört reaktör,",
+  "s": 3.7,
+  "e": 4.52,
+  "w0": 6,
+  "w1": 7
+ },
+ {
+  "text": "milyonlarca eve elektrik.",
+  "s": 4.69,
+  "e": 6.08,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Hemen yanında,",
+  "s": 6.52,
+  "e": 7.2,
+  "w0": 11,
+  "w1": 12
+ },
+ {
+  "text": "santral çalışanları için kurulmuş genç bir şehir var:",
+  "s": 7.57,
+  "e": 10.36,
+  "w0": 13,
+  "w1": 20
+ },
+ {
+  "text": "Pripyat.",
+  "s": 10.6,
+  "e": 10.96,
+  "w0": 21,
+  "w1": 21
+ },
+ {
+  "text": "Yaklaşık 50.000 kişi yaşıyor.",
+  "s": 11.37,
+  "e": 13.02,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "Okullar,",
+  "s": 15.1,
+  "e": 15.64,
+  "w0": 27,
+  "w1": 27
+ },
+ {
+  "text": "bir yüzme havuzu,",
+  "s": 15.89,
+  "e": 16.86,
+  "w0": 28,
+  "w1": 30
+ },
+ {
+  "text": "yeni yapılmış bir lunapark.",
+  "s": 17.27,
+  "e": 18.78,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "Lunaparkın açılışı birkaç gün sonra,",
+  "s": 19.19,
+  "e": 21.4,
+  "w0": 35,
+  "w1": 39
+ },
+ {
+  "text": "1 Mayıs'ta yapılacak.",
+  "s": 21.68,
+  "e": 22.7,
+  "w0": 40,
+  "w1": 42
+ },
+ {
+  "text": "O dönme dolap hiç dönmeyecek.",
+  "s": 23.03,
+  "e": 24.68,
+  "w0": 43,
+  "w1": 47
+ }
+]
