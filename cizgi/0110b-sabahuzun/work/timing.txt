@@ -1,0 +1,9 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 20.92 sn · 48 kelime · 7 parça · Whisper eşleşen 48/48
+  P00   0.11-  3.40  kare    3- 102  w0-7  Sabah ölçtüğünde akşamdan yaklaşık 1 cm daha uzunsun.
+  P01   3.78-  9.98  kare  113- 299  w8-21  Gün boyunca ayakta durup yürüdükçe omurlarının arasındaki yumuşak diskler sıkışır ve içlerindeki sıvı azalır.
+  P02  10.31- 13.84  kare  309- 415  w22-31  Gece yatınca diskler yeniden su çeker ve eski hâline döner.
+  P03  14.18- 17.00  kare  425- 510  w32-38  Astronotlar uzayda bu yüzden birkaç santim uzuyor.
+  P04  17.36- 18.74  kare  521- 562  w39-43  Sen boyunu ne zaman ölçtün?
+  P05  19.10- 19.86  kare  573- 596  w44-45  Yorumlara yaz,
+  P06  20.09- 20.58  kare  603- 617  w46-47  takip et.
+toplam kare (30 fps): 658

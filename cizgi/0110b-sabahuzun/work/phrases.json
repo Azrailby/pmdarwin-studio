@@ -1,0 +1,51 @@
+[
+ {
+  "text": "Sabah ölçtüğünde akşamdan yaklaşık 1 cm daha uzunsun.",
+  "s": 0.11,
+  "e": 3.4,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Gün boyunca ayakta durup yürüdükçe omurlarının arasındaki yumuşak diskler sıkışır ve içlerindeki sıvı azalır.",
+  "s": 3.78,
+  "e": 9.98,
+  "w0": 8,
+  "w1": 21
+ },
+ {
+  "text": "Gece yatınca diskler yeniden su çeker ve eski hâline döner.",
+  "s": 10.31,
+  "e": 13.84,
+  "w0": 22,
+  "w1": 31
+ },
+ {
+  "text": "Astronotlar uzayda bu yüzden birkaç santim uzuyor.",
+  "s": 14.18,
+  "e": 17.0,
+  "w0": 32,
+  "w1": 38
+ },
+ {
+  "text": "Sen boyunu ne zaman ölçtün?",
+  "s": 17.36,
+  "e": 18.74,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 19.1,
+  "e": 19.86,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "takip et.",
+  "s": 20.09,
+  "e": 20.58,
+  "w0": 46,
+  "w1": 47
+ }
+]

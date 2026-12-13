@@ -18,3 +18,11 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Omurlar arası diskler gün içinde sıkışır; sabah boy ~1 cm fazla. Kaynak: NASA, Scientific American
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — sabah odası, genç duvardaki boy cetvelinin önünde, kafasının üstündeki işaret yukarı kayar "+1 CM"; "SABAH NEDEN AKŞAMDAN DAHA UZUNSUN?"
+- disks — gün boyu yürüyen genç ("GÜN BOYU AYAKTA") → omurga modeli: diskler sıkışır, su damlaları dışarı; "DİSKLER SIKIŞIR"
+- night — gece yatakta uyuyan genç → omurga: diskler yeniden şişer, damlalar geri; "GECE SU ÇEKER"
+- astro — uzayda süzülen astronot, yanında boy çubuğu uzar; "UZAYDA BİRKAÇ CM UZUN"
+- you — cetvelin önünde düşünen genç "SEN BOYUNU NE ZAMAN ÖLÇTÜN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
