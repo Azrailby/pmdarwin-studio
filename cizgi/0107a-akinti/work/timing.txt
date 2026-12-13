@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.50 sn · 50 kelime · 12 parça · Whisper eşleşen 50/50
+  P00   0.05-  4.10  kare    2- 123  w0-8  Denizde birden kıyıdan uzaklaşıyorsun ve kıyıya yüzdükçe yerinde sayıyorsun.
+  P01   5.53-  7.12  kare  166- 214  w9-12  Bu bir çekici akıntı.
+  P02   9.20- 11.12  kare  276- 334  w13-18  En büyük hata kıyıya doğru yüzmek;
+  P03  11.68- 12.96  kare  350- 389  w19-21  akıntı senden güçlü,
+  P04  13.04- 13.62  kare  391- 409  w22-22  yorulursun.
+  P05  14.01- 15.98  kare  420- 479  w23-28  Sakin ol ve kıyıya paralel yüz.
+  P06  16.40- 18.52  kare  492- 556  w29-33  Akıntı genellikle dar bir şerittir;
+  P07  18.52- 21.08  kare  556- 632  w34-38  birkaç metre sonra ondan çıkarsın,
+  P08  21.31- 22.18  kare  639- 665  w39-41  sonra kıyıya dön.
+  P09  22.59- 23.72  kare  678- 712  w42-45  Sen olsan ne yapardın?
+  P10  25.04- 25.76  kare  751- 773  w46-47  Yorumlara yaz,
+  P11  25.97- 26.54  kare  779- 796  w48-49  takip et.
+toplam kare (30 fps): 855

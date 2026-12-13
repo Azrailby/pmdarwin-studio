@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Çekici akıntıdan kıyıya paralel yüzerek çıkılır. Kaynak: NOAA, ABD Cankurtaran Derneği
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — kumsaldan bakış: denizde yüzücü açığa sürükleniyor, akıntı okları dışarı akıyor; "AKINTIYA KAPILSAN KIYIYA YÜZMEK NEDEN TEHLİKELİ?"
+- rip — yüksek açı: koyu akıntı şeridi ve oklar, "ÇEKİCİ AKINTI" damgası; sessiz arada "KIYIDAN AÇIĞA AKAR" kartı
+- mistake — yüzücü kıyıya doğru kulaç atar ama geri itilir, "EN BÜYÜK HATA", enerji çubuğu düşer, "YORULURSUN"
+- parallel — yüzücü kıyıya paralel yüzer, yatay ok, "SAKİN OL · KIYIYA PARALEL YÜZ"
+- strip — yüksek açı: yüzücü dar şeritten çıkar, sonra kıyıya döner + maddeler
+- you — kumsalda düşünen yüzücü, "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
