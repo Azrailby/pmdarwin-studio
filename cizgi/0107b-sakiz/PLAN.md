@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Yutulan sakız sindirilmeden birkaç günde atılır. Kaynak: Mayo Clinic
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — oturma odası: şaşkın adam pembe sakız balonunu yutuyor, balon küçülüp boğazdan iner; "SAKIZ YUTSAN 7 YIL MİDENDE KALIR MI?"
+- myth — "7 YIL" takvimi üstüne kırmızı "EFSANE" damgası, adam kollarını kavuşturup başını sallar
+- gum — masada büyüteç altında pembe sakız topu, "LASTİĞİ SİNDİRİLEMEZ" kartı
+- gut — kıvrımlı bağırsak tüpünde pembe top dalgalarla itilerek ilerler, "BAĞIRSAKLAR İTER", "BİRKAÇ GÜNDE ÇIKAR"
+- risk — çocuk ve önünde sakız yığını, "!"; maddeler "ÇOK SAYIDA · SIK SIK · KÜÇÜK ÇOCUKLAR", "TIKANIKLIK"
+- you — düşünen adam "SEN KAÇ SAKIZ YUTTUN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

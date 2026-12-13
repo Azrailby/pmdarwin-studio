@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.80 sn · 51 kelime · 12 parça · Whisper eşleşen 51/51
+  P00   0.05-  2.44  kare    2-  73  w0-6  Sakız yutarsan 7 yıl midende kalır mı?
+  P01   2.76-  3.02  kare   83-  91  w7-7  Hayır,
+  P02   3.34-  4.02  kare  100- 121  w8-10  bu bir efsane.
+  P03   4.43-  6.64  kare  133- 199  w11-14  Sakızın lastiği gerçekten sindirilemez.
+  P04   6.98-  8.82  kare  209- 265  w15-19  Ama sindirilemeyen her şey gibi,
+  P05   9.14- 13.40  kare  274- 402  w20-29  bağırsakların onu iterek ilerletir ve birkaç gün içinde vücudundan çıkar.
+  P06  13.84- 14.34  kare  415- 430  w30-31  Tek risk,
+  P07  15.00- 16.94  kare  450- 508  w32-37  çok sayıda sakızı sık sık yutmak;
+  P08  17.15- 19.72  kare  514- 592  w38-42  özellikle küçük çocuklarda tıkanıklık yapabilir.
+  P09  20.16- 21.34  kare  605- 640  w43-46  Sen kaç sakız yuttun?
+  P10  21.69- 22.40  kare  651- 672  w47-48  Yorumlara yaz,
+  P11  22.58- 23.12  kare  677- 694  w49-50  takip et.
+toplam kare (30 fps): 775
