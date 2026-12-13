@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.59 sn · 50 kelime · 10 parça · Whisper eşleşen 46/50
+  P00   0.05-  2.36  kare    2-  71  w0-4  Satürn'ü dev bir küvete koyabilseydin,
+  P01   2.69-  3.74  kare   81- 112  w5-7  suyun üstünde yüzerdi.
+  P02   3.99-  6.78  kare  120- 203  w8-14  Çünkü Satürn'ün ortalama yoğunluğu sudan daha düşük.
+  P03   7.17- 11.00  kare  215- 330  w15-25  Satürn dev bir gezegen ama büyük kısmı hidrojen ve helyum gazı.
+  P04  13.07- 14.52  kare  392- 436  w26-30  Tabii böyle bir küvet olamaz.
+  P05  17.09- 17.46  kare  513- 524  w31-32  Ama bu,
+  P06  17.46- 21.62  kare  524- 649  w33-41  Satürn'ün Güneş Sistemi'nin en düşük yoğunluklu gezegeni olduğunu gösteriyor.
+  P07  22.10- 23.26  kare  663- 698  w42-45  Sen buna inanır mıydın?
+  P08  23.60- 24.46  kare  708- 734  w46-47  Yorumlara yaz,
+  P09  24.75- 25.26  kare  742- 758  w48-49  takip et.
+toplam kare (30 fps): 798

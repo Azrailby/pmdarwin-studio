@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Satürn'ü dev bir küvete koyabilseydin,",
+  "s": 0.05,
+  "e": 2.36,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "suyun üstünde yüzerdi.",
+  "s": 2.69,
+  "e": 3.74,
+  "w0": 5,
+  "w1": 7
+ },
+ {
+  "text": "Çünkü Satürn'ün ortalama yoğunluğu sudan daha düşük.",
+  "s": 3.99,
+  "e": 6.78,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Satürn dev bir gezegen ama büyük kısmı hidrojen ve helyum gazı.",
+  "s": 7.17,
+  "e": 11.0,
+  "w0": 15,
+  "w1": 25
+ },
+ {
+  "text": "Tabii böyle bir küvet olamaz.",
+  "s": 13.07,
+  "e": 14.52,
+  "w0": 26,
+  "w1": 30
+ },
+ {
+  "text": "Ama bu,",
+  "s": 17.09,
+  "e": 17.46,
+  "w0": 31,
+  "w1": 32
+ },
+ {
+  "text": "Satürn'ün Güneş Sistemi'nin en düşük yoğunluklu gezegeni olduğunu gösteriyor.",
+  "s": 17.46,
+  "e": 21.62,
+  "w0": 33,
+  "w1": 41
+ },
+ {
+  "text": "Sen buna inanır mıydın?",
+  "s": 22.1,
+  "e": 23.26,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.6,
+  "e": 24.46,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 24.75,
+  "e": 25.26,
+  "w0": 48,
+  "w1": 49
+ }
+]

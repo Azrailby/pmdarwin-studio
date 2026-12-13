@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Satürn'ün ortalama yoğunluğu ~0,69 g/cm³, suyunkinden düşük. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — uzayda dev küvet, Satürn suyun üstünde inip kalkıyor, yanında küçük ördek; "SATÜRN'Ü KÜVETE KOYSAN YÜZER Mİ?"
+- density — Satürn yakın plan suda yüzer; "YOĞUNLUK": SU 1,0 · SATÜRN 0,69 çubukları
+- gas — Satürn'ün yanında minik Dünya ("DEV"), sonra etrafında H / He kabarcıkları "HİDROJEN + HELYUM"
+- tub — kamera geri çekilir, küvet uzayda; "OLAMAZ" damgası; sessiz arada Güneş'e doğru geniş plan
+- lowest — gezegen dizisi, Satürn öne çıkar, "EN DÜŞÜK YOĞUNLUK"
+- you — banyoda küvet başında adam, suda oyuncak Satürn; "SEN BUNA İNANIR MIYDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
