@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 36.29 sn · 75 kelime · 12 parça · Whisper eşleşen 73/75
+  P00   0.04-  3.10  kare    1-  93  w0-7  26 Nisan 1986.
+  P01   4.65-  6.20  kare  140- 186  w8-13  Gece saat 01.23.
+  P02   6.58-  8.46  kare  197- 254  w14-17  Ukrayna'da bir kontrol odasındasın.
+  P03   8.78- 11.46  kare  263- 344  w18-22  Önündeki göstergelerde reaktörün gücü titriyor.
+  P04  11.82- 14.32  kare  355- 430  w23-29  Bu gece sadece bir güvenlik testi yapılacak.
+  P05  14.70- 18.94  kare  441- 568  w30-39  Birkaç dakika sonra insanlık tarihinin en büyük nükleer kazası yaşanacak.
+  P06  19.23- 21.66  kare  577- 650  w40-46  Ve iki hafta içinde o kazanın izleri,
+  P07  22.22- 24.84  kare  667- 745  w47-51  Karadeniz'deki çay bahçelerine kadar ulaşacak.
+  P08  26.49- 28.92  kare  795- 868  w52-58  Bu hikâye sana sandığından çok daha yakın.
+  P09  29.92- 30.90  kare  898- 927  w59-61  Sonuna kadar izle.
+  P10  31.23- 33.47  kare  937-1004  w62-68  Ve bu tür belgesellerin devam etmesini istiyorsan,
+  P11  33.47- 35.98  kare 1004-1079  w69-74  şimdiden beğen ve kanalı takip et.
+toplam kare (30 fps): 1119

@@ -11,3 +11,9 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Karanlık kontrol odası (siluet operatörler, yüz detayı yok), yanıp sönen göstergeler, ibre titrer. 'Birkaç dakika sonra' cümlesinde dış çekim: gece santral silueti, 4. reaktör binası. 'Karadeniz'deki çay bahçeleri' cümlesinde Doğu Karadeniz yamaçlarında çay bahçeleri (gece/sis). Başlık kartı: 'ÇERNOBİL' + küçük 'KARADENİZ'E KADAR' (2 sn). Beğen/takip cümlelerinde CTA rozetleri.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-01-acilis.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+- 1999/2023 belgeselleriyle aynı dil: siluet karakter, harita stili, tam cümle altyazı. Renk: soğuk gece mavisi + ölçülü yeşil parıltı.
+- Karanlık kontrol odası → duvar saati 01:23 → siluet operatörler → titreyen ibre → test programı → gece santral, 4. reaktör →
+- Avrupa haritasında bulut Karadeniz'e → sisli gece çay bahçeleri → başlık kartı ÇERNOBİL / KARADENİZ'E KADAR (2 sn) →
+- harita: Çernobil ile Karadeniz arası kesikli çizgi → uzak gece santral + CTA (sağ alt). Döngü sonu yok; başta/sonda 0,4 sn geçiş.

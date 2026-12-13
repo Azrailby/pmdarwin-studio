@@ -282,6 +282,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0110a-timsah: hazır (14.12 02:34)
 - 0110b-sabahuzun: hazır (14.12 02:37)
 - 0110c-gokkusagi: hazır (14.12 02:40)
+- 000-cernobil-01-acilis: hazır (14.12 02:54)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

@@ -1,0 +1,86 @@
+[
+ {
+  "text": "26 Nisan 1986.",
+  "s": 0.04,
+  "e": 3.1,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Gece saat 01.23.",
+  "s": 4.65,
+  "e": 6.2,
+  "w0": 8,
+  "w1": 13
+ },
+ {
+  "text": "Ukrayna'da bir kontrol odasındasın.",
+  "s": 6.58,
+  "e": 8.46,
+  "w0": 14,
+  "w1": 17
+ },
+ {
+  "text": "Önündeki göstergelerde reaktörün gücü titriyor.",
+  "s": 8.78,
+  "e": 11.46,
+  "w0": 18,
+  "w1": 22
+ },
+ {
+  "text": "Bu gece sadece bir güvenlik testi yapılacak.",
+  "s": 11.82,
+  "e": 14.32,
+  "w0": 23,
+  "w1": 29
+ },
+ {
+  "text": "Birkaç dakika sonra insanlık tarihinin en büyük nükleer kazası yaşanacak.",
+  "s": 14.7,
+  "e": 18.94,
+  "w0": 30,
+  "w1": 39
+ },
+ {
+  "text": "Ve iki hafta içinde o kazanın izleri,",
+  "s": 19.23,
+  "e": 21.66,
+  "w0": 40,
+  "w1": 46
+ },
+ {
+  "text": "Karadeniz'deki çay bahçelerine kadar ulaşacak.",
+  "s": 22.22,
+  "e": 24.84,
+  "w0": 47,
+  "w1": 51
+ },
+ {
+  "text": "Bu hikâye sana sandığından çok daha yakın.",
+  "s": 26.49,
+  "e": 28.92,
+  "w0": 52,
+  "w1": 58
+ },
+ {
+  "text": "Sonuna kadar izle.",
+  "s": 29.92,
+  "e": 30.9,
+  "w0": 59,
+  "w1": 61
+ },
+ {
+  "text": "Ve bu tür belgesellerin devam etmesini istiyorsan,",
+  "s": 31.23,
+  "e": 33.47,
+  "w0": 62,
+  "w1": 68
+ },
+ {
+  "text": "şimdiden beğen ve kanalı takip et.",
+  "s": 33.47,
+  "e": 35.98,
+  "w0": 69,
+  "w1": 74
+ }
+]
