@@ -1,0 +1,79 @@
+[
+ {
+  "text": "O gece dördüncü reaktörde bir test yapılıyor.",
+  "s": 0.04,
+  "e": 2.42,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Soru şu:",
+  "s": 5.78,
+  "e": 6.16,
+  "w0": 7,
+  "w1": 8
+ },
+ {
+  "text": "Elektrik kesilirse,",
+  "s": 6.38,
+  "e": 7.46,
+  "w0": 9,
+  "w1": 10
+ },
+ {
+  "text": "yavaşlayan türbinler soğutma pompalarını ne kadar süre çalıştırabilir?",
+  "s": 7.71,
+  "e": 11.38,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "Test saatlerce ertelenmiş,",
+  "s": 11.75,
+  "e": 13.36,
+  "w0": 19,
+  "w1": 21
+ },
+ {
+  "text": "gece vardiyası hazırlıksız.",
+  "s": 13.68,
+  "e": 15.12,
+  "w0": 22,
+  "w1": 24
+ },
+ {
+  "text": "Reaktörün gücü planlanandan çok aşağı düşüyor.",
+  "s": 15.46,
+  "e": 18.1,
+  "w0": 25,
+  "w1": 30
+ },
+ {
+  "text": "Operatörler gücü artırmak için kontrol çubuklarının çoğunu dışarı çekiyor.",
+  "s": 18.51,
+  "e": 22.76,
+  "w0": 31,
+  "w1": 39
+ },
+ {
+  "text": "Güvenlik sistemleri birer birer devre dışı.",
+  "s": 24.48,
+  "e": 26.76,
+  "w0": 40,
+  "w1": 45
+ },
+ {
+  "text": "Ve kimsenin tam bilmediği bir şey var:",
+  "s": 29.06,
+  "e": 31.06,
+  "w0": 46,
+  "w1": 52
+ },
+ {
+  "text": "Bu reaktör tipinin tasarımında ölümcül bir kusur gizli.",
+  "s": 31.52,
+  "e": 34.38,
+  "w0": 53,
+  "w1": 60
+ }
+]

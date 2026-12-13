@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 34.65 sn · 61 kelime · 11 parça · Whisper eşleşen 61/61
+  P00   0.04-  2.42  kare    1-  73  w0-6  O gece dördüncü reaktörde bir test yapılıyor.
+  P01   5.78-  6.16  kare  173- 185  w7-8  Soru şu:
+  P02   6.38-  7.46  kare  191- 224  w9-10  Elektrik kesilirse,
+  P03   7.71- 11.38  kare  231- 341  w11-18  yavaşlayan türbinler soğutma pompalarını ne kadar süre çalıştırabilir?
+  P04  11.75- 13.36  kare  352- 401  w19-21  Test saatlerce ertelenmiş,
+  P05  13.68- 15.12  kare  410- 454  w22-24  gece vardiyası hazırlıksız.
+  P06  15.46- 18.10  kare  464- 543  w25-30  Reaktörün gücü planlanandan çok aşağı düşüyor.
+  P07  18.51- 22.76  kare  555- 683  w31-39  Operatörler gücü artırmak için kontrol çubuklarının çoğunu dışarı çekiyor.
+  P08  24.48- 26.76  kare  734- 803  w40-45  Güvenlik sistemleri birer birer devre dışı.
+  P09  29.06- 31.06  kare  872- 932  w46-52  Ve kimsenin tam bilmediği bir şey var:
+  P10  31.52- 34.38  kare  946-1031  w53-60  Bu reaktör tipinin tasarımında ölümcül bir kusur gizli.
+toplam kare (30 fps): 1070
