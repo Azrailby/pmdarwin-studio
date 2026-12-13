@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.47 sn · 48 kelime · 11 parça · Whisper eşleşen 48/48
+  P00   0.05-  2.16  kare    2-  65  w0-4  Yangında ölenlerin çoğu alevden değil,
+  P01   2.72-  3.46  kare   82- 104  w5-6  dumandan ölüyor.
+  P02   3.98-  7.02  kare  119- 211  w7-15  Sıcak duman yukarı çıkar ve tavandan aşağı doğru dolar.
+  P03   8.89- 11.62  kare  267- 349  w16-24  Yere yakın hava ise daha temiz ve serin kalır.
+  P04  11.92- 13.30  kare  358- 399  w25-28  Bu yüzden yangında eğilerek,
+  P05  13.59- 15.04  kare  408- 451  w29-31  gerekirse emekleyerek kaç.
+  P06  15.52- 18.36  kare  466- 551  w32-37  Kapıyı açmadan önce elinin tersiyle dokun;
+  P07  18.58- 19.34  kare  557- 580  w38-39  sıcaksa açma.
+  P08  21.10- 22.28  kare  633- 668  w40-43  Sen olsan ne yapardın?
+  P09  22.61- 23.36  kare  678- 701  w44-45  Yorumlara yaz,
+  P10  23.52- 24.00  kare  706- 720  w46-47  takip et.
+toplam kare (30 fps): 824

@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Yangın ölümlerinin çoğu duman zehirlenmesinden; alçakta kalarak kaçılır. Kaynak: ABD Ulusal Yangından Korunma Derneği (NFPA), AFAD
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — dumanla dolan oda, arkada alev; adam dumanın altında eğilmiş; "YANGINDA NEDEN EĞİLEREK KAÇMALISIN?", "ÇOĞU DUMANDAN"
+- smoke — yan geniş plan: alevden yükselen oklar, duman tavanda birikip aşağı iner; "SICAK DUMAN YUKARI ÇIKAR"
+- floor — yer seviyesinden alçak kamera: üstte koyu duman, altta temiz mavi hava şeridi ve oklar; "YERE YAKIN HAVA: TEMİZ, SERİN"
+- crawl — adam dumanın altında emekleyerek kapıya ilerler; maddeler "EĞİL · GEREKİRSE EMEKLE · KAÇ"
+- door — elinin tersiyle kapıya dokunur, kapı kızarır; "SICAKSA AÇMA" damgası
+- you — temiz odada düşünen adam "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
