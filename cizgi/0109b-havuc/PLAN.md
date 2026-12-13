@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Havuç-gece görüşü efsanesi İngiliz radar teknolojisini gizlemek için yayıldı. Kaynak: Smithsonian Magazine
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — gece hava alanı, pilot havuç ısırıyor, gözlerinin yanında parıltı; "HAVUÇ YERSEN KARANLIKTA GÖRÜR MÜSÜN?"; sessiz arada havuç yakın planı
+- secret — masada "ÇOK GİZLİ" dosya, "SAVAŞ SIRRI" damgası
+- war — gece gökyüzünde iki uçak; düşman uçağına çarpı ve duman izi; "2. DÜNYA SAVAŞI · GECE"
+- radar — dönen radar anteni + yeşil radar ekranı taraması; "ASIL SIR: RADAR"
+- propaganda — gazete "PİLOTLAR ÇOK HAVUÇ YİYOR!" + havuçlu pilot göz kırpar; "SIRRI GİZLEMEK İÇİN"
+- truth — gündüz, havuç: "GÖZE İYİ GELİR ✓" / "GECE GÖRÜŞÜ VERMEZ ✗"
+- you — düşünen pilot "SEN BU EFSANEYE İNANMIŞ MIYDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

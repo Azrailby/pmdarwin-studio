@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Havuç yersen karanlıkta görür müsün?",
+  "s": 0.47,
+  "e": 2.32,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Bu efsanenin arkasında bir savaş sırrı var.",
+  "s": 4.15,
+  "e": 6.46,
+  "w0": 5,
+  "w1": 11
+ },
+ {
+  "text": "İkinci Dünya Savaşı'nda İngiliz pilotlar geceleri Alman uçaklarını düşürüyordu.",
+  "s": 7.68,
+  "e": 12.16,
+  "w0": 12,
+  "w1": 20
+ },
+ {
+  "text": "Asıl sır yeni bir radardı.",
+  "s": 12.54,
+  "e": 13.98,
+  "w0": 21,
+  "w1": 25
+ },
+ {
+  "text": "İngilizler bunu gizlemek için pilotların çok havuç yediğini yaydı.",
+  "s": 14.35,
+  "e": 17.84,
+  "w0": 26,
+  "w1": 34
+ },
+ {
+  "text": "Havuç gözüne iyi gelir ama gece görüşü vermez.",
+  "s": 18.22,
+  "e": 20.7,
+  "w0": 35,
+  "w1": 42
+ },
+ {
+  "text": "Sen bu efsaneye inanmış mıydın?",
+  "s": 21.13,
+  "e": 22.7,
+  "w0": 43,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.03,
+  "e": 23.8,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 24.2,
+  "e": 24.64,
+  "w0": 50,
+  "w1": 51
+ }
+]

@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.94 sn · 52 kelime · 9 parça · Whisper eşleşen 51/52
+  P00   0.47-  2.32  kare   14-  70  w0-4  Havuç yersen karanlıkta görür müsün?
+  P01   4.15-  6.46  kare  125- 194  w5-11  Bu efsanenin arkasında bir savaş sırrı var.
+  P02   7.68- 12.16  kare  230- 365  w12-20  İkinci Dünya Savaşı'nda İngiliz pilotlar geceleri Alman uçaklarını düşürüyordu.
+  P03  12.54- 13.98  kare  376- 419  w21-25  Asıl sır yeni bir radardı.
+  P04  14.35- 17.84  kare  430- 535  w26-34  İngilizler bunu gizlemek için pilotların çok havuç yediğini yaydı.
+  P05  18.22- 20.70  kare  547- 621  w35-42  Havuç gözüne iyi gelir ama gece görüşü vermez.
+  P06  21.13- 22.70  kare  634- 681  w43-47  Sen bu efsaneye inanmış mıydın?
+  P07  23.03- 23.80  kare  691- 714  w48-49  Yorumlara yaz,
+  P08  24.20- 24.64  kare  726- 739  w50-51  takip et.
+toplam kare (30 fps): 779
