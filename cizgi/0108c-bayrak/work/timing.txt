@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.85 sn · 51 kelime · 11 parça · Whisper eşleşen 51/51
+  P00   0.04-  0.98  kare    1-  29  w0-2  Ay'da rüzgâr yok,
+  P01   1.30-  3.28  kare   39-  98  w3-7  ama bayrak dalgalanıyor gibi görünüyor.
+  P02   3.60-  3.86  kare  108- 116  w8-8  Neden?
+  P03   4.38-  7.18  kare  131- 215  w9-17  Çünkü NASA bayrağın üst kenarına yatay bir çubuk koydu,
+  P04   7.45-  8.12  kare  224- 244  w18-19  sarkmasın diye.
+  P05   8.91- 13.10  kare  267- 393  w20-27  Astronotlar direği yere sokarken çevirdi ve kumaş sallandı.
+  P06  13.44- 17.60  kare  403- 528  w28-36  Hava olmadığı için bu sallanma Dünya'dakinden bile uzun sürdü.
+  P07  17.93- 21.14  kare  538- 634  w37-42  Fotoğraflardaki kırışıklıklar da katlanmış kumaşın izleri.
+  P08  21.53- 22.70  kare  646- 681  w43-46  Sen buna inanır mıydın?
+  P09  23.06- 23.86  kare  692- 716  w47-48  Yorumlara yaz,
+  P10  24.20- 24.70  kare  726- 741  w49-50  takip et.
+toplam kare (30 fps): 896

@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Apollo bayraklarında üstte yatay çubuk vardı; hareket yerleştirme sırasında oluştu. Kaynak: NASA
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — Ay yüzeyi, gökte Dünya; dalgalanan bayrak ve yanında astronot; "AY'DA RÜZGÂR YOK — BAYRAK NEDEN DALGALANIYOR?"
+- why — kamera bayrağa yaklaşır, büyük "NEDEN?" + soru işareti
+- rod — önce sarkan bayrak, sonra üst kenara yatay çubuk kayar ve kumaş açılır; "YATAY ÇUBUK", "SARKMASIN DİYE"
+- plant — astronot direği çevirerek yere sokar, kumaş sallanır; "ÇEVİRDİ → SALLANDI"
+- vacuum — bayrak uzun süre sallanmaya devam eder, sayaç; "HAVA YOK → DAHA UZUN SALLANIR"
+- wrinkles — duran bayrağın yakın planı, kırışıklıklar; fotoğraf çerçevesi, "KATLANMA İZLERİ"
+- you — düşünen astronot "SEN BUNA İNANIR MIYDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
