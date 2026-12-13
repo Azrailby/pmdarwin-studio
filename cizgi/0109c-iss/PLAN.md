@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): ISS ~28.000 km/sa hızla ~90 dk'da bir tur atar; çıplak gözle görülür. Kaynak: NASA Spot the Station
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — gece tepede genç gökyüzünü gösteriyor, yıldızların arasından parlak nokta kayıyor; "UZAY İSTASYONUNU GÖKYÜZÜNDE GÖREBİLİR MİSİN?"
+- star — gökyüzü yakın plan: yıldızlar titrer, istasyon sabit ışıkla kayar; "YANIP SÖNMEZ" / "HIZLA KAYAR"
+- speed — uzay: Dünya'nın üstünde istasyon modeli süzülür; "28.000 KM/SA" sayaç, sonra Dünya çevresinde yörünge halkası "90 DAKİKADA 1 TUR"
+- people — istasyonun içi: süzülen astronot el sallar, pencerede Dünya; sessiz arada istasyon yakın plan "ŞU AN İÇİNDE İNSANLAR VAR"
+- app — tepede genç telefona bakar, ekranda geçiş saati kartı; "NE ZAMAN GEÇECEĞİNİ ÖĞREN"
+- you — düşünen genç, gökyüzü; "SEN HİÇ GÖRDÜN MÜ?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

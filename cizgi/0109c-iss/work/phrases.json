@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Uzay istasyonunu çıplak gözle görebilirsin.",
+  "s": 0.04,
+  "e": 2.48,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Gökyüzünde yanıp sönmeyen,",
+  "s": 2.85,
+  "e": 4.34,
+  "w0": 5,
+  "w1": 7
+ },
+ {
+  "text": "hızla kayan parlak bir yıldız gibi geçer.",
+  "s": 4.61,
+  "e": 6.68,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Saatte yaklaşık 28.000 km hızla gider ve Dünya'nın çevresini 90 dakikada bir dolaşır.",
+  "s": 7.07,
+  "e": 13.16,
+  "w0": 15,
+  "w1": 29
+ },
+ {
+  "text": "İçinde şu anda insanlar var.",
+  "s": 14.01,
+  "e": 15.5,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "NASA'nın uygulamasından ne zaman geçeceğini öğrenebilirsin.",
+  "s": 17.98,
+  "e": 21.5,
+  "w0": 35,
+  "w1": 40
+ },
+ {
+  "text": "Sen hiç gördün mü?",
+  "s": 21.91,
+  "e": 22.88,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.22,
+  "e": 23.96,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 24.24,
+  "e": 24.72,
+  "w0": 47,
+  "w1": 48
+ }
+]

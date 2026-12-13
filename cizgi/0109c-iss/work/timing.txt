@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.04 sn · 49 kelime · 9 parça · Whisper eşleşen 47/49
+  P00   0.04-  2.48  kare    1-  74  w0-4  Uzay istasyonunu çıplak gözle görebilirsin.
+  P01   2.85-  4.34  kare   86- 130  w5-7  Gökyüzünde yanıp sönmeyen,
+  P02   4.61-  6.68  kare  138- 200  w8-14  hızla kayan parlak bir yıldız gibi geçer.
+  P03   7.07- 13.16  kare  212- 395  w15-29  Saatte yaklaşık 28.000 km hızla gider ve Dünya'nın çevresini 90 dakikada bir dolaşır.
+  P04  14.01- 15.50  kare  420- 465  w30-34  İçinde şu anda insanlar var.
+  P05  17.98- 21.50  kare  539- 645  w35-40  NASA'nın uygulamasından ne zaman geçeceğini öğrenebilirsin.
+  P06  21.91- 22.88  kare  657- 686  w41-44  Sen hiç gördün mü?
+  P07  23.22- 23.96  kare  697- 719  w45-46  Yorumlara yaz,
+  P08  24.24- 24.72  kare  727- 742  w47-48  takip et.
+toplam kare (30 fps): 782
