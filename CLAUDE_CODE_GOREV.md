@@ -274,6 +274,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0107b-sakiz: hazır (13.12 21:47)
 - 0107c-saturn: hazır (13.12 21:53)
 - 0108a-arabasu: hazır (13.12 22:00)
+- 0108b-parmakcitlat: hazır (13.12 22:04)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

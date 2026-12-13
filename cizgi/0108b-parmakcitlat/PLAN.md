@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Dr. Donald Unger 60 yıl tek elini çıtlattı, artrit görülmedi; 2009 Ig Nobel. Kaynak: Arthritis & Rheumatism 1998
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — masada dev el yakın plan, parmaklar bükülür, "ÇIT!" patlamaları; "PARMAKLARINI ÇITLATIRSAN ROMATİZMA OLUR MUSUN?"
+- doctor — yaşlı doktor masasında, yıl sayacı 0→60 "60 YIL KENDİ ÜZERİNDE"
+- left — iki el yan yana: sol el çıtlar (ÇIT), sağ el hiç kıpırdamaz; etiketler "SOL ✓ ÇIT" / "SAĞ ✗ HİÇ"
+- result — iki elin üstünde yeşil tikler, "60 YIL SONRA", "İKİ ELDE DE İLTİHAP YOK"
+- prize — doktor altın kupayı kaldırır, yıldızlar; "IG NOBEL ÖDÜLÜ" kartı (2009)
+- sound — eklem yakın planı: iki kemik ucu, eklem sıvısında kabarcık büyür ve patlar; "KABARCIK"
+- you — düşünen doktor "SEN PARMAK ÇITLATIR MISIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

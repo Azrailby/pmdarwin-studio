@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Parmaklarını çıtlatırsan romatizma olur musun?",
+  "s": 0.06,
+  "e": 2.3,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Bir doktor bunu 60 yıl boyunca kendi üzerinde denedi.",
+  "s": 2.76,
+  "e": 6.34,
+  "w0": 5,
+  "w1": 13
+ },
+ {
+  "text": "Sadece sol elinin parmaklarını çıtlattı,",
+  "s": 6.72,
+  "e": 9.16,
+  "w0": 14,
+  "w1": 18
+ },
+ {
+  "text": "sağ elini hiç.",
+  "s": 9.42,
+  "e": 10.18,
+  "w0": 19,
+  "w1": 21
+ },
+ {
+  "text": "60 yıl sonra iki elinde de eklem iltihabı yoktu.",
+  "s": 10.59,
+  "e": 14.04,
+  "w0": 22,
+  "w1": 30
+ },
+ {
+  "text": "Bu deney ona Ig Nobel ödülü kazandırdı.",
+  "s": 14.4,
+  "e": 16.58,
+  "w0": 31,
+  "w1": 37
+ },
+ {
+  "text": "O ses,",
+  "s": 17.74,
+  "e": 17.84,
+  "w0": 38,
+  "w1": 39
+ },
+ {
+  "text": "eklem sıvısında oluşan kabarcıktan geliyor.",
+  "s": 17.95,
+  "e": 19.94,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Sen parmak çıtlatır mısın?",
+  "s": 20.49,
+  "e": 21.74,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.08,
+  "e": 22.9,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 23.09,
+  "e": 23.66,
+  "w0": 51,
+  "w1": 52
+ }
+]
