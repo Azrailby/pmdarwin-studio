@@ -1,0 +1,17 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.33 sn · 50 kelime · 15 parça · Whisper eşleşen 50/50
+  P00   0.04-  2.94  kare    1-  88  w0-8  Arabayla suya düşersen ilk bir dakika her şey demek.
+  P01   6.09-  7.30  kare  183- 219  w9-11  Kapıyı açmaya uğraşma;
+  P02   7.63-  9.14  kare  229- 274  w12-15  suyun basıncı yüzünden açılmaz.
+  P03   9.56- 10.62  kare  287- 319  w16-18  Hemen kemerini çöz,
+  P04  10.85- 11.80  kare  326- 354  w19-23  camı aç ya da kır,
+  P05  12.10- 13.78  kare  363- 413  w24-29  çocukları önce dışarı çıkar ve çık.
+  P06  14.20- 16.22  kare  426- 487  w30-34  Araba batınca camlar da açılmayabilir.
+  P07  16.58- 18.04  kare  497- 541  w35-37  Uzmanların kuralı kısa:
+  P08  18.43- 18.76  kare  553- 563  w38-38  Kemer,
+  P09  19.00- 19.28  kare  570- 578  w39-39  cam,
+  P10  19.49- 20.06  kare  585- 602  w40-40  çocuklar,
+  P11  20.24- 20.36  kare  607- 611  w41-41  çık.
+  P12  21.66- 22.88  kare  650- 686  w42-45  Sen olsan ne yapardın?
+  P13  23.24- 24.06  kare  697- 722  w46-47  Yorumlara yaz,
+  P14  24.44- 24.96  kare  733- 749  w48-49  takip et.
+toplam kare (30 fps): 791

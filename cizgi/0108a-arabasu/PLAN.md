@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Batan araçtan kaçış: kemer, cam, çocuklar, çık; kapı basınç yüzünden açılmaz. Kaynak: Prof. Gordon Giesbrecht
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — gölde burnu suya gömülen araba, camda korkmuş sürücü, kabarcıklar; "ARABAYLA SUYA DÜŞSEN CAMI NE ZAMAN AÇMALISIN?", "İLK 1 DAKİKA" sayacı; sessiz arada yan pencereden yakın plan + sayaç
+- door — sürücü kapıyı iter, dışarıdan mavi basınç okları kapıya bastırır; "AÇILMAZ" damgası, "SUYUN BASINCI"
+- escape — kemer çözülür, önce çocuk sonra sürücü pencereden tavana çıkar; maddeler "KEMERİ ÇÖZ · CAMI AÇ/KIR · ÇOCUKLAR ÖNCE · ÇIK"
+- sink — araba iyice batar, camlar su altında; "CAMLAR DA AÇILMAYABİLİR", sayaç kırmızı
+- rule — kıyıda güvende baba ve çocuk; büyük kural: "KEMER · CAM · ÇOCUKLAR · ÇIK" tek tek
+- you — kıyıda ıslak sürücü düşünüyor "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
