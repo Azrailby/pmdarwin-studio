@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.55 sn · 54 kelime · 11 parça · Whisper eşleşen 54/54
+  P00   0.05-  2.14  kare    2-  64  w0-7  Bir gün boyunca hiç göz kırpmasan ne olur?
+  P01   2.51-  3.88  kare   75- 116  w8-10  Aslında bunu başaramazsın;
+  P02   4.35-  5.62  kare  130- 169  w11-14  göz kırpma bir refleks.
+  P03   6.02-  6.70  kare  181- 201  w15-16  Ama denesen,
+  P04   6.96-  8.76  kare  209- 263  w17-20  birkaç dakikada gözlerin kurur,
+  P05   9.30- 10.88  kare  279- 326  w21-24  yanar ve görüşün bulanıklaşır.
+  P06  11.25- 16.38  kare  338- 491  w25-37  Her göz kırpışında göz kapağın gözüne gözyaşı sürerek onu nemli ve temiz tutar.
+  P07  16.71- 19.14  kare  501- 574  w38-43  Ekrana bakarken daha az göz kırpıyoruz.
+  P08  19.60- 21.26  kare  588- 638  w44-49  Sen şu an kaç kez kırptın?
+  P09  21.63- 22.44  kare  649- 673  w50-51  Yorumlara yaz,
+  P10  22.79- 23.28  kare  684- 698  w52-53  takip et.
+toplam kare (30 fps): 737

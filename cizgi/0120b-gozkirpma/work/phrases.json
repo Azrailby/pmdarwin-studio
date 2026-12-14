@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Bir gün boyunca hiç göz kırpmasan ne olur?",
+  "s": 0.05,
+  "e": 2.14,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Aslında bunu başaramazsın;",
+  "s": 2.51,
+  "e": 3.88,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "göz kırpma bir refleks.",
+  "s": 4.35,
+  "e": 5.62,
+  "w0": 11,
+  "w1": 14
+ },
+ {
+  "text": "Ama denesen,",
+  "s": 6.02,
+  "e": 6.7,
+  "w0": 15,
+  "w1": 16
+ },
+ {
+  "text": "birkaç dakikada gözlerin kurur,",
+  "s": 6.96,
+  "e": 8.76,
+  "w0": 17,
+  "w1": 20
+ },
+ {
+  "text": "yanar ve görüşün bulanıklaşır.",
+  "s": 9.3,
+  "e": 10.88,
+  "w0": 21,
+  "w1": 24
+ },
+ {
+  "text": "Her göz kırpışında göz kapağın gözüne gözyaşı sürerek onu nemli ve temiz tutar.",
+  "s": 11.25,
+  "e": 16.38,
+  "w0": 25,
+  "w1": 37
+ },
+ {
+  "text": "Ekrana bakarken daha az göz kırpıyoruz.",
+  "s": 16.71,
+  "e": 19.14,
+  "w0": 38,
+  "w1": 43
+ },
+ {
+  "text": "Sen şu an kaç kez kırptın?",
+  "s": 19.6,
+  "e": 21.26,
+  "w0": 44,
+  "w1": 49
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 21.63,
+  "e": 22.44,
+  "w0": 50,
+  "w1": 51
+ },
+ {
+  "text": "takip et.",
+  "s": 22.79,
+  "e": 23.28,
+  "w0": 52,
+  "w1": 53
+ }
+]
