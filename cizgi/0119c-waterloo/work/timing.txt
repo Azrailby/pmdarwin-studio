@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.60 sn · 50 kelime · 8 parça · Whisper eşleşen 48/50
+  P00   0.31-  3.12  kare    9-  94  w0-7  1815'teki Waterloo Savaşı'ndan sonra,
+  P01   3.59-  6.88  kare  108- 206  w8-14  savaş alanında hayatını kaybeden askerlerin dişleri toplandı.
+  P02   7.18-  7.66  kare  215- 230  w15-16  Neden mi?
+  P03  12.15- 17.10  kare  364- 513  w17-28  O dönemde takma dişler için gerçek insan dişi kullanılıyordu ve çok değerliydi.
+  P04  17.47- 22.72  kare  524- 682  w29-41  Bu dişlere Waterloo dişleri adı verildi ve yıllarca İngiltere'de takma diş olarak satıldı.
+  P05  24.63- 25.76  kare  739- 773  w42-45  Sen bunu duymuş muydun?
+  P06  26.83- 27.58  kare  805- 827  w46-47  Yorumlara yaz,
+  P07  27.75- 28.30  kare  832- 849  w48-49  takip et.
+toplam kare (30 fps): 889

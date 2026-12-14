@@ -1,0 +1,58 @@
+[
+ {
+  "text": "1815'teki Waterloo Savaşı'ndan sonra,",
+  "s": 0.31,
+  "e": 3.12,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "savaş alanında hayatını kaybeden askerlerin dişleri toplandı.",
+  "s": 3.59,
+  "e": 6.88,
+  "w0": 8,
+  "w1": 14
+ },
+ {
+  "text": "Neden mi?",
+  "s": 7.18,
+  "e": 7.66,
+  "w0": 15,
+  "w1": 16
+ },
+ {
+  "text": "O dönemde takma dişler için gerçek insan dişi kullanılıyordu ve çok değerliydi.",
+  "s": 12.15,
+  "e": 17.1,
+  "w0": 17,
+  "w1": 28
+ },
+ {
+  "text": "Bu dişlere Waterloo dişleri adı verildi ve yıllarca İngiltere'de takma diş olarak satıldı.",
+  "s": 17.47,
+  "e": 22.72,
+  "w0": 29,
+  "w1": 41
+ },
+ {
+  "text": "Sen bunu duymuş muydun?",
+  "s": 24.63,
+  "e": 25.76,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 26.83,
+  "e": 27.58,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 27.75,
+  "e": 28.3,
+  "w0": 48,
+  "w1": 49
+ }
+]
