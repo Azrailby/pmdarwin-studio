@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Kafanı baykuş gibi geriye çevirsen ne olurdu?",
+  "s": 0.04,
+  "e": 2.94,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Boynundaki damarlar bükülür ve beynine giden kan azalır.",
+  "s": 3.27,
+  "e": 6.32,
+  "w0": 7,
+  "w1": 14
+ },
+ {
+  "text": "Baykuş ise başını 270 dereceye kadar çevirebiliyor.",
+  "s": 6.63,
+  "e": 10.22,
+  "w0": 15,
+  "w1": 23
+ },
+ {
+  "text": "Sırrı özel bir damar yapısı:",
+  "s": 10.66,
+  "e": 12.32,
+  "w0": 24,
+  "w1": 28
+ },
+ {
+  "text": "Boynundaki damarlar geniş,",
+  "s": 12.64,
+  "e": 14.06,
+  "w0": 29,
+  "w1": 31
+ },
+ {
+  "text": "kemiklerin içindeki kanallar boşluklu ve yedek kan depoları var.",
+  "s": 14.37,
+  "e": 17.88,
+  "w0": 32,
+  "w1": 40
+ },
+ {
+  "text": "Sen kafanı ne kadar çevirebiliyorsun?",
+  "s": 18.29,
+  "e": 20.22,
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.63,
+  "e": 21.42,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 21.82,
+  "e": 22.32,
+  "w0": 48,
+  "w1": 49
+ }
+]

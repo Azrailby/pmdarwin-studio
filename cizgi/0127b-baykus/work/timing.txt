@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.62 sn · 50 kelime · 9 parça · Whisper eşleşen 50/50
+  P00   0.04-  2.94  kare    1-  88  w0-6  Kafanı baykuş gibi geriye çevirsen ne olurdu?
+  P01   3.27-  6.32  kare   98- 190  w7-14  Boynundaki damarlar bükülür ve beynine giden kan azalır.
+  P02   6.63- 10.22  kare  199- 307  w15-23  Baykuş ise başını 270 dereceye kadar çevirebiliyor.
+  P03  10.66- 12.32  kare  320- 370  w24-28  Sırrı özel bir damar yapısı:
+  P04  12.64- 14.06  kare  379- 422  w29-31  Boynundaki damarlar geniş,
+  P05  14.37- 17.88  kare  431- 536  w32-40  kemiklerin içindeki kanallar boşluklu ve yedek kan depoları var.
+  P06  18.29- 20.22  kare  549- 607  w41-45  Sen kafanı ne kadar çevirebiliyorsun?
+  P07  20.63- 21.42  kare  619- 643  w46-47  Yorumlara yaz,
+  P08  21.82- 22.32  kare  655- 670  w48-49  takip et.
+toplam kare (30 fps): 709
