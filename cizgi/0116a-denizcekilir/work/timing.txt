@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.51 sn · 53 kelime · 10 parça · Whisper eşleşen 53/53
+  P00   0.10-  2.40  kare    3-  72  w0-4  Sahilde deniz birden geri çekilirse,
+  P01   2.66-  4.44  kare   80- 133  w5-9  merak edip balık toplamaya gitme.
+  P02   4.76-  6.88  kare  143- 206  w10-14  Bu bir tsunaminin habercisi olabilir.
+  P03   9.01- 12.10  kare  270- 363  w15-24  Su birkaç dakika içinde dev bir dalga olarak geri gelir.
+  P04  12.49- 15.36  kare  375- 461  w25-32  2004'te Tayland'da 10 yaşındaki bir kız,
+  P05  15.69- 18.76  kare  471- 563  w33-39  okulda öğrendiği bu bilgiyle yüzlerce kişiyi kurtardı.
+  P06  19.13- 21.18  kare  574- 635  w40-44  Deniz çekilirse hemen yükseğe koş.
+  P07  21.66- 22.68  kare  650- 680  w45-48  Sen olsan ne yapardın?
+  P08  23.02- 23.82  kare  691- 715  w49-50  Yorumlara yaz,
+  P09  23.98- 24.54  kare  719- 736  w51-52  takip et.
+toplam kare (30 fps): 796

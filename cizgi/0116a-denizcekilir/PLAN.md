@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Sahilde deniz birden geri çekilirse, merak edip balık toplamaya gitme. | KANCA (kare 0): 'DENIZ BIRDEN ÇEKILIRSE NEDEN HEMEN KAÇMALISIN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Bu bir tsunaminin habercisi olabilir. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Su birkaç dakika içinde dev bir dalga olarak geri gelir. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| İki bin dördünde Tayland'da on yaşındaki bir kız, okulda öğrendiği bu bilgiyle yüzlerce kişiyi kurtardı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Deniz çekilirse hemen yükseğe koş. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan ne yapardın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Sahilde deniz birden geri çekilirse, merak edip balık toplamaya gitme. | hook: sahilde deniz hızla çekilir, ıslak kumda balıklar; kovalı adam denize yürür; 'DENİZ BİRDEN ÇEKİLİRSE NEDEN HEMEN KAÇMALISIN?' → 'BALIK TOPLAMAYA GİTME!' damgası |
+| Bu bir tsunaminin habercisi olabilir. | sign: ufukta koyu çizgi belirir, 'TSUNAMİ HABERCİSİ' damgası |
+| Su birkaç dakika içinde dev bir dalga olarak geri gelir. | wave: dev dalga yaklaşır, sallanan kamera, geri sayım 'BİRKAÇ DAKİKA İÇİNDE DEV DALGA!' |
+| İki bin dördünde Tayland'da on yaşındaki bir kız, okulda öğrendiği bu bilgiyle yüzlerce kişiyi kurtardı. | girl: kart '2004 · TAYLAND · 10 yaşında bir kız'; kız denizi gösterip uyarır, aile dinler → herkes koşar 'OKULDA ÖĞRENDİ · YÜZLERCE KİŞİ KURTULDU' |
+| Deniz çekilirse hemen yükseğe koş. | run: adam tepeye koşar, yukarı ok 'DENİZ ÇEKİLİRSE HEMEN YÜKSEĞE KOŞ!' |
+| Sen olsan ne yapardın? | you + cta: 'SEN OLSAN NE YAPARDIN?' → 'YORUMLARA YAZ!'; döngü |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.

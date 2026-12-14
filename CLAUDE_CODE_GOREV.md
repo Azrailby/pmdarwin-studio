@@ -307,6 +307,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0115a-colyurumek: hazır (14.12 08:02)
 - 0115b-karpuz: hazır (14.12 08:05)
 - 0115c-londra: hazır (14.12 08:07)
+- 0116a-denizcekilir: hazır (14.12 08:09)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Sahilde deniz birden geri çekilirse,",
+  "s": 0.1,
+  "e": 2.4,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "merak edip balık toplamaya gitme.",
+  "s": 2.66,
+  "e": 4.44,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Bu bir tsunaminin habercisi olabilir.",
+  "s": 4.76,
+  "e": 6.88,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "Su birkaç dakika içinde dev bir dalga olarak geri gelir.",
+  "s": 9.01,
+  "e": 12.1,
+  "w0": 15,
+  "w1": 24
+ },
+ {
+  "text": "2004'te Tayland'da 10 yaşındaki bir kız,",
+  "s": 12.49,
+  "e": 15.36,
+  "w0": 25,
+  "w1": 32
+ },
+ {
+  "text": "okulda öğrendiği bu bilgiyle yüzlerce kişiyi kurtardı.",
+  "s": 15.69,
+  "e": 18.76,
+  "w0": 33,
+  "w1": 39
+ },
+ {
+  "text": "Deniz çekilirse hemen yükseğe koş.",
+  "s": 19.13,
+  "e": 21.18,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 21.66,
+  "e": 22.68,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.02,
+  "e": 23.82,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 23.98,
+  "e": 24.54,
+  "w0": 51,
+  "w1": 52
+ }
+]
