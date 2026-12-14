@@ -1108,6 +1108,17 @@ def run_project(proj):
     voice = np.zeros((2, N))
     k = min(N, v.shape[1])
     voice[:, :k] = v[:, :k]
+    # voice_mute: [[başlangıç, bitiş], ...] sn — seslendirmedeki TTS artığını (senaryoda olmayan tekrar) miksten sustur; dosyaya dokunmaz
+    for a, b in cfg.get("voice_mute", []) or []:
+        i0, i1, fd = int(a * SR), min(N, int(b * SR)), int(0.03 * SR)
+        if i1 <= i0:
+            continue
+        env = np.ones(N)
+        env[i0:i1] = 0.0
+        env[max(0, i0 - fd):i0] = np.linspace(1, 0, i0 - max(0, i0 - fd))
+        env[i1:min(N, i1 + fd)] = np.minimum(env[i1:min(N, i1 + fd)], np.linspace(0, 1, min(N, i1 + fd) - i1))
+        voice *= env
+        print("Seslendirme susturuldu: %.2f-%.2f sn" % (a, b))
     vr = rms_gated(voice)
     vp = float(np.abs(voice).max())
     if vr < 1e-4:

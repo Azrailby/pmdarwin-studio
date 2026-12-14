@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Yangını söndürmek ve reaktörü kapatmak için yaklaşık 600.000 kişi çalıştı.",
+  "s": 0.04,
+  "e": 4.92,
+  "w0": 0,
+  "w1": 11
+ },
+ {
+  "text": "Onlara temizlikçiler dendi.",
+  "s": 5.28,
+  "e": 6.78,
+  "w0": 12,
+  "w1": 14
+ },
+ {
+  "text": "Helikopterlerden reaktöre binlerce ton kum,",
+  "s": 8.55,
+  "e": 11.06,
+  "w0": 15,
+  "w1": 19
+ },
+ {
+  "text": "kurşun ve bor döküldü.",
+  "s": 11.59,
+  "e": 12.8,
+  "w0": 20,
+  "w1": 23
+ },
+ {
+  "text": "7 ay içinde reaktörün üstüne dev bir beton lahit kuruldu.",
+  "s": 13.15,
+  "e": 16.9,
+  "w0": 24,
+  "w1": 33
+ },
+ {
+  "text": "Uzun vadede kaç kişinin hayatını kaybettiği ise hâlâ tartışmalı.",
+  "s": 17.25,
+  "e": 20.94,
+  "w0": 34,
+  "w1": 42
+ },
+ {
+  "text": "Dünya Sağlık Örgütü,",
+  "s": 21.25,
+  "e": 22.5,
+  "w0": 43,
+  "w1": 45
+ },
+ {
+  "text": "en çok etkilenen gruplarda 4.000'e kadar ölüm tahmin ediyor.",
+  "s": 23.04,
+  "e": 26.14,
+  "w0": 46,
+  "w1": 55
+ },
+ {
+  "text": "Bazı araştırmalar bu sayının çok daha yüksek olduğunu söylüyor.",
+  "s": 26.55,
+  "e": 29.66,
+  "w0": 56,
+  "w1": 64
+ },
+ {
+  "text": "Kesin olan bir şey var:",
+  "s": 30.77,
+  "e": 31.86,
+  "w0": 65,
+  "w1": 69
+ },
+ {
+  "text": "Bölgede binlerce çocukta tiroit kanseri görüldü.",
+  "s": 32.16,
+  "e": 34.76,
+  "w0": 70,
+  "w1": 75
+ }
+]

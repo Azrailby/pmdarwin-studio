@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 35.00 sn · 76 kelime · 11 parça · Whisper eşleşen 75/76
+  P00   0.04-  4.92  kare    1- 148  w0-11  Yangını söndürmek ve reaktörü kapatmak için yaklaşık 600.000 kişi çalıştı.
+  P01   5.28-  6.78  kare  158- 203  w12-14  Onlara temizlikçiler dendi.
+  P02   8.55- 11.06  kare  256- 332  w15-19  Helikopterlerden reaktöre binlerce ton kum,
+  P03  11.59- 12.80  kare  348- 384  w20-23  kurşun ve bor döküldü.
+  P04  13.15- 16.90  kare  394- 507  w24-33  7 ay içinde reaktörün üstüne dev bir beton lahit kuruldu.
+  P05  17.25- 20.94  kare  518- 628  w34-42  Uzun vadede kaç kişinin hayatını kaybettiği ise hâlâ tartışmalı.
+  P06  21.25- 22.50  kare  638- 675  w43-45  Dünya Sağlık Örgütü,
+  P07  23.04- 26.14  kare  691- 784  w46-55  en çok etkilenen gruplarda 4.000'e kadar ölüm tahmin ediyor.
+  P08  26.55- 29.66  kare  796- 890  w56-64  Bazı araştırmalar bu sayının çok daha yüksek olduğunu söylüyor.
+  P09  30.77- 31.86  kare  923- 956  w65-69  Kesin olan bir şey var:
+  P10  32.16- 34.76  kare  965-1043  w70-75  Bölgede binlerce çocukta tiroit kanseri görüldü.
+toplam kare (30 fps): 1080

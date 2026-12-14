@@ -11,3 +11,17 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Kalabalık siluet işçiler (temizlikçiler), kürek, koruyucu önlük. Helikopterler reaktör açıklığına torba bırakır. Lahit inşaatı hızlandırılmış: beton duvarlar yükselir. Rakam kartları: '600.000 temizlikçi', 'DSÖ: 4.000'e kadar (en çok etkilenenler)' ve yanında 'Diğer tahminler: çok daha fazla' — iki rakam dürüstçe yan yana. Tiroit cümlesinde boyun şeması (anatomik, sade), çocuk yüzü YOK.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-08-bedel.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+| Çekim | Açıklama |
+|---|---|
+| crowd | santral önünde yürüyen önlüklü siluet işçiler '~600.000 KİŞİ' |
+| liq | yakın, çalışan siluetler 'TEMİZLİKÇİLER' |
+| heli | iki helikopter torbalarla reaktöre yaklaşır |
+| drop | torbalar açıklığa düşer 'KUM · KURŞUN · BOR' |
+| sarc | hızlandırılmış lahit, ay sayacı 'BETON LAHİT' |
+| debate | alacakaranlıkta lahit 'HÂLÂ TARTIŞMALI' |
+| who | rakam panosu DSÖ 4.000'e kadar |
+| others | yanına 'DİĞER ARAŞTIRMALAR: ÇOK DAHA FAZLA' |
+| sure | boyun şeması, radyoaktif iyot 'KESİN OLAN BİR ŞEY' |
+| thyroid | tiroit parlar 'BİNLERCE ÇOCUKTA TİROİT KANSERİ' |
