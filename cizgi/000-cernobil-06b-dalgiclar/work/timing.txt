@@ -1,0 +1,18 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 40.30 sn · 84 kelime · 16 parça · Whisper eşleşen 79/84
+  P00   0.04-  3.06  kare    1-  92  w0-8  Patlamadan birkaç gün sonra yeni bir tehlike ortaya çıktı.
+  P01   3.49-  5.68  kare  105- 170  w9-13  Reaktörün altındaki havuzlar suyla doluydu.
+  P02   6.06-  7.78  kare  182- 233  w14-18  Eriyen yakıt bu suya ulaşırsa,
+  P03   8.22- 10.46  kare  247- 314  w19-25  çok daha büyük bir buhar patlaması olabilirdi.
+  P04  10.81- 12.64  kare  324- 379  w26-30  Üç santral çalışanı gönüllü oldu:
+  P05  12.88- 13.78  kare  386- 413  w31-32  Aleksey Ananenko,
+  P06  13.92- 15.72  kare  418- 472  w33-37  Valeriy Bespalov ve Boris Baranov.
+  P07  16.03- 16.56  kare  481- 497  w38-38  Karanlık,
+  P08  16.77- 21.28  kare  503- 638  w39-47  radyasyonlu bodrumlara inip vanaları açtılar ve suyun boşaltılmasını sağladılar.
+  P09  21.69- 23.46  kare  651- 704  w48-51  Uzun yıllar öldükleri sanıldı.
+  P10  23.85- 25.56  kare  716- 767  w52-57  Ama üçü de görevden sağ döndü.
+  P11  27.58- 30.06  kare  827- 902  w58-62  Reaktörün altında ise eriyen yakıt,
+  P12  30.28- 33.38  kare  908-1001  w63-69  beton ve kum katılaşarak bir kütleye dönüştü.
+  P13  33.79- 35.46  kare 1014-1064  w70-74  Şekli yüzünden adı Fil Ayağı.
+  P14  35.70- 36.70  kare 1071-1101  w75-76  İlk ölçüldüğünde,
+  P15  36.70- 39.98  kare 1101-1199  w77-83  yanında birkaç dakika durmak bile ölümcül sayılıyordu.
+toplam kare (30 fps): 1240

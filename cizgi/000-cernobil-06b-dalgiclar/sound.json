@@ -1,0 +1,93 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 41.38,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 41.08,
+  "sting": false,
+  "level_db": -23.0
+ },
+ "sfx": [
+  {
+   "t": 0.3,
+   "kind": "rumble",
+   "gain_db": -24.0
+  },
+  {
+   "t": 3.49,
+   "kind": "whoosh",
+   "gain_db": -26.0
+  },
+  {
+   "t": 6.06,
+   "kind": "riser",
+   "gain_db": -26.0
+  },
+  {
+   "t": 9.02,
+   "kind": "impact",
+   "gain_db": -20.0
+  },
+  {
+   "t": 10.81,
+   "kind": "whoosh",
+   "gain_db": -28.0
+  },
+  {
+   "t": 16.03,
+   "kind": "footsteps",
+   "gain_db": -22.0
+  },
+  {
+   "t": 16.77,
+   "kind": "splash",
+   "gain_db": -26.0
+  },
+  {
+   "t": 18.84,
+   "kind": "click",
+   "gain_db": -18.0
+  },
+  {
+   "t": 19.52,
+   "kind": "splash",
+   "gain_db": -24.0
+  },
+  {
+   "t": 23.85,
+   "kind": "riser",
+   "gain_db": -26.0
+  },
+  {
+   "t": 24.86,
+   "kind": "door",
+   "gain_db": -22.0
+  },
+  {
+   "t": 27.58,
+   "kind": "whoosh",
+   "gain_db": -28.0
+  },
+  {
+   "t": 33.79,
+   "kind": "rumble",
+   "gain_db": -26.0
+  },
+  {
+   "t": 36.7,
+   "kind": "tick",
+   "gain_db": -22.0
+  },
+  {
+   "t": 37.96,
+   "kind": "tick",
+   "gain_db": -22.0
+  },
+  {
+   "t": 38.82,
+   "kind": "buzz",
+   "gain_db": -22.0
+  }
+ ]
+}
