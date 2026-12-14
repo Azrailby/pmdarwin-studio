@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.18 sn · 59 kelime · 10 parça · Whisper eşleşen 58/59
+  P00   0.04-  2.94  kare    1-  88  w0-9  5.300 yıl buzun içinde kalsan ne olur?
+  P01   3.29-  7.10  kare   99- 213  w10-20  İki dağcı 1991'de Alplerde bir ceset buldu.
+  P02   7.39-  7.58  kare  222- 227  w21-21  Bu,
+  P03   8.01- 10.57  kare  240- 317  w22-31  5.300 yıl önce yaşamış Buz Adam Ötzi'ydi.
+  P04  10.82- 12.86  kare  325- 386  w32-38  Buz onu o kadar iyi korumuştu ki,
+  P05  13.37- 14.60  kare  401- 438  w39-42  son yemeği bile belliydi.
+  P06  16.92- 18.56  kare  508- 557  w43-48  Ve omzunda bir ok ucu vardı.
+  P07  19.02- 20.82  kare  571- 625  w49-54  Sen olsan bu gizemi nasıl çözerdin?
+  P08  21.22- 22.06  kare  637- 662  w55-56  Yorumlara yaz,
+  P09  22.28- 22.82  kare  668- 685  w57-58  takip et.
+toplam kare (30 fps): 726

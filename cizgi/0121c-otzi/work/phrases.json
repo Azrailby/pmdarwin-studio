@@ -1,0 +1,72 @@
+[
+ {
+  "text": "5.300 yıl buzun içinde kalsan ne olur?",
+  "s": 0.04,
+  "e": 2.94,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "İki dağcı 1991'de Alplerde bir ceset buldu.",
+  "s": 3.29,
+  "e": 7.1,
+  "w0": 10,
+  "w1": 20
+ },
+ {
+  "text": "Bu,",
+  "s": 7.39,
+  "e": 7.58,
+  "w0": 21,
+  "w1": 21
+ },
+ {
+  "text": "5.300 yıl önce yaşamış Buz Adam Ötzi'ydi.",
+  "s": 8.01,
+  "e": 10.572,
+  "w0": 22,
+  "w1": 31
+ },
+ {
+  "text": "Buz onu o kadar iyi korumuştu ki,",
+  "s": 10.82,
+  "e": 12.86,
+  "w0": 32,
+  "w1": 38
+ },
+ {
+  "text": "son yemeği bile belliydi.",
+  "s": 13.37,
+  "e": 14.6,
+  "w0": 39,
+  "w1": 42
+ },
+ {
+  "text": "Ve omzunda bir ok ucu vardı.",
+  "s": 16.92,
+  "e": 18.56,
+  "w0": 43,
+  "w1": 48
+ },
+ {
+  "text": "Sen olsan bu gizemi nasıl çözerdin?",
+  "s": 19.02,
+  "e": 20.82,
+  "w0": 49,
+  "w1": 54
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 21.22,
+  "e": 22.06,
+  "w0": 55,
+  "w1": 56
+ },
+ {
+  "text": "takip et.",
+  "s": 22.28,
+  "e": 22.82,
+  "w0": 57,
+  "w1": 58
+ }
+]
