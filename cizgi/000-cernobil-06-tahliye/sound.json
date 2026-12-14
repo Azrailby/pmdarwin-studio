@@ -1,0 +1,68 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 33.8,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 33.5,
+  "sting": false,
+  "level_db": -23.0
+ },
+ "sfx": [
+  {
+   "t": 0.3,
+   "kind": "whoosh",
+   "gain_db": -26
+  },
+  {
+   "t": 1.0,
+   "kind": "rumble",
+   "gain_db": -24
+  },
+  {
+   "t": 8.0,
+   "kind": "footsteps",
+   "gain_db": -22
+  },
+  {
+   "t": 10.2,
+   "kind": "buzz",
+   "gain_db": -24
+  },
+  {
+   "t": 13.0,
+   "kind": "whoosh",
+   "gain_db": -28
+  },
+  {
+   "t": 14.6,
+   "kind": "paper",
+   "gain_db": -20
+  },
+  {
+   "t": 17.6,
+   "kind": "whoosh",
+   "gain_db": -24
+  },
+  {
+   "t": 22.6,
+   "kind": "buzz",
+   "gain_db": -16
+  },
+  {
+   "t": 23.3,
+   "kind": "buzz",
+   "gain_db": -16
+  },
+  {
+   "t": 25.3,
+   "kind": "whoosh",
+   "gain_db": -26
+  },
+  {
+   "t": 29.8,
+   "kind": "click",
+   "gain_db": -20
+  }
+ ]
+}

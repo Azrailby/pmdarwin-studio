@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Kazadan yaklaşık 36 saat sonra Pripyat'a yüzlerce otobüs geliyor.",
+  "s": 0.04,
+  "e": 4.48,
+  "w0": 0,
+  "w1": 9
+ },
+ {
+  "text": "Halka 3 günlüğüne gidecekleri söyleniyor.",
+  "s": 5.0,
+  "e": 7.32,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "Yanınıza sadece gerekli eşyaları alın.",
+  "s": 10.3,
+  "e": 12.72,
+  "w0": 15,
+  "w1": 19
+ },
+ {
+  "text": "Kimse geri dönmüyor.",
+  "s": 13.12,
+  "e": 14.14,
+  "w0": 20,
+  "w1": 22
+ },
+ {
+  "text": "Sovyetler kazayı sessizce geçiştirmeye çalışıyor.",
+  "s": 14.62,
+  "e": 17.3,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Ama iki gün sonra,",
+  "s": 17.66,
+  "e": 18.64,
+  "w0": 28,
+  "w1": 31
+ },
+ {
+  "text": "1.000 km'den uzaktaki İsveç'te,",
+  "s": 19.16,
+  "e": 21.14,
+  "w0": 32,
+  "w1": 35
+ },
+ {
+  "text": "bir nükleer santralin çalışanlarının üzerinde radyasyon ölçülüyor.",
+  "s": 21.64,
+  "e": 24.94,
+  "w0": 36,
+  "w1": 42
+ },
+ {
+  "text": "Kaynak kendi santralleri değil.",
+  "s": 25.33,
+  "e": 27.14,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Rüzgâr,",
+  "s": 27.48,
+  "e": 27.78,
+  "w0": 47,
+  "w1": 47
+ },
+ {
+  "text": "saklanan şeyi taşımıştı.",
+  "s": 27.78,
+  "e": 29.46,
+  "w0": 48,
+  "w1": 50
+ },
+ {
+  "text": "Ancak bundan sonra Sovyetler kazayı kabul ediyor.",
+  "s": 29.8,
+  "e": 32.36,
+  "w0": 51,
+  "w1": 57
+ }
+]

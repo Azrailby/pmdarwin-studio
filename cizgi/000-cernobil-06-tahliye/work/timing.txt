@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.80 sn · 58 kelime · 12 parça · Whisper eşleşen 54/58
+  P00   0.04-  4.48  kare    1- 134  w0-9  Kazadan yaklaşık 36 saat sonra Pripyat'a yüzlerce otobüs geliyor.
+  P01   5.00-  7.32  kare  150- 220  w10-14  Halka 3 günlüğüne gidecekleri söyleniyor.
+  P02  10.30- 12.72  kare  309- 382  w15-19  Yanınıza sadece gerekli eşyaları alın.
+  P03  13.12- 14.14  kare  394- 424  w20-22  Kimse geri dönmüyor.
+  P04  14.62- 17.30  kare  439- 519  w23-27  Sovyetler kazayı sessizce geçiştirmeye çalışıyor.
+  P05  17.66- 18.64  kare  530- 559  w28-31  Ama iki gün sonra,
+  P06  19.16- 21.14  kare  575- 634  w32-35  1.000 km'den uzaktaki İsveç'te,
+  P07  21.64- 24.94  kare  649- 748  w36-42  bir nükleer santralin çalışanlarının üzerinde radyasyon ölçülüyor.
+  P08  25.33- 27.14  kare  760- 814  w43-46  Kaynak kendi santralleri değil.
+  P09  27.48- 27.78  kare  824- 833  w47-47  Rüzgâr,
+  P10  27.78- 29.46  kare  833- 884  w48-50  saklanan şeyi taşımıştı.
+  P11  29.80- 32.36  kare  894- 971  w51-57  Ancak bundan sonra Sovyetler kazayı kabul ediyor.
+toplam kare (30 fps): 1015

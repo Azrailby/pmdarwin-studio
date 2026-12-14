@@ -11,3 +11,9 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Uzun otobüs konvoyu, apartman önünde bavullu siluetler, terk edilen oyuncak/bisiklet. Avrupa haritası: Çernobil'den kuzeybatıya rüzgârla yayılan yeşilimsi bulut, İsveç'te alarm ikonu (Forsmark). Santral kapısında dozimetreden geçen siluet işçi, alarm ışığı. Son cümle: eski bir TV ekranında kısa resmi açıklama (metin yok, sadece ekran ışığı).
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-06-tahliye.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+- Pripyat caddesine uzun otobüs konvoyu girer → apartman önünde bavullu siluetler "3 GÜNLÜĞÜNE" → (sessiz ara) bavullar otobüse →
+- hoparlör direği, duyuru "YANINIZA SADECE GEREKLİ EŞYALARI ALIN" → boş sokakta terk edilmiş bisiklet ve oyuncaklar "KİMSE GERİ DÖNMÜYOR" →
+- karanlık masada "СЕКРЕТНО" dosyası → Avrupa haritası: bulut kuzeybatıya, İsveç'te alarm → Forsmark kapısında radyasyon kapısından geçen siluet işçi, kırmızı alarm →
+- harita: kaynak oku Çernobil'e döner → rüzgârla yayılan bulut → karanlık odada eski TV ekranının ışığı (metin yok). CTA yok, döngü sonu yok.
