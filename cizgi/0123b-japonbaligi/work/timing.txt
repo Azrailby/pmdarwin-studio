@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.27 sn · 50 kelime · 10 parça · Whisper eşleşen 50/50
+  P00   0.07-  2.70  kare    2-  81  w0-6  Japon balığının hafızası gerçekten 3 saniye mi?
+  P01   3.06-  3.28  kare   92-  98  w7-7  Hayır,
+  P02   7.20-  8.14  kare  216- 244  w8-10  bu bir efsane.
+  P03   8.46-  9.90  kare  254- 297  w11-13  Deneylerde japon balıkları,
+  P04  10.40- 15.02  kare  312- 451  w14-27  belli bir sese ya da renge gelince yem çıktığını öğrendi ve bunu aylarca hatırladı.
+  P05  15.41- 18.70  kare  462- 561  w28-35  Hatta bir kolu itince yem düştüğünü bile öğrenebiliyorlar.
+  P06  19.55- 22.22  kare  586- 667  w36-41  Yani akvaryumdaki balığın seni tanıyor olabilir.
+  P07  22.71- 23.80  kare  681- 714  w42-45  Sen bunu biliyor muydun?
+  P08  24.21- 25.00  kare  726- 750  w46-47  Yorumlara yaz,
+  P09  25.41- 25.92  kare  762- 778  w48-49  takip et.
+toplam kare (30 fps): 819

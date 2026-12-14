@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Japon balığının hafızası gerçekten 3 saniye mi?",
+  "s": 0.07,
+  "e": 2.7,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Hayır,",
+  "s": 3.06,
+  "e": 3.28,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "bu bir efsane.",
+  "s": 7.2,
+  "e": 8.14,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "Deneylerde japon balıkları,",
+  "s": 8.46,
+  "e": 9.9,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "belli bir sese ya da renge gelince yem çıktığını öğrendi ve bunu aylarca hatırladı.",
+  "s": 10.4,
+  "e": 15.02,
+  "w0": 14,
+  "w1": 27
+ },
+ {
+  "text": "Hatta bir kolu itince yem düştüğünü bile öğrenebiliyorlar.",
+  "s": 15.41,
+  "e": 18.7,
+  "w0": 28,
+  "w1": 35
+ },
+ {
+  "text": "Yani akvaryumdaki balığın seni tanıyor olabilir.",
+  "s": 19.55,
+  "e": 22.22,
+  "w0": 36,
+  "w1": 41
+ },
+ {
+  "text": "Sen bunu biliyor muydun?",
+  "s": 22.71,
+  "e": 23.8,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.21,
+  "e": 25.0,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 25.41,
+  "e": 25.92,
+  "w0": 48,
+  "w1": 49
+ }
+]

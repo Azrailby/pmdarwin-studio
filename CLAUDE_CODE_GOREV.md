@@ -329,6 +329,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0122b-kulakbocek: hazır (14.12 13:11)
 - 0122c-tutankamon: hazır (14.12 13:13)
 - 0123a-fugu: hazır (14.12 13:15)
+- 0123b-japonbaligi: hazır (14.12 13:17)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
