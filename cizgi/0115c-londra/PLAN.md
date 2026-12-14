@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bin altı yüz altmış altıda Londra'da çıkan yangın dört gün sürdü ve şehrin büyük kısmını yaktı. | KANCA (kare 0): '1666 LONDRA YANGINI'NDA OLSAYDIN NEDEN KAÇABILIRDIN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| On binlerce ev, seksen yedi kilise kül oldu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ama resmî kayıtlara göre ölen sayısı bir elin parmakları kadar. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Çünkü yangın yavaş ilerledi ve insanlar kaçmaya zaman buldu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Gerçek sayının daha yüksek olduğunu düşünen tarihçiler de var. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan neyi kurtarırdın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Bin altı yüz altmış altıda Londra'da çıkan yangın dört gün sürdü ve şehrin büyük kısmını yaktı. | hook: gece çatıları alev alan ahşap evler, çuvallı Londralı korkuyla döner; '1666 LONDRA YANGINI'NDA OLSAYDIN NEDEN KAÇABİLİRDİN?' + kart '4 GÜN SÜRDÜ' |
+| On binlerce ev, seksen yedi kilise kül oldu. | burned: yüksekten yanan şehir ve kilise kulesi; sayaçlar '~13.200 EV' '87 KİLİSE' 'KÜL OLDU' |
+| Ama resmî kayıtlara göre ölen sayısı bir elin parmakları kadar. | records: eski kayıt defteri, el simgesi 'RESMÎ KAYITLARA GÖRE · BİR ELİN PARMAKLARI KADAR' |
+| Çünkü yangın yavaş ilerledi ve insanlar kaçmaya zaman buldu. | slow: eşyalarıyla yürüyen kalabalık, salyangoz simgesi 'YANGIN YAVAŞ İLERLEDİ · KAÇMAYA ZAMAN BULDULAR' |
+| Gerçek sayının daha yüksek olduğunu düşünen tarihçiler de var. | historians: mum ışığında büyüteçli tarihçi 'GERÇEK SAYI DAHA YÜKSEK Mİ?' |
+| Sen olsan neyi kurtarırdın? | you + cta: çuvallı Londralı 'SEN OLSAN NEYİ KURTARIRDIN?' → 'YORUMLARA YAZ!'; döngü |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.

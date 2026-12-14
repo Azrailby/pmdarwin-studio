@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.59 sn · 60 kelime · 9 parça · Whisper eşleşen 60/60
+  P00   0.04-  6.02  kare    1- 181  w0-15  1666'da Londra'da çıkan yangın 4 gün sürdü ve şehrin büyük kısmını yaktı.
+  P01   7.31-  8.36  kare  219- 251  w16-18  On binlerce ev,
+  P02   8.58-  9.98  kare  257- 299  w19-23  87 kilise kül oldu.
+  P03  10.37- 14.46  kare  311- 434  w24-33  Ama resmî kayıtlara göre ölen sayısı bir elin parmakları kadar.
+  P04  14.92- 18.62  kare  448- 559  w34-42  Çünkü yangın yavaş ilerledi ve insanlar kaçmaya zaman buldu.
+  P05  20.60- 23.58  kare  618- 707  w43-51  Gerçek sayının daha yüksek olduğunu düşünen tarihçiler de var.
+  P06  23.88- 25.36  kare  716- 761  w52-55  Sen olsan neyi kurtarırdın?
+  P07  25.69- 26.48  kare  771- 794  w56-57  Yorumlara yaz,
+  P08  26.71- 27.26  kare  801- 818  w58-59  takip et.
+toplam kare (30 fps): 858
