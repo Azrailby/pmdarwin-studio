@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 38.78 sn · 67 kelime · 12 parça · Whisper eşleşen 67/67
+  P00   0.04-  2.42  kare    1-  73  w0-3  İtfaiyeciler dakikalar içinde geliyor.
+  P01   2.94-  7.46  kare   88- 224  w4-12  Çatıdaki yangınlarla savaşıyorlar ama neyle karşı karşıya olduklarını bilmiyorlar.
+  P02   8.81- 10.00  kare  264- 300  w13-14  Sıradan kıyafetlerle,
+  P03  10.17- 12.72  kare  305- 382  w15-19  ölçülemeyecek kadar yüksek radyasyonun içindeler.
+  P04  14.51- 16.66  kare  435- 500  w20-25  Kazada iki kişi hemen hayatını kaybetti.
+  P05  17.11- 21.24  kare  513- 637  w26-34  Sonraki haftalarda 28 kişi daha radyasyon hastalığından öldü;
+  P06  21.81- 25.64  kare  654- 769  w35-43  çoğu o gece çatıya çıkan itfaiyeciler ve santral çalışanlarıydı.
+  P07  26.03- 27.46  kare  781- 824  w44-47  Pripyat'ta ise hayat sürüyor.
+  P08  27.85- 29.54  kare  836- 886  w48-52  Ertesi sabah çocuklar okula gidiyor.
+  P09  33.07- 33.50  kare  992-1005  w53-54  Bu arada,
+  P10  33.50- 36.04  kare 1005-1081  w55-59  video hoşuna gidiyorsa beğenmeyi unutma;
+  P11  36.04- 38.40  kare 1081-1152  w60-66  kanalın büyümesine en çok bu yardım ediyor.
+toplam kare (30 fps): 1194

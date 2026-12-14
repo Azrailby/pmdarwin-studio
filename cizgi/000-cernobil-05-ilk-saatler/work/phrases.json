@@ -1,0 +1,86 @@
+[
+ {
+  "text": "İtfaiyeciler dakikalar içinde geliyor.",
+  "s": 0.04,
+  "e": 2.42,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Çatıdaki yangınlarla savaşıyorlar ama neyle karşı karşıya olduklarını bilmiyorlar.",
+  "s": 2.94,
+  "e": 7.46,
+  "w0": 4,
+  "w1": 12
+ },
+ {
+  "text": "Sıradan kıyafetlerle,",
+  "s": 8.81,
+  "e": 10.0,
+  "w0": 13,
+  "w1": 14
+ },
+ {
+  "text": "ölçülemeyecek kadar yüksek radyasyonun içindeler.",
+  "s": 10.17,
+  "e": 12.72,
+  "w0": 15,
+  "w1": 19
+ },
+ {
+  "text": "Kazada iki kişi hemen hayatını kaybetti.",
+  "s": 14.51,
+  "e": 16.66,
+  "w0": 20,
+  "w1": 25
+ },
+ {
+  "text": "Sonraki haftalarda 28 kişi daha radyasyon hastalığından öldü;",
+  "s": 17.11,
+  "e": 21.24,
+  "w0": 26,
+  "w1": 34
+ },
+ {
+  "text": "çoğu o gece çatıya çıkan itfaiyeciler ve santral çalışanlarıydı.",
+  "s": 21.81,
+  "e": 25.64,
+  "w0": 35,
+  "w1": 43
+ },
+ {
+  "text": "Pripyat'ta ise hayat sürüyor.",
+  "s": 26.03,
+  "e": 27.46,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Ertesi sabah çocuklar okula gidiyor.",
+  "s": 27.85,
+  "e": 29.54,
+  "w0": 48,
+  "w1": 52
+ },
+ {
+  "text": "Bu arada,",
+  "s": 33.07,
+  "e": 33.5,
+  "w0": 53,
+  "w1": 54
+ },
+ {
+  "text": "video hoşuna gidiyorsa beğenmeyi unutma;",
+  "s": 33.5,
+  "e": 36.04,
+  "w0": 55,
+  "w1": 59
+ },
+ {
+  "text": "kanalın büyümesine en çok bu yardım ediyor.",
+  "s": 36.04,
+  "e": 38.4,
+  "w0": 60,
+  "w1": 66
+ }
+]

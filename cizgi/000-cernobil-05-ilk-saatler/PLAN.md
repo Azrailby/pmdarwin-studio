@@ -11,3 +11,8 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Gece: itfaiye kamyonları (siluet itfaiyeciler, yüz yok), çatıda turuncu yangın, hortumlar. Bir dozimetre ibresi sona dayanır ('ÖLÇÜLEMİYOR'). Kayıp cümlesinde siyah zemin, sakin rakamlar, çiçek/mum simgesi. Ceset, yanık, yara YOK. Pripyat sabahı: okul önünde siluet çocuklar, uzakta dumanlı santral. Son cümlede küçük Beğen rozeti vurgusu (CTA katmanı).
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-05-ilk-saatler.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+- Gece: itfaiye kamyonları santrale gelir, siluet itfaiyeciler (yüz yok) → çatıda turuncu yangın, hortumlar → sıradan kıyafetli siluet yakın plan →
+- dozimetre ibresi sona dayanır "ÖLÇÜLEMİYOR" → siyah zemin, mum: "2", sonra "+28" → sıra sıra siluet kasklar "İTFAİYECİLER · SANTRAL ÇALIŞANLARI" →
+- Pripyat sabahı, uzakta dumanlı santral → okul önünde siluet çocuklar → sakin sokak + Beğen/Takip rozetleri (sağ alt). Ceset/yanık/yara yok.
