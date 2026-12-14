@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Boğa gerçekten kırmızıya mı saldırır?",
+  "s": 0.04,
+  "e": 2.0,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Hayır.",
+  "s": 2.35,
+  "e": 2.54,
+  "w0": 5,
+  "w1": 5
+ },
+ {
+  "text": "Boğalar kırmızıyı ayırt edemiyor bile;",
+  "s": 3.01,
+  "e": 4.96,
+  "w0": 6,
+  "w1": 10
+ },
+ {
+  "text": "o rengi soluk bir ton olarak görüyorlar.",
+  "s": 5.41,
+  "e": 7.3,
+  "w0": 11,
+  "w1": 17
+ },
+ {
+  "text": "Onları kızdıran,",
+  "s": 7.74,
+  "e": 8.54,
+  "w0": 18,
+  "w1": 19
+ },
+ {
+  "text": "pelerinin sallanması.",
+  "s": 8.65,
+  "e": 9.7,
+  "w0": 20,
+  "w1": 21
+ },
+ {
+  "text": "Deneylerde boğalar,",
+  "s": 10.08,
+  "e": 11.32,
+  "w0": 22,
+  "w1": 23
+ },
+ {
+  "text": "hareket eden mavi ya da beyaz pelerine de aynı öfkeyle saldırdı.",
+  "s": 11.54,
+  "e": 15.36,
+  "w0": 24,
+  "w1": 34
+ },
+ {
+  "text": "Pelerinin kırmızı olması seyirciler için.",
+  "s": 16.72,
+  "e": 18.78,
+  "w0": 35,
+  "w1": 39
+ },
+ {
+  "text": "Sen de renge saldırdığını mı sanıyordun?",
+  "s": 21.25,
+  "e": 23.38,
+  "w0": 40,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.75,
+  "e": 24.56,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 24.84,
+  "e": 25.36,
+  "w0": 48,
+  "w1": 49
+ }
+]

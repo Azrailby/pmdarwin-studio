@@ -343,6 +343,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0127a-orka: hazır (14.12 17:44)
 - 0127b-baykus: hazır (14.12 17:47)
 - 0127c-kelebek: hazır (14.12 17:51)
+- 0128a-boga: hazır (14.12 17:54)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
