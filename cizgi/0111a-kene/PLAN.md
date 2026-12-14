@@ -17,3 +17,10 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Kene yakılmaz, yağ sürülmez; cımbızla dik çekilir, sağlık kuruluşuna gidilir. Kaynak: T.C. Sağlık Bakanlığı, CDC
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — ormanda kol yakın planı, kolda kene; çakmak alevi yaklaşır "YAKMAK?" → çarpı, yağ şişesi damlatır "YAĞ?" → çarpı, "İŞE YARAMAZ" damgası; kene şişer, deriye kırmızı oklar "İÇİNDEKİLERİ BOŞALTABİLİR"
+- how — "DOĞRUSU" + ince uçlu cımbız deriye en yakın yerden tutar, kene dik yukarı çekilir; "DERİYE YAKIN TUT · KIVIRMA · DİK ÇEK"
+- after — pamukla bölge temizlenir → yürüyüşçü sağlık ocağına yürür; "TEMİZLE · SAĞLIK KURULUŞUNA GİT"
+- you — ormanda düşünen yürüyüşçü "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

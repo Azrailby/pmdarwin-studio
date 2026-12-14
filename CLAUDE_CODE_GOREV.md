@@ -285,6 +285,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 000-cernobil-01-acilis: hazır (14.12 02:54)
 - 000-cernobil-02-pripyat: hazır (14.12 02:57)
 - 000-cernobil-03-test: hazır (14.12 02:59)
+- 0111a-kene: hazır (14.12 03:02)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

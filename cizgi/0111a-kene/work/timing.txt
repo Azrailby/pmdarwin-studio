@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.76 sn · 51 kelime · 9 parça · Whisper eşleşen 51/51
+  P00   0.04-  3.70  kare    1- 111  w0-9  Kene yapıştığında yakmak ya da üstüne yağ sürmek işe yaramaz;
+  P01   4.10-  7.16  kare  123- 215  w10-16  hatta kenenin içindekileri sana boşaltmasına yol açabilir.
+  P02   8.32-  8.78  kare  250- 263  w17-17  Doğrusu:
+  P03   8.78- 13.10  kare  263- 393  w18-29  İnce uçlu bir cımbızla keneyi deriye en yakın yerinden tut ve kıvırmadan,
+  P04  13.59- 14.58  kare  408- 437  w30-33  dik bir şekilde çek.
+  P05  15.00- 18.30  kare  450- 549  w34-42  Sonra bölgeyi temizle ve en yakın sağlık kuruluşuna git.
+  P06  18.75- 19.96  kare  562- 599  w43-46  Sen olsan ne yapardın?
+  P07  21.88- 22.64  kare  656- 679  w47-48  Yorumlara yaz,
+  P08  22.84- 23.40  kare  685- 702  w49-50  takip et.
+toplam kare (30 fps): 743
