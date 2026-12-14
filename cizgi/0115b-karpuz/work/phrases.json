@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Karpuz çekirdeği yutarsan midende karpuz biter mi?",
+  "s": 0.04,
+  "e": 2.86,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Hayır.",
+  "s": 3.26,
+  "e": 6.12,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "Bir tohumun filizlenmesi için toprak,",
+  "s": 6.45,
+  "e": 8.62,
+  "w0": 8,
+  "w1": 12
+ },
+ {
+  "text": "ışık ve zaman gerekir.",
+  "s": 8.89,
+  "e": 10.18,
+  "w0": 13,
+  "w1": 16
+ },
+ {
+  "text": "Midende ise karanlık ve güçlü bir asit var.",
+  "s": 11.48,
+  "e": 14.02,
+  "w0": 17,
+  "w1": 24
+ },
+ {
+  "text": "Çekirdek ya sindirilir ya da birkaç gün içinde olduğu gibi vücudundan çıkar.",
+  "s": 14.44,
+  "e": 19.04,
+  "w0": 25,
+  "w1": 36
+ },
+ {
+  "text": "Hatta kavrulmuş karpuz çekirdeği yenen bir atıştırmalık.",
+  "s": 19.59,
+  "e": 22.66,
+  "w0": 37,
+  "w1": 43
+ },
+ {
+  "text": "Sen bunu çocukken duymuş muydun?",
+  "s": 22.98,
+  "e": 24.54,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.95,
+  "e": 25.66,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 25.88,
+  "e": 26.36,
+  "w0": 51,
+  "w1": 52
+ }
+]

@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Karpuz çekirdeği yutarsan midende karpuz biter mi? | KANCA (kare 0): 'KARPUZ ÇEKIRDEĞI YUTSAN MIDENDE KARPUZ BITER MI?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Hayır. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Bir tohumun filizlenmesi için toprak, ışık ve zaman gerekir. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Midende ise karanlık ve güçlü bir asit var. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Çekirdek ya sindirilir ya da birkaç gün içinde olduğu gibi vücudundan çıkar. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Hatta kavrulmuş karpuz çekirdeği yenen bir atıştırmalık. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Karpuz çekirdeği yutarsan midende karpuz biter mi? | hook: bahçede karpuz dilimli çocuk dehşette, karnından sarmaşık filizlenir, ucunda minik karpuz; 'KARPUZ ÇEKİRDEĞİ YUTSAN MİDENDE KARPUZ BİTER Mİ?' |
+| Hayır. | no: 'HAYIR' damgası, sarmaşık geri çekilir, çocuk rahatlar |
+| Bir tohumun filizlenmesi için toprak, ışık ve zaman gerekir. | seed: saksıda filizlenen tohum; maddeler 'TOPRAK · IŞIK · ZAMAN' |
+| Midende ise karanlık ve güçlü bir asit var. | stomach: mide kesiti, fokurdayan asit, çekirdek düşer 'KARANLIK + GÜÇLÜ ASİT' |
+| Çekirdek ya sindirilir ya da birkaç gün içinde olduğu gibi vücudundan çıkar. | out: çekirdek bağırsaktan akar 'YA SİNDİRİLİR YA DA OLDUĞU GİBİ ÇIKAR', kart 'BİRKAÇ GÜN İÇİNDE' |
+| Hatta kavrulmuş karpuz çekirdeği yenen bir atıştırmalık. | snack + you + cta: kavrulmuş çekirdek kâsesi 'ATIŞTIRMALIK' → düşünen çocuk 'SEN BUNU ÇOCUKKEN DUYMUŞ MUYDUN?' → 'YORUMLARA YAZ!'; döngü |
 | Sen bunu çocukken duymuş muydun? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 

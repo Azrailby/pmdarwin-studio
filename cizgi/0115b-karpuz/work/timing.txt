@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 31.49 sn · 53 kelime · 10 parça · Whisper eşleşen 53/53
+  P00   0.04-  2.86  kare    1-  86  w0-6  Karpuz çekirdeği yutarsan midende karpuz biter mi?
+  P01   3.26-  6.12  kare   98- 184  w7-7  Hayır.
+  P02   6.45-  8.62  kare  194- 259  w8-12  Bir tohumun filizlenmesi için toprak,
+  P03   8.89- 10.18  kare  267- 305  w13-16  ışık ve zaman gerekir.
+  P04  11.48- 14.02  kare  344- 421  w17-24  Midende ise karanlık ve güçlü bir asit var.
+  P05  14.44- 19.04  kare  433- 571  w25-36  Çekirdek ya sindirilir ya da birkaç gün içinde olduğu gibi vücudundan çıkar.
+  P06  19.59- 22.66  kare  588- 680  w37-43  Hatta kavrulmuş karpuz çekirdeği yenen bir atıştırmalık.
+  P07  22.98- 24.54  kare  689- 736  w44-48  Sen bunu çocukken duymuş muydun?
+  P08  24.95- 25.66  kare  748- 770  w49-50  Yorumlara yaz,
+  P09  25.88- 26.36  kare  776- 791  w51-52  takip et.
+toplam kare (30 fps): 975
