@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Çölde kaybolsan gündüz mü yürümelisin, gece mi? | KANCA (kare 0): 'ÇÖLDE KAYBOLSAN GÜNDÜZ MÜ GECE MI YÜRÜMELISIN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Gündüz güneş altında yürürsen terle çok hızlı su kaybedersin. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Doğrusu: Gündüz gölge bul ve dinlen, serin saatlerde ya da gece yürü. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Kıyafetlerini çıkarma; seni güneşten korur ve terinin buharlaşmasını yavaşlatır. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Suyunu azar azar değil, susadıkça iç. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan ne yapardın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Çölde kaybolsan gündüz mü yürümelisin, gece mi? | hook: kızgın güneş altında kumulda terleyen gezgin, ☀/☾ simgeleri; 'ÇÖLDE KAYBOLSAN GÜNDÜZ MÜ GECE Mİ YÜRÜMELİSİN?' |
+| Gündüz güneş altında yürürsen terle çok hızlı su kaybedersin. | sweat: yürüyen gezgin, ter damlası, 'VÜCUDUNDAKİ SU' ölçeri düşer 'GÜNEŞ ALTINDA HIZLI SU KAYBI' |
+| Doğrusu: Gündüz gölge bul ve dinlen, serin saatlerde ya da gece yürü. | shade: 'DOĞRUSU' damgası, kaya gölgesinde oturan gezgin 'GÖLGEDE DİNLEN' → yıldızlı gece yürüyüşü 'YA DA GECE YÜRÜ' |
+| Kıyafetlerini çıkarma; seni güneşten korur ve terinin buharlaşmasını yavaşlatır. | clothes: uzun kollu gezgin 'KIYAFETLERİNİ ÇIKARMA!'; maddeler 'GÜNEŞTEN KORUR · TERİ YAVAŞLATIR' |
+| Suyunu azar azar değil, susadıkça iç. | water: mataradan içer 'AZAR AZAR ✗ · SUSADIKÇA İÇ ✓' → düşünen gezgin 'SEN OLSAN NE YAPARDIN?' |
+| Sen olsan ne yapardın? | cta: 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.

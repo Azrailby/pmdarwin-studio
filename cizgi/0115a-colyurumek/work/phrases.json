@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Çölde kaybolsan gündüz mü yürümelisin,",
+  "s": 0.07,
+  "e": 2.16,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "gece mi?",
+  "s": 2.26,
+  "e": 2.68,
+  "w0": 5,
+  "w1": 6
+ },
+ {
+  "text": "Gündüz güneş altında yürürsen terle çok hızlı su kaybedersin.",
+  "s": 3.8,
+  "e": 7.38,
+  "w0": 7,
+  "w1": 15
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 9.42,
+  "e": 10.04,
+  "w0": 16,
+  "w1": 16
+ },
+ {
+  "text": "Gündüz gölge bul ve dinlen,",
+  "s": 10.56,
+  "e": 12.1,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "serin saatlerde ya da gece yürü.",
+  "s": 12.36,
+  "e": 14.0,
+  "w0": 22,
+  "w1": 27
+ },
+ {
+  "text": "Kıyafetlerini çıkarma;",
+  "s": 14.43,
+  "e": 15.6,
+  "w0": 28,
+  "w1": 29
+ },
+ {
+  "text": "seni güneşten korur ve terinin buharlaşmasını yavaşlatır.",
+  "s": 15.8,
+  "e": 18.96,
+  "w0": 30,
+  "w1": 36
+ },
+ {
+  "text": "Suyunu azar azar değil,",
+  "s": 20.19,
+  "e": 21.42,
+  "w0": 37,
+  "w1": 40
+ },
+ {
+  "text": "susadıkça iç.",
+  "s": 21.82,
+  "e": 22.52,
+  "w0": 41,
+  "w1": 42
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 24.3,
+  "e": 25.44,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 27.89,
+  "e": 28.68,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 28.9,
+  "e": 29.42,
+  "w0": 49,
+  "w1": 50
+ }
+]
