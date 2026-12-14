@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Pirana dolu bir nehre düşsen,",
+  "s": 0.05,
+  "e": 1.74,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "filmlerdeki gibi saniyeler içinde sadece kemiklerin mi kalır?",
+  "s": 2.1,
+  "e": 5.46,
+  "w0": 5,
+  "w1": 12
+ },
+ {
+  "text": "Hayır.",
+  "s": 5.87,
+  "e": 6.04,
+  "w0": 13,
+  "w1": 13
+ },
+ {
+  "text": "Bu efsane büyük ölçüde abartılmış hikâyelerden geliyor.",
+  "s": 6.63,
+  "e": 9.66,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "Piranalar insanlara nadiren saldırır;",
+  "s": 10.1,
+  "e": 12.4,
+  "w0": 21,
+  "w1": 24
+ },
+ {
+  "text": "saldırdıklarında da genellikle küçük ısırıklar olur.",
+  "s": 12.89,
+  "e": 15.52,
+  "w0": 25,
+  "w1": 30
+ },
+ {
+  "text": "Amazon'da insanlar pirana olan sularda yüzer.",
+  "s": 15.88,
+  "e": 19.06,
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "text": "Yine de kanayan bir yarayla suya girme.",
+  "s": 19.47,
+  "e": 21.58,
+  "w0": 37,
+  "w1": 43
+ },
+ {
+  "text": "Sen o nehre girer miydin?",
+  "s": 21.93,
+  "e": 23.3,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.65,
+  "e": 24.52,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 24.83,
+  "e": 25.38,
+  "w0": 51,
+  "w1": 52
+ }
+]

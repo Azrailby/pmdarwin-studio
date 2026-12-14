@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.73 sn · 53 kelime · 11 parça · Whisper eşleşen 53/53
+  P00   0.05-  1.74  kare    2-  52  w0-4  Pirana dolu bir nehre düşsen,
+  P01   2.10-  5.46  kare   63- 164  w5-12  filmlerdeki gibi saniyeler içinde sadece kemiklerin mi kalır?
+  P02   5.87-  6.04  kare  176- 181  w13-13  Hayır.
+  P03   6.63-  9.66  kare  199- 290  w14-20  Bu efsane büyük ölçüde abartılmış hikâyelerden geliyor.
+  P04  10.10- 12.40  kare  303- 372  w21-24  Piranalar insanlara nadiren saldırır;
+  P05  12.89- 15.52  kare  387- 466  w25-30  saldırdıklarında da genellikle küçük ısırıklar olur.
+  P06  15.88- 19.06  kare  476- 572  w31-36  Amazon'da insanlar pirana olan sularda yüzer.
+  P07  19.47- 21.58  kare  584- 647  w37-43  Yine de kanayan bir yarayla suya girme.
+  P08  21.93- 23.30  kare  658- 699  w44-48  Sen o nehre girer miydin?
+  P09  23.65- 24.52  kare  710- 736  w49-50  Yorumlara yaz,
+  P10  24.83- 25.38  kare  745- 761  w51-52  takip et.
+toplam kare (30 fps): 802
