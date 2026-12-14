@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.04 sn · 54 kelime · 13 parça · Whisper eşleşen 53/54
+  P00   0.04-  2.18  kare    1-  65  w0-5  Bir gecede saçların bembeyaz olabilir mi?
+  P01   2.59-  2.78  kare   78-  83  w6-6  Hayır;
+  P02   3.22-  4.74  kare   97- 142  w7-10  çıkmış saçın rengi değişmez.
+  P03   5.11-  7.42  kare  153- 223  w11-15  Ama stres gerçekten saçını ağartabilir.
+  P04   7.83-  9.96  kare  235- 299  w16-19  Harvard'ın araştırmasına göre stres,
+  P05  10.44- 12.56  kare  313- 377  w20-25  saçına renk veren kök hücreleri tüketiyor.
+  P06  12.96- 14.98  kare  389- 449  w26-30  Sonra çıkan yeni teller renksiz,
+  P07  15.14- 16.14  kare  454- 484  w31-33  yani beyaz çıkıyor.
+  P08  16.47- 17.62  kare  494- 529  w34-37  Yani bir gecede değil,
+  P09  17.88- 19.48  kare  536- 584  w38-42  ama birkaç ay içinde olabilir.
+  P10  22.96- 24.88  kare  689- 746  w43-49  Sen ilk beyaz telini ne zaman gördün?
+  P11  25.29- 26.08  kare  759- 782  w50-51  Yorumlara yaz,
+  P12  26.24- 26.78  kare  787- 803  w52-53  takip et.
+toplam kare (30 fps): 902

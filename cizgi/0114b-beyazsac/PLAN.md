@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bir gecede saçların bembeyaz olabilir mi? | KANCA (kare 0): 'BIR GECEDE SAÇLARIN BEMBEYAZ OLABILIR MI?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Hayır; çıkmış saçın rengi değişmez. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ama stres gerçekten saçını ağartabilir. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Harvard'ın araştırmasına göre stres, saçına renk veren kök hücreleri tüketiyor. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sonra çıkan yeni teller renksiz, yani beyaz çıkıyor. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yani bir gecede değil, ama birkaç ay içinde olabilir. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Bir gecede saçların bembeyaz olabilir mi? | hook: gece banyo aynası, bembeyaz dikilmiş saçlı adam dehşette, saat 03:00; 'BİR GECEDE SAÇLARIN BEMBEYAZ OLABİLİR Mİ?' |
+| Hayır; çıkmış saçın rengi değişmez. | no: deri kesitinden çıkan koyu tel, 'HAYIR' damgası 'ÇIKMIŞ SAÇIN RENGİ DEĞİŞMEZ' |
+| Ama stres gerçekten saçını ağartabilir. | stress: masada yığılan kâğıtlar, titreyen telefon, terleyen adam; STRES ölçeri |
+| Harvard'ın araştırmasına göre stres, saçına renk veren kök hücreleri tüketiyor. | harvard: kıl kökü kesiti, amber renk kök hücreleri söner; kart 'HARVARD · NATURE 2020' |
+| Sonra çıkan yeni teller renksiz, yani beyaz çıkıyor. | months: (kökten beyaz tel uzar 'YENİ TELLER BEYAZ ÇIKIYOR') → takvim akar '1 GECE ✗' / 'BİRKAÇ AY ✓'; sessiz arada aynada saç ağarır |
+| Yani bir gecede değil, ama birkaç ay içinde olabilir. | you + cta: düşünen adam 'SEN İLK BEYAZ TELİNİ NE ZAMAN GÖRDÜN?' → 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 | Sen ilk beyaz telini ne zaman gördün? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
