@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Akrep sokarsa ölür müsün?",
+  "s": 0.04,
+  "e": 1.54,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Dünyadaki akrep türlerinin büyük çoğunluğu insan için öldürücü değil;",
+  "s": 2.69,
+  "e": 6.44,
+  "w0": 4,
+  "w1": 12
+ },
+ {
+  "text": "sokması arı sokmasına benzer.",
+  "s": 6.83,
+  "e": 8.48,
+  "w0": 13,
+  "w1": 16
+ },
+ {
+  "text": "Ama birkaç tür gerçekten tehlikeli,",
+  "s": 9.48,
+  "e": 11.42,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "özellikle çocuklar ve yaşlılar için.",
+  "s": 11.81,
+  "e": 13.58,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "Türkiye'de de bunlardan var.",
+  "s": 13.95,
+  "e": 15.38,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "Sokulan yeri sabit tut,",
+  "s": 15.81,
+  "e": 17.04,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "soğuk uygula ve vakit kaybetmeden sağlık kuruluşuna git.",
+  "s": 17.45,
+  "e": 20.2,
+  "w0": 35,
+  "w1": 42
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 20.6,
+  "e": 21.78,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.12,
+  "e": 22.94,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 23.22,
+  "e": 23.7,
+  "w0": 49,
+  "w1": 50
+ }
+]

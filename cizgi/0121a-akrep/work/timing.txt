@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.00 sn · 51 kelime · 11 parça · Whisper eşleşen 50/51
+  P00   0.04-  1.54  kare    1-  46  w0-3  Akrep sokarsa ölür müsün?
+  P01   2.69-  6.44  kare   81- 193  w4-12  Dünyadaki akrep türlerinin büyük çoğunluğu insan için öldürücü değil;
+  P02   6.83-  8.48  kare  205- 254  w13-16  sokması arı sokmasına benzer.
+  P03   9.48- 11.42  kare  284- 343  w17-21  Ama birkaç tür gerçekten tehlikeli,
+  P04  11.81- 13.58  kare  354- 407  w22-26  özellikle çocuklar ve yaşlılar için.
+  P05  13.95- 15.38  kare  418- 461  w27-30  Türkiye'de de bunlardan var.
+  P06  15.81- 17.04  kare  474- 511  w31-34  Sokulan yeri sabit tut,
+  P07  17.45- 20.20  kare  524- 606  w35-42  soğuk uygula ve vakit kaybetmeden sağlık kuruluşuna git.
+  P08  20.60- 21.78  kare  618- 653  w43-46  Sen olsan ne yapardın?
+  P09  22.12- 22.94  kare  664- 688  w47-48  Yorumlara yaz,
+  P10  23.22- 23.70  kare  697- 711  w49-50  takip et.
+toplam kare (30 fps): 751
