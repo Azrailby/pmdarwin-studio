@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Tıraş olunca kıllar daha kalın ve koyu mu çıkar?",
+  "s": 0.04,
+  "e": 2.84,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Hayır,",
+  "s": 3.35,
+  "e": 3.56,
+  "w0": 9,
+  "w1": 9
+ },
+ {
+  "text": "bu bir efsane.",
+  "s": 3.87,
+  "e": 4.58,
+  "w0": 10,
+  "w1": 12
+ },
+ {
+  "text": "Kılın kalınlığı ve rengi deri altındaki kökte belirlenir;",
+  "s": 4.96,
+  "e": 8.4,
+  "w0": 13,
+  "w1": 20
+ },
+ {
+  "text": "jilet köke dokunmaz.",
+  "s": 8.94,
+  "e": 10.14,
+  "w0": 21,
+  "w1": 23
+ },
+ {
+  "text": "Doğal kılın ucu incedir.",
+  "s": 10.53,
+  "e": 12.0,
+  "w0": 24,
+  "w1": 27
+ },
+ {
+  "text": "Jilet onu ortasından kesince küt bir uç kalır.",
+  "s": 12.34,
+  "e": 15.24,
+  "w0": 28,
+  "w1": 35
+ },
+ {
+  "text": "Bu küt uç uzarken daha kalın ve sert görünür.",
+  "s": 15.58,
+  "e": 18.4,
+  "w0": 36,
+  "w1": 44
+ },
+ {
+  "text": "Sen bu efsaneye inanmış mıydın?",
+  "s": 18.75,
+  "e": 20.36,
+  "w0": 45,
+  "w1": 49
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.68,
+  "e": 21.44,
+  "w0": 50,
+  "w1": 51
+ },
+ {
+  "text": "takip et.",
+  "s": 21.56,
+  "e": 22.16,
+  "w0": 52,
+  "w1": 53
+ }
+]

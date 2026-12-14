@@ -291,6 +291,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0111c-serap: hazır (14.12 03:13)
 - 000-cernobil-05-ilk-saatler: hazır (14.12 03:17)
 - 0112a-denizanasi: hazır (14.12 03:19)
+- 0112b-tiras: hazır (14.12 03:22)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

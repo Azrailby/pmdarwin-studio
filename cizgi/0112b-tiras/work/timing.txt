@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.52 sn · 54 kelime · 11 parça · Whisper eşleşen 54/54
+  P00   0.04-  2.84  kare    1-  85  w0-8  Tıraş olunca kıllar daha kalın ve koyu mu çıkar?
+  P01   3.35-  3.56  kare  100- 107  w9-9  Hayır,
+  P02   3.87-  4.58  kare  116- 137  w10-12  bu bir efsane.
+  P03   4.96-  8.40  kare  149- 252  w13-20  Kılın kalınlığı ve rengi deri altındaki kökte belirlenir;
+  P04   8.94- 10.14  kare  268- 304  w21-23  jilet köke dokunmaz.
+  P05  10.53- 12.00  kare  316- 360  w24-27  Doğal kılın ucu incedir.
+  P06  12.34- 15.24  kare  370- 457  w28-35  Jilet onu ortasından kesince küt bir uç kalır.
+  P07  15.58- 18.40  kare  467- 552  w36-44  Bu küt uç uzarken daha kalın ve sert görünür.
+  P08  18.75- 20.36  kare  562- 611  w45-49  Sen bu efsaneye inanmış mıydın?
+  P09  20.68- 21.44  kare  620- 643  w50-51  Yorumlara yaz,
+  P10  21.56- 22.16  kare  647- 665  w52-53  takip et.
+toplam kare (30 fps): 706

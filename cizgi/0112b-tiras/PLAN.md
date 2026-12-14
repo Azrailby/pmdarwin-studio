@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Tıraş kılın kalınlığını, rengini ya da çıkış hızını değiştirmez. Kaynak: Mayo Clinic
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — banyo aynası önünde jiletle tıraş olan adam, yüzünde köpük; "TIRAŞ OLUNCA KILLAR DAHA KALIN MI ÇIKAR?"
+- myth — aynı adam, "HAYIR" + "EFSANE" damgası
+- root — deri kesiti (makro): deri altındaki kök soğanı parlar "KALINLIK VE RENK KÖKTE"; jilet yüzeyde kayar, köke inmez "JİLET KÖKE DOKUNMAZ"
+- tip — doğal kılın sivri ince ucu yakın plan "UÇ İNCE"
+- cut — jilet kılı ortasından keser, küt uç kalır "KÜT UÇ"
+- grow — küt uçlu kıllar uzar, daha kalın görünür; karşılaştırma "AYNI KALINLIK · SADECE GÖRÜNÜŞ"
+- you — düşünen adam "SEN BU EFSANEYE İNANMIŞ MIYDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
