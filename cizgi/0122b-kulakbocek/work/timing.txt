@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.04 sn · 53 kelime · 14 parça · Whisper eşleşen 53/53
+  P00   0.04-  1.34  kare    1-  40  w0-2  Kulağına böcek kaçarsa,
+  P01   1.76-  4.70  kare   53- 141  w3-11  ilk refleksin parmağını ya da kulak çubuğunu sokmak olur.
+  P02   5.12-  5.86  kare  154- 176  w12-13  Sakın yapma.
+  P03   6.21-  7.96  kare  186- 239  w14-18  Böceği daha da içeri itebilir,
+  P04   8.28-  9.92  kare  248- 298  w19-21  kulak zarını zedeleyebilirsin.
+  P05  10.30- 10.82  kare  309- 325  w22-22  Doğrusu:
+  P06  11.06- 11.58  kare  332- 347  w23-24  Sakin ol,
+  P07  11.66- 13.48  kare  350- 404  w25-31  başını o tarafa eğ ve hafifçe salla;
+  P08  13.86- 14.94  kare  416- 448  w32-35  çoğu böcek kendi çıkar.
+  P09  17.31- 18.66  kare  519- 560  w36-39  Çıkmazsa ya da ağrı,
+  P10  18.86- 20.86  kare  566- 626  w40-44  kanama olursa sağlık kuruluşuna git.
+  P11  21.24- 22.50  kare  637- 675  w45-48  Sen olsan ne yapardın?
+  P12  22.84- 23.74  kare  685- 712  w49-50  Yorumlara yaz,
+  P13  24.08- 24.66  kare  722- 740  w51-52  takip et.
+toplam kare (30 fps): 782

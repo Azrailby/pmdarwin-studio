@@ -326,6 +326,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0121b-sise: hazır (14.12 13:03)
 - 0121c-otzi: hazır (14.12 13:06)
 - 0122a-ahtapot: hazır (14.12 13:09)
+- 0122b-kulakbocek: hazır (14.12 13:11)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
