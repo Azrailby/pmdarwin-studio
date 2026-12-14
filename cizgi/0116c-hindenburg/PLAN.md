@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Hindenburg zeplini yanarken içinde olsaydın, kurtulma şansın sanılandan yüksekti. | KANCA (kare 0): 'HINDENBURG YANARKEN İÇINDEYSEN KURTULUR MUYDUN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Zeplin otuz dört saniyede yanıp yere çakıldı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ama içindeki doksan yedi kişiden altmış ikisi kurtuldu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Kurtulanların çoğu, zeplin yere yaklaşınca pencerelerden atladı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yani panik değil, doğru anı beklemek hayat kurtardı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan atlar mıydın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Hindenburg zeplini yanarken içinde olsaydın, kurtulma şansın sanılandan yüksekti. | hook: 1937 zeplin kabini, pencerelerde alev ışığı, kabin yatar; tutunan yolcu 'HİNDENBURG YANARKEN İÇİNDEYSEN KURTULUR MUYDUN?' + kart '1937 · ABD' |
+| Zeplin otuz dört saniyede yanıp yere çakıldı. | burn: dıştan kuyruktan alev alan zeplin alçalır, sayaç '34 SANİYEDE YERE ÇAKILDI' |
+| Ama içindeki doksan yedi kişiden altmış ikisi kurtuldu. | survived: 97 insan simgesi, 62'si yeşile döner '97 KİŞİDEN 62'Sİ KURTULDU' |
+| Kurtulanların çoğu, zeplin yere yaklaşınca pencerelerden atladı. | jump: yere yaklaşan yanan zeplin, yolcu kısa mesafe atlar 'YERE YAKLAŞINCA PENCEREDEN ATLADILAR' |
+| Yani panik değil, doğru anı beklemek hayat kurtardı. | wait: pencerede bekleyen yolcu, yükseklik ölçeri düşer 'PANİK ✗ · DOĞRU AN ✓' |
+| Sen olsan atlar mıydın? | you + cta: 'SEN OLSAN ATLAR MIYDIN?' → 'YORUMLARA YAZ!'; döngü |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.

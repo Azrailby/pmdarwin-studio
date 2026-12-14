@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.64 sn · 47 kelime · 11 parça · Whisper eşleşen 47/47
+  P00   0.07-  2.48  kare    2-  74  w0-4  Hindenburg zeplini yanarken içinde olsaydın,
+  P01   2.74-  4.72  kare   82- 142  w5-8  kurtulma şansın sanılandan yüksekti.
+  P02   5.04-  7.98  kare  151- 239  w9-15  Zeplin 34 saniyede yanıp yere çakıldı.
+  P03   8.34- 11.30  kare  250- 339  w16-23  Ama içindeki 97 kişiden 62'si kurtuldu.
+  P04  11.61- 12.78  kare  348- 383  w24-25  Kurtulanların çoğu,
+  P05  12.86- 15.32  kare  386- 460  w26-30  zeplin yere yaklaşınca pencerelerden atladı.
+  P06  15.69- 16.52  kare  471- 496  w31-33  Yani panik değil,
+  P07  17.08- 18.76  kare  512- 563  w34-38  doğru anı beklemek hayat kurtardı.
+  P08  19.12- 20.34  kare  574- 610  w39-42  Sen olsan atlar mıydın?
+  P09  20.71- 21.48  kare  621- 644  w43-44  Yorumlara yaz,
+  P10  21.79- 22.28  kare  654- 668  w45-46  takip et.
+toplam kare (30 fps): 710
