@@ -1031,3 +1031,6 @@ and run me again.  I am stopping in case y
 2026-12-14 09:00:34  push başarısız (3 deneme)
 2026-12-14 09:00:34  000-cernobil-08-bedel: başladı
 2026-12-14 09:03:45  000-cernobil-08-bedel: bitti (190 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-14 09:04:54  push başarısız (3 deneme)
+2026-12-14 09:04:54  000-cernobil-09-bugun-kapanis: başladı
+2026-12-14 09:08:36  000-cernobil-09-bugun-kapanis: bitti (222 sn) |   QA sayfas�: out/qa_sheet.jpg
