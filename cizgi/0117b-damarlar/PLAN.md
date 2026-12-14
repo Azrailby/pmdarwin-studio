@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Vücudundaki bütün damarları uç uca ekleseydin, yaklaşık yüz bin kilometrelik bir hat çıkardı. | KANCA (kare 0): 'DAMARLARINI UÇ UCA EKLESEN DÜNYA'YI KAÇ KEZ SARAR?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Bu, Dünya'yı ekvatordan iki buçuk kez sarmaya yeter. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Damarların çoğu kılcal damar; saç telinden bile ince. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Kalbin bu yolu her gün durmadan dolaşacak kadar kan pompalıyor. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen bunu biliyor muydun? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
+| Vücudundaki bütün damarları uç uca ekleseydin, yaklaşık yüz bin kilometrelik bir hat çıkardı. | hook: gün batımında adamın elinden ufka uzanan kırmızı damar hattı; 'DAMARLARINI UÇ UCA EKLESEN DÜNYA'YI KAÇ KEZ SARAR?' → sayaç '100.000 KM · BİR HAT!' |
+| Bu, Dünya'yı ekvatordan iki buçuk kez sarmaya yeter. | earth: uzayda Dünya, kırmızı hat ekvatoru sarar 'EKVATORDAN 2,5 KEZ!' |
+| Damarların çoğu kılcal damar; saç telinden bile ince. | capillary: büyüteçte saç teli ve kılcal damar 'ÇOĞU KILCAL DAMAR · SAÇ TELİNDEN BİLE İNCE' |
+| Kalbin bu yolu her gün durmadan dolaşacak kadar kan pompalıyor. | heart: atan kalp, dolaşım halkası 'KALBİN HER GÜN DURMADAN', kart |
+| Sen bunu biliyor muydun? | you: düşünen adam 'SEN BUNU BİLİYOR MUYDUN?' |
+| Yorumlara yaz, takip et. | cta: 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Bir yetişkinin damar uzunluğu ~100.000 km olarak tahmin edilir. Kaynak: Franklin Institute

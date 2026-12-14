@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.10 sn · 47 kelime · 10 parça · Whisper eşleşen 46/47
+  P00   0.04-  3.00  kare    1-  90  w0-5  Vücudundaki bütün damarları uç uca ekleseydin,
+  P01   3.29-  5.76  kare   99- 173  w6-12  yaklaşık 100.000 km'lik bir hat çıkardı.
+  P02   6.14-  6.28  kare  184- 188  w13-13  Bu,
+  P03   6.28-  9.40  kare  188- 282  w14-20  Dünya'yı ekvatordan 2,5 kez sarmaya yeter.
+  P04   9.86- 11.80  kare  296- 354  w21-24  Damarların çoğu kılcal damar;
+  P05  12.02- 13.38  kare  361- 401  w25-28  saç telinden bile ince.
+  P06  14.50- 18.18  kare  435- 545  w29-38  Kalbin bu yolu her gün durmadan dolaşacak kadar kan pompalıyor.
+  P07  18.63- 19.76  kare  559- 593  w39-42  Sen bunu biliyor muydun?
+  P08  20.13- 20.94  kare  604- 628  w43-44  Yorumlara yaz,
+  P09  21.25- 21.78  kare  638- 653  w45-46  takip et.
+toplam kare (30 fps): 693
