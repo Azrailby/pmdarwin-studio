@@ -319,6 +319,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0119a-pirana: hazır (14.12 12:43)
 - 0119b-mavigoz: hazır (14.12 12:46)
 - 0119c-waterloo: hazır (14.12 12:48)
+- 0120a-hipopotam: hazır (14.12 12:51)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

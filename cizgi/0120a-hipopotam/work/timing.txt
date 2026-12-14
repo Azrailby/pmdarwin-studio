@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.91 sn · 54 kelime · 11 parça · Whisper eşleşen 54/54
+  P00   0.05-  2.26  kare    2-  68  w0-4  Hipopotam tombul ve yavaş görünür,
+  P01   2.71-  4.34  kare   81- 130  w5-8  ama ondan kaçabileceğini sanma.
+  P02   4.66-  7.32  kare  140- 220  w9-14  Karada saatte 30 km'ye kadar koşabilir;
+  P03   7.54-  7.74  kare  226- 232  w15-15  bu,
+  P04   8.14-  9.34  kare  244- 280  w16-18  çoğu insandan hızlı.
+  P05  10.93- 13.30  kare  328- 399  w19-25  Kendi bölgesini ve yavrusunu çok sert korur.
+  P06  13.66- 17.34  kare  410- 520  w26-35  Afrika'da her yıl yüzlerce insanın ölümüne yol açtığı tahmin ediliyor.
+  P07  17.77- 21.88  kare  533- 656  w36-45  Hipopotamı görürsen mesafeni koru ve onunla su arasına asla girme.
+  P08  22.25- 23.44  kare  668- 703  w46-49  Sen olsan ne yapardın?
+  P09  23.81- 24.64  kare  714- 739  w50-51  Yorumlara yaz,
+  P10  25.03- 25.60  kare  751- 768  w52-53  takip et.
+toplam kare (30 fps): 808

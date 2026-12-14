@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Hipopotam tombul ve yavaş görünür,",
+  "s": 0.05,
+  "e": 2.26,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "ama ondan kaçabileceğini sanma.",
+  "s": 2.71,
+  "e": 4.34,
+  "w0": 5,
+  "w1": 8
+ },
+ {
+  "text": "Karada saatte 30 km'ye kadar koşabilir;",
+  "s": 4.66,
+  "e": 7.32,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "bu,",
+  "s": 7.54,
+  "e": 7.74,
+  "w0": 15,
+  "w1": 15
+ },
+ {
+  "text": "çoğu insandan hızlı.",
+  "s": 8.14,
+  "e": 9.34,
+  "w0": 16,
+  "w1": 18
+ },
+ {
+  "text": "Kendi bölgesini ve yavrusunu çok sert korur.",
+  "s": 10.93,
+  "e": 13.3,
+  "w0": 19,
+  "w1": 25
+ },
+ {
+  "text": "Afrika'da her yıl yüzlerce insanın ölümüne yol açtığı tahmin ediliyor.",
+  "s": 13.66,
+  "e": 17.34,
+  "w0": 26,
+  "w1": 35
+ },
+ {
+  "text": "Hipopotamı görürsen mesafeni koru ve onunla su arasına asla girme.",
+  "s": 17.77,
+  "e": 21.88,
+  "w0": 36,
+  "w1": 45
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 22.25,
+  "e": 23.44,
+  "w0": 46,
+  "w1": 49
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.81,
+  "e": 24.64,
+  "w0": 50,
+  "w1": 51
+ },
+ {
+  "text": "takip et.",
+  "s": 25.03,
+  "e": 25.6,
+  "w0": 52,
+  "w1": 53
+ }
+]
