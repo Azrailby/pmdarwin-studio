@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Vücudundaki bütün demiri toplasan,",
+  "s": 0.04,
+  "e": 1.98,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "sadece küçük bir çivi yapabilirsin.",
+  "s": 2.23,
+  "e": 4.12,
+  "w0": 4,
+  "w1": 8
+ },
+ {
+  "text": "Yetişkin bir insanda yaklaşık 4 gram demir var.",
+  "s": 4.49,
+  "e": 7.2,
+  "w0": 9,
+  "w1": 16
+ },
+ {
+  "text": "Ama bu 4 gram hayati:",
+  "s": 7.57,
+  "e": 8.96,
+  "w0": 17,
+  "w1": 21
+ },
+ {
+  "text": "Demirin çoğu kanında,",
+  "s": 8.96,
+  "e": 10.3,
+  "w0": 22,
+  "w1": 24
+ },
+ {
+  "text": "oksijeni taşıyan hemoglobinde.",
+  "s": 10.68,
+  "e": 12.36,
+  "w0": 25,
+  "w1": 27
+ },
+ {
+  "text": "Kanını kırmızı yapan da o.",
+  "s": 13.7,
+  "e": 15.42,
+  "w0": 28,
+  "w1": 32
+ },
+ {
+  "text": "Demir eksikse yorgun düşer,",
+  "s": 15.8,
+  "e": 17.24,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "nefes nefese kalırsın.",
+  "s": 17.48,
+  "e": 18.62,
+  "w0": 37,
+  "w1": 39
+ },
+ {
+  "text": "Sen vücudunda demir olduğunu biliyor muydun?",
+  "s": 21.61,
+  "e": 24.0,
+  "w0": 40,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.34,
+  "e": 25.14,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 25.34,
+  "e": 25.84,
+  "w0": 48,
+  "w1": 49
+ }
+]

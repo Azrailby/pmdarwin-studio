@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Vücudundaki bütün demiri toplasan, sadece küçük bir çivi yapabilirsin. | KANCA (kare 0): 'KANINDAKI DEMIRDEN KAÇ ÇIVI YAPILIR?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Yetişkin bir insanda yaklaşık dört gram demir var. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ama bu dört gram hayati: Demirin çoğu kanında, oksijeni taşıyan hemoglobinde. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Kanını kırmızı yapan da o. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Demir eksikse yorgun düşer, nefes nefese kalırsın. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen vücudunda demir olduğunu biliyor muydun? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Vücudundaki bütün demiri toplasan, sadece küçük bir çivi yapabilirsin. | hook: atölyede adamın gövdesinden parlayan demir zerreleri akar, önünde çivi oluşur; 'KANINDAKİ DEMİRDEN KAÇ ÇİVİ YAPILIR?' → 'SADECE 1 KÜÇÜK ÇİVİ!' |
+| Yetişkin bir insanda yaklaşık dört gram demir var. | grams: terazide çivi, ekran 0 → 4,0 g '~4 GRAM DEMİR' |
+| Ama bu dört gram hayati: Demirin çoğu kanında, oksijeni taşıyan hemoglobinde. | hemo: damarda akan alyuvarlar → hemoglobin, ortada Fe, O₂ bağlanır 'ÇOĞU KANINDA · HEMOGLOBİN', kart 'OKSİJENİ TAŞIR' |
+| Kanını kırmızı yapan da o. | red: parlayan Fe atomu 'KANINI KIRMIZI YAPAN DE O!' |
+| Demir eksikse yorgun düşer, nefes nefese kalırsın. | tired: merdivende nefes nefese adam, pil düşer; maddeler 'YORGUNLUK · NEFES NEFESE' |
+| Sen vücudunda demir olduğunu biliyor muydun? | you + cta: 'VÜCUDUNDA DEMİR OLDUĞUNU BİLİYOR MUYDUN?' → 'YORUMLARA YAZ!'; döngü |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
