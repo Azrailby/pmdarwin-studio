@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 29.94 sn · 52 kelime · 11 parça · Whisper eşleşen 51/52
+  P00   0.04-  2.02  kare    1-  61  w0-6  Mavi gözlerde aslında hiç mavi boya yok.
+  P01   2.41-  3.58  kare   72- 107  w7-9  Gözün renkli kısmında,
+  P02   3.77-  5.86  kare  113- 176  w10-14  kahverengi gözlerde bol bulunan pigment,
+  P03   6.26-  7.44  kare  188- 223  w15-18  mavi gözlerde çok az.
+  P04   7.81- 11.50  kare  234- 345  w19-30  Gelen ışık bu dokuda saçılıyor ve en çok mavi ışık geri dönüyor.
+  P05  11.86- 14.76  kare  356- 443  w31-36  Gökyüzünün mavi görünmesi de aynı sebepten.
+  P06  15.12- 16.40  kare  454- 492  w37-39  Yani mavi gözler,
+  P07  16.65- 17.92  kare  499- 538  w40-43  minicik bir gökyüzü gibi.
+  P08  20.54- 21.86  kare  616- 656  w44-47  Senin gözlerin ne renk?
+  P09  22.90- 23.70  kare  687- 711  w48-49  Yorumlara yaz,
+  P10  24.11- 24.60  kare  723- 738  w50-51  takip et.
+toplam kare (30 fps): 929

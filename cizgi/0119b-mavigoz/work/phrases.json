@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Mavi gözlerde aslında hiç mavi boya yok.",
+  "s": 0.04,
+  "e": 2.02,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Gözün renkli kısmında,",
+  "s": 2.41,
+  "e": 3.58,
+  "w0": 7,
+  "w1": 9
+ },
+ {
+  "text": "kahverengi gözlerde bol bulunan pigment,",
+  "s": 3.77,
+  "e": 5.86,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "mavi gözlerde çok az.",
+  "s": 6.26,
+  "e": 7.44,
+  "w0": 15,
+  "w1": 18
+ },
+ {
+  "text": "Gelen ışık bu dokuda saçılıyor ve en çok mavi ışık geri dönüyor.",
+  "s": 7.81,
+  "e": 11.5,
+  "w0": 19,
+  "w1": 30
+ },
+ {
+  "text": "Gökyüzünün mavi görünmesi de aynı sebepten.",
+  "s": 11.86,
+  "e": 14.76,
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "text": "Yani mavi gözler,",
+  "s": 15.12,
+  "e": 16.4,
+  "w0": 37,
+  "w1": 39
+ },
+ {
+  "text": "minicik bir gökyüzü gibi.",
+  "s": 16.65,
+  "e": 17.92,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "Senin gözlerin ne renk?",
+  "s": 20.54,
+  "e": 21.86,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.9,
+  "e": 23.7,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 24.11,
+  "e": 24.6,
+  "w0": 50,
+  "w1": 51
+ }
+]
