@@ -1028,3 +1028,6 @@ and run me again.  I am stopping in case y
 2026-12-14 08:56:11  000-cernobil-06b-dalgiclar: bitti (199 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-14 08:57:13  000-cernobil-07-karadeniz: başladı
 2026-12-14 09:00:07  000-cernobil-07-karadeniz: bitti (174 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-14 09:00:34  push başarısız (3 deneme)
+2026-12-14 09:00:34  000-cernobil-08-bedel: başladı
+2026-12-14 09:03:45  000-cernobil-08-bedel: bitti (190 sn) |   QA sayfas�: out/qa_sheet.jpg
