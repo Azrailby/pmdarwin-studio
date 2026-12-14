@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Uçak kazasında en güvenli koltuk neresi? | KANCA (kare 0): 'UÇAK DÜŞERKEN EN GÜVENLI KOLTUK NERESI?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Her kaza farklı, kesin bir cevap yok. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ama geçmiş kazaları inceleyen araştırmalarda, arka bölümde oturanların hayatta kalma oranı ön bölümdekilerden daha yüksek çıktı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Asıl önemlisi ise çıkış kapısına yakın olmak ve güvenlik anonsunu dinlemek. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen uçakta nerede oturursun? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
+| Uçak kazasında en güvenli koltuk neresi? | hook: sarsılan kabin, oksijen maskeleri, korkmuş yolcu, kırmızı alarm ışığı; 'UÇAK DÜŞERKEN EN GÜVENLİ KOLTUK NERESİ?' |
+| Her kaza farklı, kesin bir cevap yok. | noans: 'HER KAZA FARKLI' + 'KESİN CEVAP YOK' damgası; sessiz arada kamera koridor boyunca kayar |
+| Ama geçmiş kazaları inceleyen araştırmalarda, arka bölümde oturanların hayatta kalma oranı ön bölümdekilerden daha yüksek çıktı. | study: kuşbakışı uçak şeması, arka bölge yeşil / ön kırmızı 'ARKA BÖLÜM DAHA İYİ'; kart 'NTSB KAZA VERİSİ · Popular Mechanics 2007 · TIME 2015' |
+| Asıl önemlisi ise çıkış kapısına yakın olmak ve güvenlik anonsunu dinlemek. | exit: yeşil ÇIKIŞ levhasına doğru kamera; maddeler 'ÇIKIŞA YAKIN OL · ANONSU DİNLE' |
+| Sen uçakta nerede oturursun? | you: düşünen yolcu 'SEN UÇAKTA NEREDE OTURURSUN?' |
+| Yorumlara yaz, takip et. | cta: 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Kaza analizlerinde arka bölümde hayatta kalma oranı daha yüksek. Kaynak: Popular Mechanics 2007 (NTSB verisi), TIME 2015

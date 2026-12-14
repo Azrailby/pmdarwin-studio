@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.60 sn · 48 kelime · 9 parça · Whisper eşleşen 48/48
+  P00   0.04-  2.64  kare    1-  79  w0-5  Uçak kazasında en güvenli koltuk neresi?
+  P01   4.37-  5.28  kare  131- 158  w6-8  Her kaza farklı,
+  P02   5.90-  6.80  kare  177- 204  w9-12  kesin bir cevap yok.
+  P03   9.90- 12.54  kare  297- 376  w13-17  Ama geçmiş kazaları inceleyen araştırmalarda,
+  P04  12.93- 16.98  kare  388- 509  w18-28  arka bölümde oturanların hayatta kalma oranı ön bölümdekilerden daha yüksek çıktı.
+  P05  17.59- 21.72  kare  528- 652  w29-39  Asıl önemlisi ise çıkış kapısına yakın olmak ve güvenlik anonsunu dinlemek.
+  P06  23.07- 24.42  kare  692- 733  w40-43  Sen uçakta nerede oturursun?
+  P07  24.77- 25.54  kare  743- 766  w44-45  Yorumlara yaz,
+  P08  25.82- 26.30  kare  775- 789  w46-47  takip et.
+toplam kare (30 fps): 829

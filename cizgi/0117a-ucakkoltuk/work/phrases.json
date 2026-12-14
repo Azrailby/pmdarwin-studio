@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Uçak kazasında en güvenli koltuk neresi?",
+  "s": 0.04,
+  "e": 2.64,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Her kaza farklı,",
+  "s": 4.37,
+  "e": 5.28,
+  "w0": 6,
+  "w1": 8
+ },
+ {
+  "text": "kesin bir cevap yok.",
+  "s": 5.9,
+  "e": 6.8,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "Ama geçmiş kazaları inceleyen araştırmalarda,",
+  "s": 9.9,
+  "e": 12.54,
+  "w0": 13,
+  "w1": 17
+ },
+ {
+  "text": "arka bölümde oturanların hayatta kalma oranı ön bölümdekilerden daha yüksek çıktı.",
+  "s": 12.93,
+  "e": 16.98,
+  "w0": 18,
+  "w1": 28
+ },
+ {
+  "text": "Asıl önemlisi ise çıkış kapısına yakın olmak ve güvenlik anonsunu dinlemek.",
+  "s": 17.59,
+  "e": 21.72,
+  "w0": 29,
+  "w1": 39
+ },
+ {
+  "text": "Sen uçakta nerede oturursun?",
+  "s": 23.07,
+  "e": 24.42,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.77,
+  "e": 25.54,
+  "w0": 44,
+  "w1": 45
+ },
+ {
+  "text": "takip et.",
+  "s": 25.82,
+  "e": 26.3,
+  "w0": 46,
+  "w1": 47
+ }
+]
