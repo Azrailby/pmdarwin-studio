@@ -1,0 +1,88 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 25.7,
+ "music": {
+  "style": "mystery",
+  "start": 0.0,
+  "stop": 25.4,
+  "sting": true,
+  "level_db": -16.0
+ },
+ "sfx": [
+  {
+   "t": 0.05,
+   "kind": "whoosh",
+   "gain_db": -10.0
+  },
+  {
+   "t": 2.24,
+   "kind": "sting",
+   "gain_db": -7.0
+  },
+  {
+   "t": 3.87,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 6.76,
+   "kind": "thud",
+   "gain_db": -7.0
+  },
+  {
+   "t": 7.58,
+   "kind": "paper",
+   "gain_db": -7.0
+  },
+  {
+   "t": 9.43,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 9.66,
+   "kind": "magic",
+   "gain_db": -7.0
+  },
+  {
+   "t": 13.93,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 14.54,
+   "kind": "ding",
+   "gain_db": -7.0
+  },
+  {
+   "t": 16.5,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
+   "t": 16.55,
+   "kind": "whoosh",
+   "gain_db": -7.0
+  },
+  {
+   "t": 19.18,
+   "kind": "success",
+   "gain_db": -7.0
+  },
+  {
+   "t": 21.53,
+   "kind": "swish",
+   "gain_db": -9.0
+  },
+  {
+   "t": 21.56,
+   "kind": "pop",
+   "gain_db": -7.0
+  },
+  {
+   "t": 23.27,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  }
+ ]
+}

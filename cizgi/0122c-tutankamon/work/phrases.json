@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Tutankamon'un mezarını açanlar gerçekten lanetlendi mi?",
+  "s": 0.18,
+  "e": 3.14,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Kazıyı finanse eden Lord Carnarvon birkaç ay sonra öldü ve gazeteler bunu lanete bağladı.",
+  "s": 3.9,
+  "e": 9.12,
+  "w0": 6,
+  "w1": 19
+ },
+ {
+  "text": "Ama bilim insanları mezarın açılışında bulunan kişileri inceledi.",
+  "s": 9.47,
+  "e": 13.64,
+  "w0": 20,
+  "w1": 27
+ },
+ {
+  "text": "Ortalama 70 yaşına kadar yaşadılar.",
+  "s": 13.98,
+  "e": 16.18,
+  "w0": 28,
+  "w1": 32
+ },
+ {
+  "text": "Mezarı bulan Howard Carter bile 17 yıl daha yaşadı.",
+  "s": 16.55,
+  "e": 19.92,
+  "w0": 33,
+  "w1": 42
+ },
+ {
+  "text": "Sen lanetlere inanır mısın?",
+  "s": 21.56,
+  "e": 22.96,
+  "w0": 43,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.31,
+  "e": 24.12,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 24.48,
+  "e": 24.98,
+  "w0": 49,
+  "w1": 50
+ }
+]

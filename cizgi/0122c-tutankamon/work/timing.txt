@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.31 sn · 51 kelime · 8 parça · Whisper eşleşen 50/51
+  P00   0.18-  3.14  kare    5-  94  w0-5  Tutankamon'un mezarını açanlar gerçekten lanetlendi mi?
+  P01   3.90-  9.12  kare  117- 274  w6-19  Kazıyı finanse eden Lord Carnarvon birkaç ay sonra öldü ve gazeteler bunu lanete bağladı.
+  P02   9.47- 13.64  kare  284- 409  w20-27  Ama bilim insanları mezarın açılışında bulunan kişileri inceledi.
+  P03  13.98- 16.18  kare  419- 485  w28-32  Ortalama 70 yaşına kadar yaşadılar.
+  P04  16.55- 19.92  kare  496- 598  w33-42  Mezarı bulan Howard Carter bile 17 yıl daha yaşadı.
+  P05  21.56- 22.96  kare  647- 689  w43-46  Sen lanetlere inanır mısın?
+  P06  23.31- 24.12  kare  699- 724  w47-48  Yorumlara yaz,
+  P07  24.48- 24.98  kare  734- 749  w49-50  takip et.
+toplam kare (30 fps): 790
