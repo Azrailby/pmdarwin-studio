@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.36 sn · 49 kelime · 13 parça · Whisper eşleşen 49/49
+  P00   0.13-  1.70  kare    4-  51  w0-3  Sülük yapışırsa çekip koparma.
+  P01   2.07-  5.06  kare   62- 152  w4-11  Ağız kısmı derinde kalabilir ve yara enfeksiyon kapabilir.
+  P02   7.82- 10.46  kare  235- 314  w12-18  Tuz dökmek ya da yakmak da önerilmez;
+  P03  10.46- 11.42  kare  314- 343  w19-20  sülük kusabilir.
+  P04  11.83- 12.52  kare  355- 376  w21-21  Doğrusu:
+  P05  12.52- 14.38  kare  376- 431  w22-26  Sülüğün dar ucundaki ağzını bul,
+  P06  14.80- 16.86  kare  444- 506  w27-30  tırnağınla kenarından kaydırarak ayır.
+  P07  17.22- 18.52  kare  517- 556  w31-34  Kan bir süre sızabilir;
+  P08  18.82- 19.28  kare  565- 578  w35-36  bu normal.
+  P09  22.16- 23.56  kare  665- 707  w37-40  Yarayı temizle ve kapat.
+  P10  24.00- 25.06  kare  720- 752  w41-44  Sen olsan ne yapardın?
+  P11  25.38- 26.22  kare  761- 787  w45-46  Yorumlara yaz,
+  P12  26.53- 27.04  kare  796- 811  w47-48  takip et.
+toplam kare (30 fps): 851

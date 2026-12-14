@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Sülük yapışırsa çekip koparma.",
+  "s": 0.13,
+  "e": 1.7,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Ağız kısmı derinde kalabilir ve yara enfeksiyon kapabilir.",
+  "s": 2.07,
+  "e": 5.06,
+  "w0": 4,
+  "w1": 11
+ },
+ {
+  "text": "Tuz dökmek ya da yakmak da önerilmez;",
+  "s": 7.82,
+  "e": 10.46,
+  "w0": 12,
+  "w1": 18
+ },
+ {
+  "text": "sülük kusabilir.",
+  "s": 10.46,
+  "e": 11.42,
+  "w0": 19,
+  "w1": 20
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 11.83,
+  "e": 12.52,
+  "w0": 21,
+  "w1": 21
+ },
+ {
+  "text": "Sülüğün dar ucundaki ağzını bul,",
+  "s": 12.52,
+  "e": 14.38,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "tırnağınla kenarından kaydırarak ayır.",
+  "s": 14.8,
+  "e": 16.86,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "Kan bir süre sızabilir;",
+  "s": 17.22,
+  "e": 18.52,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "bu normal.",
+  "s": 18.82,
+  "e": 19.28,
+  "w0": 35,
+  "w1": 36
+ },
+ {
+  "text": "Yarayı temizle ve kapat.",
+  "s": 22.16,
+  "e": 23.56,
+  "w0": 37,
+  "w1": 40
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 24.0,
+  "e": 25.06,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.38,
+  "e": 26.22,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 26.53,
+  "e": 27.04,
+  "w0": 47,
+  "w1": 48
+ }
+]

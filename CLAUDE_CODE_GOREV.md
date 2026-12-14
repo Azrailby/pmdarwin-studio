@@ -337,6 +337,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0125a-cokfazlasu: hazır (14.12 13:28)
 - 0125b-kurbaga: hazır (14.12 13:30)
 - 0125c-duzdunya: hazır (14.12 13:33)
+- 0126a-suluk: hazır (14.12 13:35)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
