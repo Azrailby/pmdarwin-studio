@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.47 sn · 47 kelime · 10 parça · Whisper eşleşen 47/47
+  P00   0.04-  3.62  kare    1- 109  w0-6  Dünyadaki bütün insanları bir küpün içine sıkıştırsan,
+  P01   4.16-  6.66  kare  125- 200  w7-13  küpün kenarı 1 km'den bile kısa olurdu.
+  P02   8.12- 11.98  kare  244- 359  w14-21  8 milyar insanın toplam hacmi yaklaşık 0,5 km³.
+  P03  12.34- 13.58  kare  370- 407  w22-24  Yani bütün insanlık,
+  P04  13.95- 15.12  kare  418- 454  w25-28  küçük bir vadiye sığar.
+  P05  18.24- 19.62  kare  547- 589  w29-33  Bu kadar küçük bir küpte,
+  P06  19.79- 21.68  kare  594- 650  w34-38  bir gezegeni bu kadar değiştirmişiz.
+  P07  22.05- 23.28  kare  662- 698  w39-42  Sen buna inanır mıydın?
+  P08  23.63- 24.40  kare  709- 732  w43-44  Yorumlara yaz,
+  P09  24.60- 25.16  kare  738- 755  w45-46  takip et.
+toplam kare (30 fps): 795
