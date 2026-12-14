@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Yemekten sonra 30 dakika beklemezsen denizde kramp girer mi?",
+  "s": 0.04,
+  "e": 3.36,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Bu kuralı herkes duydu ama bilimsel bir kanıtı yok.",
+  "s": 5.23,
+  "e": 8.0,
+  "w0": 9,
+  "w1": 17
+ },
+ {
+  "text": "Yemekten sonra boğulma riskinin arttığını gösteren bir vaka bulunamadı.",
+  "s": 9.3,
+  "e": 13.66,
+  "w0": 18,
+  "w1": 26
+ },
+ {
+  "text": "Çok ağır yediysen yorgun hissedebilirsin,",
+  "s": 14.03,
+  "e": 16.18,
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "text": "o kadar.",
+  "s": 16.49,
+  "e": 16.82,
+  "w0": 32,
+  "w1": 33
+ },
+ {
+  "text": "Asıl tehlikeli olanlar alkol,",
+  "s": 17.26,
+  "e": 19.36,
+  "w0": 34,
+  "w1": 37
+ },
+ {
+  "text": "yorgunluk ve yalnız yüzmek.",
+  "s": 19.56,
+  "e": 21.3,
+  "w0": 38,
+  "w1": 41
+ },
+ {
+  "text": "Sen beklemeden denize girer miydin?",
+  "s": 23.19,
+  "e": 25.08,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 28.51,
+  "e": 29.36,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 29.62,
+  "e": 30.14,
+  "w0": 49,
+  "w1": 50
+ }
+]

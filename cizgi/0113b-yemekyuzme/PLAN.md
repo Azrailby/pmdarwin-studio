@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Yemekten sonra yüzmenin boğulmaya yol açtığına dair kanıt yok. Kaynak: Amerikan Kızılhaçı Bilim Kurulu
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — kumsalda karpuz yiyen genç, arkada deniz; büyük kum saati "30 DK?"; "YEMEKTEN SONRA YÜZERSEN KRAMP GİRER Mİ?"
+- rule — teyze parmağını sallar, balon "30 DAKİKA BEKLE!"; sonra "BİLİMSEL KANIT YOK" damgası
+- nocase — dosya taranır, büyüteç; "VAKA BULUNAMADI"
+- tired — havluda uyuklayan genç (zzz) "YORGUN HİSSEDEBİLİRSİN · O KADAR"
+- real — açıkta tek başına yüzen kişi; maddeler "ALKOL · YORGUNLUK · YALNIZ YÜZMEK"
+- you — düşünen genç "SEN BEKLEMEDEN DENİZE GİRER MİYDİN?"; sessiz arada denize koşar, su sıçrar
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
