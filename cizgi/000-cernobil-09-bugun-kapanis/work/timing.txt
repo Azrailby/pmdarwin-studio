@@ -1,0 +1,18 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 41.84 sn · 91 kelime · 16 parça · Whisper eşleşen 89/91
+  P00   0.04-  4.08  kare    1- 122  w0-8  Bugün Çernobil'in çevresinde 30 km'lik bir yasak bölge var.
+  P01   4.43-  7.38  kare  133- 221  w9-16  Pripyat'ta zaman 1986'da durmuş.
+  P02   7.79-  9.66  kare  234- 290  w17-22  Ama insan gidince doğa geri geldi:
+  P03  10.02- 10.22  kare  301- 307  w23-23  Kurtlar,
+  P04  10.22- 10.88  kare  307- 326  w24-24  geyikler,
+  P05  10.88- 13.72  kare  326- 412  w25-30  yaban atları terk edilmiş sokaklarda dolaşıyor.
+  P06  14.15- 16.22  kare  424- 487  w31-36  2016'da reaktörün üstüne,
+  P07  16.42- 19.72  kare  493- 592  w37-44  raylar üzerinde kaydırılarak dev bir çelik kalkan çekildi.
+  P08  20.85- 22.36  kare  626- 671  w45-48  Çernobil bize şunu öğretti:
+  P09  22.86- 24.00  kare  686- 720  w49-51  Bir tasarım hatası,
+  P10  25.08- 27.60  kare  752- 828  w52-59  kurala uyulmayan bir gece ve saklanan bir gerçek,
+  P11  28.05- 31.36  kare  842- 941  w60-67  binlerce kilometre ötedeki bir çay bardağına kadar ulaşabilir.
+  P12  31.81- 34.44  kare  954-1033  w68-75  Sen olsan o yaz Karadeniz'de çayını içer miydin?
+  P13  34.77- 35.58  kare 1043-1067  w76-77  Yorumlara yaz.
+  P14  36.01- 39.42  kare 1080-1183  w78-86  Bu belgesel hoşuna gittiyse beğen ve kanalı takip et.
+  P15  39.75- 41.56  kare 1192-1247  w87-90  Bir sonraki hikâyeyi kaçırma.
+toplam kare (30 fps): 1286

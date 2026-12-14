@@ -299,6 +299,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 000-cernobil-06b-dalgiclar: hazır (14.12 07:31)
 - 000-cernobil-07-karadeniz: hazır (14.12 07:39)
 - 000-cernobil-08-bedel: hazır (14.12 07:42)
+- 000-cernobil-09-bugun-kapanis: hazır (14.12 07:46)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

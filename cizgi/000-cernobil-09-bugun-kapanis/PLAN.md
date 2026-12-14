@@ -11,3 +11,21 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Yasak bölge tabelası ve bariyer, 30 km çember haritası. Pripyat bugün: otlarla kaplı caddeler, paslı dönme dolap, kurt sürüsü ve yaban atları sokakta. Yeni Güvenli Hapsetme yapısı (dev kemer) raylar üzerinde reaktörün üstüne kayar. 'Çay bardağı' cümlesinde masada tek ince belli çay bardağı, buharı yükselir. Son iki cümlede Beğen + Takip et rozetleri büyük ve belirgin; kararma.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-09-bugun-kapanis.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+| Çekim | Açıklama |
+|---|---|
+| zone | yasak bölge bariyeri, uyarı tabelası 'BUGÜN' |
+| ring | şema harita, 30 km çember |
+| pripyat | otlarla kaplı cadde 'ZAMAN DURDU · 1986' |
+| nature | paslı dönme dolap 'DOĞA GERİ GELDİ' |
+| animals | sokakta kurtlar, geyikler |
+| horses | yaban atları |
+| nsc | 2016, kemer raylar üzerinde başlar |
+| slide | kemer reaktörün üstüne kayar 'DEV ÇELİK KALKAN' |
+| lesson | alacakaranlıkta kemer 'ÇERNOBİL BİZE ŞUNU ÖĞRETTİ' |
+| lessons | üç ders kartı (tasarım hatası, 01:23 gecesi, СЕКРЕТНО) |
+| far | harita Çernobil → Rize kesik çizgi |
+| glass | masada ince belli çay bardağı, buhar |
+| q | sisli Karadeniz yamacı 'SEN OLSAN?' |
+| cta | çay bardağı yakın plan, Beğen + Takip et, sonda kararma |

@@ -1,0 +1,114 @@
+[
+ {
+  "text": "Bugün Çernobil'in çevresinde 30 km'lik bir yasak bölge var.",
+  "s": 0.04,
+  "e": 4.08,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Pripyat'ta zaman 1986'da durmuş.",
+  "s": 4.43,
+  "e": 7.38,
+  "w0": 9,
+  "w1": 16
+ },
+ {
+  "text": "Ama insan gidince doğa geri geldi:",
+  "s": 7.79,
+  "e": 9.66,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "Kurtlar,",
+  "s": 10.02,
+  "e": 10.22,
+  "w0": 23,
+  "w1": 23
+ },
+ {
+  "text": "geyikler,",
+  "s": 10.22,
+  "e": 10.88,
+  "w0": 24,
+  "w1": 24
+ },
+ {
+  "text": "yaban atları terk edilmiş sokaklarda dolaşıyor.",
+  "s": 10.88,
+  "e": 13.72,
+  "w0": 25,
+  "w1": 30
+ },
+ {
+  "text": "2016'da reaktörün üstüne,",
+  "s": 14.15,
+  "e": 16.22,
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "text": "raylar üzerinde kaydırılarak dev bir çelik kalkan çekildi.",
+  "s": 16.42,
+  "e": 19.72,
+  "w0": 37,
+  "w1": 44
+ },
+ {
+  "text": "Çernobil bize şunu öğretti:",
+  "s": 20.85,
+  "e": 22.36,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Bir tasarım hatası,",
+  "s": 22.86,
+  "e": 24.0,
+  "w0": 49,
+  "w1": 51
+ },
+ {
+  "text": "kurala uyulmayan bir gece ve saklanan bir gerçek,",
+  "s": 25.08,
+  "e": 27.6,
+  "w0": 52,
+  "w1": 59
+ },
+ {
+  "text": "binlerce kilometre ötedeki bir çay bardağına kadar ulaşabilir.",
+  "s": 28.05,
+  "e": 31.36,
+  "w0": 60,
+  "w1": 67
+ },
+ {
+  "text": "Sen olsan o yaz Karadeniz'de çayını içer miydin?",
+  "s": 31.81,
+  "e": 34.44,
+  "w0": 68,
+  "w1": 75
+ },
+ {
+  "text": "Yorumlara yaz.",
+  "s": 34.77,
+  "e": 35.58,
+  "w0": 76,
+  "w1": 77
+ },
+ {
+  "text": "Bu belgesel hoşuna gittiyse beğen ve kanalı takip et.",
+  "s": 36.01,
+  "e": 39.42,
+  "w0": 78,
+  "w1": 86
+ },
+ {
+  "text": "Bir sonraki hikâyeyi kaçırma.",
+  "s": 39.75,
+  "e": 41.56,
+  "w0": 87,
+  "w1": 90
+ }
+]
