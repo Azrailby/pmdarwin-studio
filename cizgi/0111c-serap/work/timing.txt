@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.74 sn · 57 kelime · 11 parça · Whisper eşleşen 57/57
+  P00   0.04-  2.40  kare    1-  72  w0-6  Çölde gördüğün su birikintisi bir hayal değil,
+  P01   2.72-  3.80  kare   82- 114  w7-9  gerçek bir görüntü.
+  P02   4.17-  5.34  kare  125- 160  w10-13  Sadece orada su yok.
+  P03   5.70-  7.52  kare  171- 226  w14-18  Yere yakın hava çok ısınınca,
+  P04   7.95- 10.26  kare  238- 308  w19-24  ışık bu sıcak katmandan geçerken bükülür.
+  P05  10.62- 14.86  kare  319- 446  w25-35  Gökyüzünün mavisi yerde yansıyormuş gibi görünür ve beynin bunu su sanır.
+  P06  15.26- 17.02  kare  458- 511  w36-39  Serabın fotoğrafını bile çekebilirsin.
+  P07  19.87- 22.78  kare  596- 683  w40-47  Sıcak asfaltta gördüğün parlak su da aynı şey.
+  P08  23.19- 24.82  kare  696- 745  w48-52  Sen hiç serap gördün mü?
+  P09  25.19- 26.04  kare  756- 781  w53-54  Yorumlara yaz,
+  P10  26.29- 26.80  kare  789- 804  w55-56  takip et.
+toplam kare (30 fps): 893

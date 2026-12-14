@@ -288,6 +288,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0111a-kene: hazır (14.12 03:02)
 - 0111b-diliyutmak: hazır (14.12 03:05)
 - 000-cernobil-04-patlama: hazır (14.12 03:10)
+- 0111c-serap: hazır (14.12 03:13)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

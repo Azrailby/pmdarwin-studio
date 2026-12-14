@@ -20,3 +20,13 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Serap, sıcak hava katmanında ışığın kırılmasıyla oluşan gerçek bir optik olaydır. Kaynak: NOAA, Met Office
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — kavurucu çöl, susamış gezgin ufukta parlayan "gölü" gösterir; "ÇÖLDEKİ SERAP GERÇEK Mİ?"; "gerçek bir görüntü"de "GERÇEK GÖRÜNTÜ" etiketi
+- nowater — gezgin koşup gelir, önünde yalnız kum; "SU YOK" damgası
+- bend — şema: yere yakın kırmızı sıcak katman, gökten gelen ışık bükülüp göze gelir; "SICAK KATMAN · IŞIK BÜKÜLÜR"
+- sky — alçak kamera, ufukta gökyüzünün mavisi yerde parlar; balon "BEYİN: SU!"
+- photo — gezgin telefonla serabın fotoğrafını çeker, flaş; sessiz arada ekranda fotoğraf "KAMERA DA GÖRÜR"
+- road — sıcak asfalt yol, ilerde parlak su lekesi; "SICAK ASFALT: AYNI ŞEY"
+- you — düşünen gezgin "SEN HİÇ SERAP GÖRDÜN MÜ?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
