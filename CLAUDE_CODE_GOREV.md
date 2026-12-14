@@ -314,6 +314,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0117b-damarlar: hazır (14.12 08:21)
 - 0117c-halifax: hazır (14.12 08:24)
 - 0118a-kabinbasinc: hazır (14.12 08:26)
+- 0118b-dna: hazır (14.12 08:28)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

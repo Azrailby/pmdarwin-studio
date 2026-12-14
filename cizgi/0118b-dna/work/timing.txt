@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.52 sn · 48 kelime · 9 parça · Whisper eşleşen 46/48
+  P00   0.04-  2.94  kare    1-  88  w0-6  Vücudundaki bütün DNA'yı açıp uç uca ekleseydin,
+  P01   2.94-  5.80  kare   88- 174  w7-12  Güneş'e gidip gelmeye yüzlerce kez yeterdi.
+  P02   6.17-  9.78  kare  185- 293  w13-20  Tek bir hücrendeki DNA açılınca yaklaşık 2 metre.
+  P03  10.17- 13.04  kare  305- 391  w21-26  Ve vücudunda on trilyonlarca hücre var.
+  P04  13.46- 14.94  kare  404- 448  w27-29  Bu inanılmaz uzunluk,
+  P05  15.05- 18.50  kare  452- 555  w30-39  her hücrede gözle görülemeyecek kadar küçük bir yere sıkıca katlanmış.
+  P06  20.04- 21.22  kare  601- 637  w40-43  Sen buna inanır mıydın?
+  P07  21.57- 22.36  kare  647- 671  w44-45  Yorumlara yaz,
+  P08  22.72- 23.22  kare  682- 697  w46-47  takip et.
+toplam kare (30 fps): 736

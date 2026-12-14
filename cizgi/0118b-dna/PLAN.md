@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Vücudundaki bütün DNA'yı açıp uç uca ekleseydin, Güneş'e gidip gelmeye yüzlerce kez yeterdi. | KANCA (kare 0): 'DNA'NI AÇSAN GÜNEŞ'E GIDIP GELIR MI?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Tek bir hücrendeki DNA açılınca yaklaşık iki metre. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ve vücudunda on trilyonlarca hücre var. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Bu inanılmaz uzunluk, her hücrede gözle görülemeyecek kadar küçük bir yere sıkıca katlanmış. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen buna inanır mıydın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
+| Vücudundaki bütün DNA'yı açıp uç uca ekleseydin, Güneş'e gidip gelmeye yüzlerce kez yeterdi. | hook: gece çatıda bilim insanının avucundan göğe yükselen dönen DNA sarmalı, köşede Güneş; 'DNA'NI AÇSAN GÜNEŞ'E GİDİP GELİR Mİ?' → 'YÜZLERCE KEZ!' |
+| Tek bir hücrendeki DNA açılınca yaklaşık iki metre. | cell: bilim insanının yanında açılan DNA, ölçü çubuğu '≈ 2 METRE' |
+| Ve vücudunda on trilyonlarca hücre var. | trillions: bölünerek çoğalan hücreler 'ON TRİLYONLARCA HÜCRE' |
+| Bu inanılmaz uzunluk, her hücrede gözle görülemeyecek kadar küçük bir yere sıkıca katlanmış. | folded: Dünya–Güneş arası gidip gelen hat → büyüteçte sıkı katlanmış DNA yumağı 'SIKICA KATLANMIŞ', kart 'GÖZLE GÖRÜLMEZ' |
+| Sen buna inanır mıydın? | you: düşünen bilim insanı 'SEN BUNA İNANIR MIYDIN?' |
+| Yorumlara yaz, takip et. | cta: 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Hücre başına ~2 m DNA; tüm hücrelerde on milyarlarca km. Kaynak: Ulusal İnsan Genomu Araştırma Enstitüsü
