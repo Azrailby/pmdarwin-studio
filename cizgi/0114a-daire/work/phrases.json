@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Ormanda kaybolsan,",
+  "s": 0.04,
+  "e": 1.28,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "dümdüz yürüdüğünü sanarken daireler çizersin.",
+  "s": 1.55,
+  "e": 4.22,
+  "w0": 2,
+  "w1": 6
+ },
+ {
+  "text": "Bilim insanları gönüllüleri ormana ve çöle bıraktı.",
+  "s": 4.54,
+  "e": 8.28,
+  "w0": 7,
+  "w1": 13
+ },
+ {
+  "text": "Güneş ya da belirgin bir işaret görmeyenler,",
+  "s": 8.61,
+  "e": 11.26,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "saatlerce yürüyüp başladıkları yere geri döndü.",
+  "s": 11.47,
+  "e": 13.84,
+  "w0": 21,
+  "w1": 26
+ },
+ {
+  "text": "Kimse tam düz yürüyemiyor.",
+  "s": 15.47,
+  "e": 16.8,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "Bu yüzden kaybolduysan sabit dur,",
+  "s": 17.16,
+  "e": 19.04,
+  "w0": 31,
+  "w1": 35
+ },
+ {
+  "text": "ses çıkar ve yardım bekle.",
+  "s": 19.35,
+  "e": 20.62,
+  "w0": 36,
+  "w1": 40
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 21.03,
+  "e": 22.36,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.68,
+  "e": 23.44,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 23.81,
+  "e": 24.32,
+  "w0": 47,
+  "w1": 48
+ }
+]

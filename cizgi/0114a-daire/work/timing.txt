@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.69 sn · 49 kelime · 11 parça · Whisper eşleşen 49/49
+  P00   0.04-  1.28  kare    1-  38  w0-1  Ormanda kaybolsan,
+  P01   1.55-  4.22  kare   46- 127  w2-6  dümdüz yürüdüğünü sanarken daireler çizersin.
+  P02   4.54-  8.28  kare  136- 248  w7-13  Bilim insanları gönüllüleri ormana ve çöle bıraktı.
+  P03   8.61- 11.26  kare  258- 338  w14-20  Güneş ya da belirgin bir işaret görmeyenler,
+  P04  11.47- 13.84  kare  344- 415  w21-26  saatlerce yürüyüp başladıkları yere geri döndü.
+  P05  15.47- 16.80  kare  464- 504  w27-30  Kimse tam düz yürüyemiyor.
+  P06  17.16- 19.04  kare  515- 571  w31-35  Bu yüzden kaybolduysan sabit dur,
+  P07  19.35- 20.62  kare  580- 619  w36-40  ses çıkar ve yardım bekle.
+  P08  21.03- 22.36  kare  631- 671  w41-44  Sen olsan ne yapardın?
+  P09  22.68- 23.44  kare  680- 703  w45-46  Yorumlara yaz,
+  P10  23.81- 24.32  kare  714- 730  w47-48  takip et.
+toplam kare (30 fps): 771

@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Ormanda kaybolsan, dümdüz yürüdüğünü sanarken daireler çizersin. | KANCA (kare 0): 'ORMANDA KAYBOLSAN NEDEN DAIRELER ÇIZERSIN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Bilim insanları gönüllüleri ormana ve çöle bıraktı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Güneş ya da belirgin bir işaret görmeyenler, saatlerce yürüyüp başladıkları yere geri döndü. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Kimse tam düz yürüyemiyor. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Bu yüzden kaybolduysan sabit dur, ses çıkar ve yardım bekle. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan ne yapardın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Ormanda kaybolsan, dümdüz yürüdüğünü sanarken daireler çizersin. | hook: sisli ormanda yürüyüşçü ayak izleriyle daire çiziyor, dönen ok; 'ORMANDA KAYBOLSAN NEDEN DAİRE ÇİZERSİN?' |
+| Bilim insanları gönüllüleri ormana ve çöle bıraktı. | test: panolu bilim insanı gönüllüyü uğurlar; kart 'DENEY: ORMAN + ÇÖL · Max Planck 2009' |
+| Güneş ya da belirgin bir işaret görmeyenler, saatlerce yürüyüp başladıkları yere geri döndü. | circle: yukarıdan, izler daireye döner, başlangıç bayrağı 'BAŞLADIĞI YERE DÖNDÜ!' |
+| Kimse tam düz yürüyemiyor. | straight: arkadan, sarı kesik düz çizgi; izler sapar 'KİMSE TAM DÜZ YÜRÜYEMİYOR' |
+| Bu yüzden kaybolduysan sabit dur, ses çıkar ve yardım bekle. | safe: yürüyüşçü bağırır, ses halkaları; maddeler 'SABİT DUR · SES ÇIKAR · YARDIM BEKLE' |
+| Sen olsan ne yapardın? | you + cta: düşünen yürüyüşçü 'SEN OLSAN NE YAPARDIN?' → 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
