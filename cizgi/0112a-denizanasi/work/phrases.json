@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Denizanası sokarsa üstüne işemek işe yarar mı?",
+  "s": 0.04,
+  "e": 3.04,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "Hayır;",
+  "s": 3.37,
+  "e": 3.56,
+  "w0": 7,
+  "w1": 7
+ },
+ {
+  "text": "bu,",
+  "s": 3.83,
+  "e": 4.06,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "dizilerin yaydığı bir efsane.",
+  "s": 4.48,
+  "e": 5.96,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "İdrar bazı türlerde iğnecikleri tetikleyip acıyı artırabilir.",
+  "s": 6.38,
+  "e": 10.1,
+  "w0": 13,
+  "w1": 19
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 10.43,
+  "e": 10.9,
+  "w0": 20,
+  "w1": 20
+ },
+ {
+  "text": "Sudan çık,",
+  "s": 10.9,
+  "e": 11.46,
+  "w0": 21,
+  "w1": 22
+ },
+ {
+  "text": "yarayı tatlı suyla değil deniz suyuyla yıka,",
+  "s": 11.76,
+  "e": 14.5,
+  "w0": 23,
+  "w1": 29
+ },
+ {
+  "text": "kalan dokunaçları bir kartla sıyır.",
+  "s": 14.68,
+  "e": 16.46,
+  "w0": 30,
+  "w1": 34
+ },
+ {
+  "text": "Nefes darlığı olursa hemen yardım çağır.",
+  "s": 16.8,
+  "e": 18.84,
+  "w0": 35,
+  "w1": 40
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 20.65,
+  "e": 21.86,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.22,
+  "e": 23.1,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 23.38,
+  "e": 23.98,
+  "w0": 47,
+  "w1": 48
+ }
+]

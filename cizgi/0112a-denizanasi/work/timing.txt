@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.33 sn · 49 kelime · 13 parça · Whisper eşleşen 49/49
+  P00   0.04-  3.04  kare    1-  91  w0-6  Denizanası sokarsa üstüne işemek işe yarar mı?
+  P01   3.37-  3.56  kare  101- 107  w7-7  Hayır;
+  P02   3.83-  4.06  kare  115- 122  w8-8  bu,
+  P03   4.48-  5.96  kare  134- 179  w9-12  dizilerin yaydığı bir efsane.
+  P04   6.38- 10.10  kare  191- 303  w13-19  İdrar bazı türlerde iğnecikleri tetikleyip acıyı artırabilir.
+  P05  10.43- 10.90  kare  313- 327  w20-20  Doğrusu:
+  P06  10.90- 11.46  kare  327- 344  w21-22  Sudan çık,
+  P07  11.76- 14.50  kare  353- 435  w23-29  yarayı tatlı suyla değil deniz suyuyla yıka,
+  P08  14.68- 16.46  kare  440- 494  w30-34  kalan dokunaçları bir kartla sıyır.
+  P09  16.80- 18.84  kare  504- 565  w35-40  Nefes darlığı olursa hemen yardım çağır.
+  P10  20.65- 21.86  kare  620- 656  w41-44  Sen olsan ne yapardın?
+  P11  22.22- 23.10  kare  667- 693  w45-46  Yorumlara yaz,
+  P12  23.38- 23.98  kare  701- 719  w47-48  takip et.
+toplam kare (30 fps): 760

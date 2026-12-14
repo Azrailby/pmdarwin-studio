@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): İdrar denizanası sokmasında önerilmez; deniz suyuyla yıkanır. Kaynak: Scientific American, Avustralya Resüsitasyon Konseyi
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — sığ denizde yüzücünün yanında süzülen pembe denizanası, "AH!" patlaması; "DENİZANASI SOKSA ÜSTÜNE İŞEMEK İŞE YARAR MI?"
+- myth — kumsalda TV çerçevesi "DİZİ SAHNESİ", "HAYIR" + "EFSANE" damgası
+- urine — şema: iğnecik hücreleri ateşlenir, kırmızı oklar "ACIYI ARTIRABİLİR"
+- right — "DOĞRUSU": sudan çık, kovayla deniz suyu dök, kartla dokunaçları sıyır; maddeler
+- help — telefonla arayan yüzücü "NEFES DARLIĞI → HEMEN 112"
+- you — düşünen yüzücü "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
