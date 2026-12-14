@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.95 sn · 54 kelime · 10 parça · Whisper eşleşen 46/54
+  P00   0.05-  3.30  kare    2-  99  w0-10  1970'te Apollo 13'te bir oksijen tankı patladı.
+  P01   3.63-  8.22  kare  109- 247  w11-19  Astronotlar Ay'a inemeyeceklerini anladı ama Dünya'ya dönmeleri de zordu.
+  P02   8.64-  8.96  kare  259- 269  w20-20  Çözüm:
+  P03   8.96- 12.26  kare  269- 368  w21-27  Ay'ın etrafından dolanıp onun yerçekimiyle geri fırlatılmak.
+  P04  13.47- 16.18  kare  404- 485  w28-34  Ana aracı kapatıp küçük Ay modülüne geçtiler,
+  P05  16.60- 18.88  kare  498- 566  w35-41  soğukta ve az havayla 4 gün dayandılar.
+  P06  19.30- 20.38  kare  579- 611  w42-45  Üçü de sağ döndü.
+  P07  20.75- 22.00  kare  622- 660  w46-49  Sen olsan ne yapardın?
+  P08  26.10- 26.90  kare  783- 807  w50-51  Yorumlara yaz,
+  P09  27.07- 27.60  kare  812- 828  w52-53  takip et.
+toplam kare (30 fps): 869
