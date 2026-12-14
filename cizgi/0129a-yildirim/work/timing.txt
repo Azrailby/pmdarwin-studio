@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.77 sn · 51 kelime · 11 parça · Whisper eşleşen 51/51
+  P00   0.04-  4.38  kare    1- 131  w0-8  Gök gürlerse yıldırımın ne kadar uzakta olduğunu kendin hesaplayabilirsin.
+  P01   4.75-  6.60  kare  142- 198  w9-12  Şimşeği görünce saymaya başla,
+  P02   7.03-  8.14  kare  211- 244  w13-15  gürültüyü duyunca dur.
+  P03   8.57- 10.18  kare  257- 305  w16-19  Saydığın saniyeyi 3'e böl;
+  P04  10.64- 12.40  kare  319- 372  w20-23  sonuç kilometre cinsinden uzaklık.
+  P05  12.76- 15.72  kare  383- 472  w24-31  Çünkü ses 1 km'yi yaklaşık 3 saniyede alır.
+  P06  16.07- 19.90  kare  482- 597  w32-39  Gök gürültüsünü duyuyorsan yıldırım sana çarpabilecek kadar yakın;
+  P07  20.04- 20.46  kare  601- 614  w40-41  içeri gir.
+  P08  20.91- 22.48  kare  627- 674  w42-46  Sen olsan kaça kadar sayardın?
+  P09  24.89- 25.70  kare  747- 771  w47-48  Yorumlara yaz,
+  P10  25.92- 26.44  kare  778- 793  w49-50  takip et.
+toplam kare (30 fps): 834

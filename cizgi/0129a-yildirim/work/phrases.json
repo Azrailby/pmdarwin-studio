@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Gök gürlerse yıldırımın ne kadar uzakta olduğunu kendin hesaplayabilirsin.",
+  "s": 0.04,
+  "e": 4.38,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Şimşeği görünce saymaya başla,",
+  "s": 4.75,
+  "e": 6.6,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "gürültüyü duyunca dur.",
+  "s": 7.03,
+  "e": 8.14,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Saydığın saniyeyi 3'e böl;",
+  "s": 8.57,
+  "e": 10.18,
+  "w0": 16,
+  "w1": 19
+ },
+ {
+  "text": "sonuç kilometre cinsinden uzaklık.",
+  "s": 10.64,
+  "e": 12.4,
+  "w0": 20,
+  "w1": 23
+ },
+ {
+  "text": "Çünkü ses 1 km'yi yaklaşık 3 saniyede alır.",
+  "s": 12.76,
+  "e": 15.72,
+  "w0": 24,
+  "w1": 31
+ },
+ {
+  "text": "Gök gürültüsünü duyuyorsan yıldırım sana çarpabilecek kadar yakın;",
+  "s": 16.07,
+  "e": 19.9,
+  "w0": 32,
+  "w1": 39
+ },
+ {
+  "text": "içeri gir.",
+  "s": 20.04,
+  "e": 20.46,
+  "w0": 40,
+  "w1": 41
+ },
+ {
+  "text": "Sen olsan kaça kadar sayardın?",
+  "s": 20.91,
+  "e": 22.48,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.89,
+  "e": 25.7,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 25.92,
+  "e": 26.44,
+  "w0": 49,
+  "w1": 50
+ }
+]
