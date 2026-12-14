@@ -334,6 +334,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0124a-guneskor: hazır (14.12 13:21)
 - 0124b-devekusu: hazır (14.12 13:23)
 - 0124c-viking: hazır (14.12 13:26)
+- 0125a-cokfazlasu: hazır (14.12 13:28)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

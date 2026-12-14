@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Çok su içmek seni öldürebilir mi?",
+  "s": 0.05,
+  "e": 1.64,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Evet,",
+  "s": 2.01,
+  "e": 2.18,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "kısa sürede çok fazla su içersen.",
+  "s": 2.37,
+  "e": 4.38,
+  "w0": 7,
+  "w1": 12
+ },
+ {
+  "text": "Böbreklerin saatte belli bir miktar suyu atabiliyor.",
+  "s": 4.67,
+  "e": 7.34,
+  "w0": 13,
+  "w1": 19
+ },
+ {
+  "text": "Bunun çok üstünde içersen kandaki tuz oranı tehlikeli şekilde düşer,",
+  "s": 7.83,
+  "e": 12.2,
+  "w0": 20,
+  "w1": 29
+ },
+ {
+  "text": "beyin şişer.",
+  "s": 12.34,
+  "e": 12.98,
+  "w0": 30,
+  "w1": 31
+ },
+ {
+  "text": "Bu duruma su zehirlenmesi deniyor.",
+  "s": 13.44,
+  "e": 15.1,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Su içme yarışmalarında ölümler yaşandı.",
+  "s": 15.66,
+  "e": 17.9,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Susadıkça içmek yeterli.",
+  "s": 18.3,
+  "e": 19.78,
+  "w0": 42,
+  "w1": 44
+ },
+ {
+  "text": "Sen günde ne kadar su içiyorsun?",
+  "s": 20.71,
+  "e": 22.58,
+  "w0": 45,
+  "w1": 50
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.03,
+  "e": 23.86,
+  "w0": 51,
+  "w1": 52
+ },
+ {
+  "text": "takip et.",
+  "s": 24.13,
+  "e": 24.6,
+  "w0": 53,
+  "w1": 54
+ }
+]

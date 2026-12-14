@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.18 sn · 55 kelime · 12 parça · Whisper eşleşen 55/55
+  P00   0.05-  1.64  kare    2-  49  w0-5  Çok su içmek seni öldürebilir mi?
+  P01   2.01-  2.18  kare   60-  65  w6-6  Evet,
+  P02   2.37-  4.38  kare   71- 131  w7-12  kısa sürede çok fazla su içersen.
+  P03   4.67-  7.34  kare  140- 220  w13-19  Böbreklerin saatte belli bir miktar suyu atabiliyor.
+  P04   7.83- 12.20  kare  235- 366  w20-29  Bunun çok üstünde içersen kandaki tuz oranı tehlikeli şekilde düşer,
+  P05  12.34- 12.98  kare  370- 389  w30-31  beyin şişer.
+  P06  13.44- 15.10  kare  403- 453  w32-36  Bu duruma su zehirlenmesi deniyor.
+  P07  15.66- 17.90  kare  470- 537  w37-41  Su içme yarışmalarında ölümler yaşandı.
+  P08  18.30- 19.78  kare  549- 593  w42-44  Susadıkça içmek yeterli.
+  P09  20.71- 22.58  kare  621- 677  w45-50  Sen günde ne kadar su içiyorsun?
+  P10  23.03- 23.86  kare  691- 716  w51-52  Yorumlara yaz,
+  P11  24.13- 24.60  kare  724- 738  w53-54  takip et.
+toplam kare (30 fps): 816
