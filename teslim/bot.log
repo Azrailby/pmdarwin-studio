@@ -1079,3 +1079,5 @@ and run me again.  I am stopping in case y
 2026-12-14 12:32:45  claude: başlatıldı (pid 7292) işler: 0118c-apollo13, 0119a-pirana, 0119b-mavigoz, 0119c-waterloo, 0120a-hipopotam, 0120b-gozkirpma, 0120c-tifomeryem, 0121a-akrep, 0121b-sise, 0121c-otzi, 0122a-ahtapot, 0122b-kulakbocek, 0122c-tutankamon, 0123a-fugu, 0123b-japonbaligi, 0123c-napolyon, 0124a-guneskor, 0124b-devekusu, 0124c-viking, 0125a-cokfazlasu, 0125b-kurbaga, 0125c-duzdunya, 0126a-suluk, 0126b-kutupayisi, 0126c-filzipla, 0127a-orka, 0127b-baykus, 0127c-kelebek, 0128a-boga, 0128b-arilar, 0128c-okyanuskurusa, 0129a-yildirim, 0129b-karinca, 0129c-maunakea, 0130a-hortum, 0130b-kaplumbaga, 0130c-dunyamerkez, 0131a-niagara, 0131b-kertenkele, 0131c-kendiliginden
 2026-12-14 12:32:58  push başarısız (3 deneme)
 2026-12-14 13:43:16  claude: önceki oturum bitti
+2026-12-14 13:43:23  0118c-apollo13: başladı
+2026-12-14 13:45:48  0118c-apollo13: bitti (145 sn) |   QA sayfas�: out/qa_sheet.jpg
