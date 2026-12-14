@@ -1,0 +1,10 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.42 sn · 51 kelime · 8 parça · Whisper eşleşen 51/51
+  P00   0.04-  3.52  kare    1- 106  w0-7  Hiç hasta olmadan onlarca kişiyi hastalandırmak mümkün mü?
+  P01   3.89- 11.80  kare  117- 354  w8-25  20. yüzyılın başında New York'ta Mary Mallon adlı bir aşçı tifo mikrobu taşıyordu ama kendisinde hiçbir belirti yoktu.
+  P02  12.17- 15.24  kare  365- 457  w26-31  Çalıştığı evlerde insanlar art arda hastalandı.
+  P03  15.52- 17.46  kare  466- 524  w32-36  Tarihe Tifo Meryem olarak geçti.
+  P04  17.82- 20.28  kare  535- 608  w37-41  Belirtisiz taşıyıcı kavramı onunla tanındı.
+  P05  20.61- 22.22  kare  618- 667  w42-46  Sen olsan ona inanır mıydın?
+  P06  25.51- 26.30  kare  765- 789  w47-48  Yorumlara yaz,
+  P07  26.54- 27.06  kare  796- 812  w49-50  takip et.
+toplam kare (30 fps): 853

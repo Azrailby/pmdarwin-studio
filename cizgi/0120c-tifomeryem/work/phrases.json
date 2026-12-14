@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Hiç hasta olmadan onlarca kişiyi hastalandırmak mümkün mü?",
+  "s": 0.04,
+  "e": 3.52,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "20. yüzyılın başında New York'ta Mary Mallon adlı bir aşçı tifo mikrobu taşıyordu ama kendisinde hiçbir belirti yoktu.",
+  "s": 3.89,
+  "e": 11.8,
+  "w0": 8,
+  "w1": 25
+ },
+ {
+  "text": "Çalıştığı evlerde insanlar art arda hastalandı.",
+  "s": 12.17,
+  "e": 15.24,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "Tarihe Tifo Meryem olarak geçti.",
+  "s": 15.52,
+  "e": 17.46,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Belirtisiz taşıyıcı kavramı onunla tanındı.",
+  "s": 17.82,
+  "e": 20.28,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Sen olsan ona inanır mıydın?",
+  "s": 20.61,
+  "e": 22.22,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.51,
+  "e": 26.3,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "takip et.",
+  "s": 26.54,
+  "e": 27.06,
+  "w0": 49,
+  "w1": 50
+ }
+]
