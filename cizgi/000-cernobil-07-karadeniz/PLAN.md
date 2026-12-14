@@ -11,3 +11,17 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Videonun kalbi. Harita: bulut Avrupa'dan Trakya'ya, sonra Karadeniz kıyısı boyunca doğuya (tarih etiketleri: 3 Mayıs Trakya, 4–9 Mayıs Karadeniz). Yağmur bulutu çay bahçesinin üstünde, damlalarda yeşil parıltı. Bakan cümlesinde: eski tüplü TV'de takım elbiseli SİLÜET (gerçek kişi görseli/yüzü YOK) ince belli çay bardağı kaldırır. Fındık/çay çuvalları sınır kapısında bekler, 'RET' damgası. Toprağa gömülen çay çuvalları, beton bloklar. Son cümle: sisli Karadeniz yamacı, soru işareti. Tarafsız, sakin anlatım.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-07-karadeniz.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+| Çekim | Açıklama |
+|---|---|
+| map | Avrupa haritası, bulut yayılır 'RADYASYON BULUTU' |
+| route | bulut Trakya (3 Mayıs) → Karadeniz kıyısı (4–9 Mayıs) |
+| cloud | çay bahçesi üstünde kara bulut, yağmur |
+| drops | yeşil parıltılı damlalar 'ÇAY VE FINDIK BAHÇELERİ' |
+| press | basın masası, flaşlar 'TEHLİKE YOK' |
+| tv | tüplü TV'de takım elbiseli siluet (temsili) |
+| sip | TV yakın plan, ince belli bardak kalkar 'ÇAY GÜVENLİ' |
+| border | gümrük kapısı, çuvallar, 'RET' damgası |
+| bury | çuvallar çukura, beton bloklar 'ON BİNLERCE TON ÇAY' |
+| mist | sisli yamaç, büyük soru işareti 'HÂLÂ TARTIŞILIYOR' |

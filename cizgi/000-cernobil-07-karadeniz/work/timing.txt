@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 38.40 sn · 70 kelime · 11 parça · Whisper eşleşen 65/70
+  P00   0.38-  2.38  kare   11-  71  w0-3  Radyasyon bulutu Avrupa'yı dolaşıyor.
+  P01   2.83-  4.86  kare   85- 146  w4-7  Mayısın ilk günlerinde Trakya'ya,
+  P02   4.92-  6.46  kare  148- 194  w8-10  ardından Karadeniz'e ulaşıyor.
+  P03   6.85-  8.36  kare  206- 251  w11-14  O günlerde yağan yağmur,
+  P04   8.76- 11.94  kare  263- 358  w15-21  radyoaktif parçacıkları çay ve fındık bahçelerine indiriyor.
+  P05  12.40- 14.84  kare  372- 445  w22-26  Yetkililer önce tehlike olmadığını söylüyor.
+  P06  15.32- 18.06  kare  460- 542  w27-33  Dönemin Sanayi ve Ticaret Bakanı Cahit Aral,
+  P07  18.21- 21.90  kare  546- 657  w34-42  çayın güvenli olduğunu göstermek için kameraların karşısında çay içiyor.
+  P08  22.63- 26.42  kare  679- 793  w43-52  Ama bazı Avrupa ülkeleri Türk fındığını ve çayını almayı durduruyor.
+  P09  26.88- 30.04  kare  806- 901  w53-60  Sonunda on binlerce ton çay toplanıp toprağa gömülüyor.
+  P10  31.71- 36.72  kare  951-1102  w61-69  Karadeniz'de kanser vakalarının Çernobil'le ilişkisi ise bugün hâlâ tartışılıyor.
+toplam kare (30 fps): 1183

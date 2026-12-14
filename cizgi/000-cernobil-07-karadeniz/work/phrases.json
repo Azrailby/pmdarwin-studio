@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Radyasyon bulutu Avrupa'yı dolaşıyor.",
+  "s": 0.38,
+  "e": 2.38,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Mayısın ilk günlerinde Trakya'ya,",
+  "s": 2.83,
+  "e": 4.86,
+  "w0": 4,
+  "w1": 7
+ },
+ {
+  "text": "ardından Karadeniz'e ulaşıyor.",
+  "s": 4.92,
+  "e": 6.46,
+  "w0": 8,
+  "w1": 10
+ },
+ {
+  "text": "O günlerde yağan yağmur,",
+  "s": 6.85,
+  "e": 8.36,
+  "w0": 11,
+  "w1": 14
+ },
+ {
+  "text": "radyoaktif parçacıkları çay ve fındık bahçelerine indiriyor.",
+  "s": 8.76,
+  "e": 11.94,
+  "w0": 15,
+  "w1": 21
+ },
+ {
+  "text": "Yetkililer önce tehlike olmadığını söylüyor.",
+  "s": 12.4,
+  "e": 14.84,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "Dönemin Sanayi ve Ticaret Bakanı Cahit Aral,",
+  "s": 15.32,
+  "e": 18.06,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "çayın güvenli olduğunu göstermek için kameraların karşısında çay içiyor.",
+  "s": 18.21,
+  "e": 21.9,
+  "w0": 34,
+  "w1": 42
+ },
+ {
+  "text": "Ama bazı Avrupa ülkeleri Türk fındığını ve çayını almayı durduruyor.",
+  "s": 22.63,
+  "e": 26.42,
+  "w0": 43,
+  "w1": 52
+ },
+ {
+  "text": "Sonunda on binlerce ton çay toplanıp toprağa gömülüyor.",
+  "s": 26.88,
+  "e": 30.04,
+  "w0": 53,
+  "w1": 60
+ },
+ {
+  "text": "Karadeniz'de kanser vakalarının Çernobil'le ilişkisi ise bugün hâlâ tartışılıyor.",
+  "s": 31.71,
+  "e": 36.72,
+  "w0": 61,
+  "w1": 69
+ }
+]
