@@ -1,0 +1,16 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.19 sn · 51 kelime · 14 parça · Whisper eşleşen 47/51
+  P00   0.04-  2.50  kare    1-  75  w0-6  Orta Çağ'da insanlar Dünya'yı düz mü sanıyordu?
+  P01   3.58-  3.82  kare  107- 115  w7-7  Hayır,
+  P02   4.20-  5.88  kare  126- 176  w8-12  bu sonradan çıkmış bir efsane.
+  P03   6.60-  9.58  kare  198- 287  w13-18  Eski Yunanlılar Dünya'nın yuvarlak olduğunu biliyordu,
+  P04   9.93- 11.54  kare  298- 346  w19-21  hatta çevresini ölçmüşlerdi.
+  P05  11.89- 14.06  kare  357- 422  w22-28  Orta Çağ'da okumuş insanlar da bunu biliyordu.
+  P06  14.41- 15.56  kare  432- 467  w29-30  Kolomb'la tartışılan,
+  P07  15.56- 16.90  kare  467- 507  w31-33  Dünya'nın şekli değil,
+  P08  17.20- 17.90  kare  516- 537  w34-34  büyüklüğüydü.
+  P09  19.46- 20.66  kare  584- 620  w35-38  Ve aslında haklı olan,
+  P10  21.18- 22.48  kare  635- 674  w39-41  ona itiraz edenlerdi.
+  P11  22.82- 24.14  kare  685- 724  w42-46  Sen de öyle mi öğrenmiştin?
+  P12  28.52- 29.24  kare  856- 877  w47-48  Yorumlara yaz,
+  P13  29.24- 29.90  kare  877- 897  w49-50  takip et.
+toplam kare (30 fps): 936
