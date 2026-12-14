@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Dünyanın en yüksek dağı Everest;",
+  "s": 0.06,
+  "e": 1.78,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "ama sadece deniz seviyesinden ölçersen.",
+  "s": 2.29,
+  "e": 4.46,
+  "w0": 5,
+  "w1": 9
+ },
+ {
+  "text": "Hawaii'deki Mauna Kea'yı okyanus tabanındaki eteğinden ölçersen,",
+  "s": 4.81,
+  "e": 8.86,
+  "w0": 10,
+  "w1": 16
+ },
+ {
+  "text": "10.000 metreyi geçiyor.",
+  "s": 9.22,
+  "e": 10.36,
+  "w0": 17,
+  "w1": 20
+ },
+ {
+  "text": "Yani Everest'ten 1.000 metreden fazla yüksek.",
+  "s": 10.67,
+  "e": 13.0,
+  "w0": 21,
+  "w1": 26
+ },
+ {
+  "text": "Ama büyük kısmı suyun altında olduğu için çoğu insan bunu bilmez.",
+  "s": 14.05,
+  "e": 17.82,
+  "w0": 27,
+  "w1": 37
+ },
+ {
+  "text": "Sen hangisini en yüksek sayarsın?",
+  "s": 18.27,
+  "e": 20.06,
+  "w0": 38,
+  "w1": 42
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.42,
+  "e": 21.32,
+  "w0": 43,
+  "w1": 44
+ },
+ {
+  "text": "takip et.",
+  "s": 21.57,
+  "e": 22.12,
+  "w0": 45,
+  "w1": 46
+ }
+]
