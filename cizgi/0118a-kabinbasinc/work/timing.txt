@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.64 sn · 52 kelime · 11 parça · Whisper eşleşen 52/52
+  P00   0.04-  2.02  kare    1-  61  w0-3  Uçakta kabin basıncı düşerse,
+  P01   2.57-  5.48  kare   77- 164  w4-10  maskeler iner ve kararını saniyeler içinde vermelisin.
+  P02   6.56-  9.50  kare  197- 285  w11-18  Yüksek irtifada havadaki oksijen o kadar az ki,
+  P03  10.06- 13.06  kare  302- 392  w19-26  bilincin 30–60 saniye arasında gidebilir.
+  P04  14.98- 16.04  kare  449- 481  w27-30  Bu yüzden kural net:
+  P05  16.28- 17.58  kare  488- 527  w31-34  Önce kendi maskeni tak,
+  P06  17.85- 19.20  kare  536- 576  w35-38  sonra yanındakine yardım et.
+  P07  19.64- 21.78  kare  589- 653  w39-43  Sen bayılırsan kimseye yardım edemezsin.
+  P08  22.10- 23.26  kare  663- 698  w44-47  Sen olsan ne yapardın?
+  P09  23.60- 24.38  kare  708- 731  w48-49  Yorumlara yaz,
+  P10  24.80- 25.32  kare  744- 760  w50-51  takip et.
+toplam kare (30 fps): 800

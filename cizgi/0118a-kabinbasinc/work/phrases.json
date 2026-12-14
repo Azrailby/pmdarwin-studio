@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Uçakta kabin basıncı düşerse,",
+  "s": 0.04,
+  "e": 2.02,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "maskeler iner ve kararını saniyeler içinde vermelisin.",
+  "s": 2.57,
+  "e": 5.48,
+  "w0": 4,
+  "w1": 10
+ },
+ {
+  "text": "Yüksek irtifada havadaki oksijen o kadar az ki,",
+  "s": 6.56,
+  "e": 9.5,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "bilincin 30–60 saniye arasında gidebilir.",
+  "s": 10.06,
+  "e": 13.06,
+  "w0": 19,
+  "w1": 26
+ },
+ {
+  "text": "Bu yüzden kural net:",
+  "s": 14.98,
+  "e": 16.04,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "Önce kendi maskeni tak,",
+  "s": 16.28,
+  "e": 17.58,
+  "w0": 31,
+  "w1": 34
+ },
+ {
+  "text": "sonra yanındakine yardım et.",
+  "s": 17.85,
+  "e": 19.2,
+  "w0": 35,
+  "w1": 38
+ },
+ {
+  "text": "Sen bayılırsan kimseye yardım edemezsin.",
+  "s": 19.64,
+  "e": 21.78,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 22.1,
+  "e": 23.26,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.6,
+  "e": 24.38,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 24.8,
+  "e": 25.32,
+  "w0": 50,
+  "w1": 51
+ }
+]
