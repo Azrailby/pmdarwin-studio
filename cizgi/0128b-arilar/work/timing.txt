@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.10 sn · 52 kelime · 12 parça · Whisper eşleşen 52/52
+  P00   0.04-  2.22  kare    1-  67  w0-5  Arılar yok olsa sofranda ne kalırdı?
+  P01   2.64-  4.16  kare   79- 125  w6-9  Ekmeğin büyük kısmı kalırdı;
+  P02   4.47-  6.86  kare  134- 206  w10-15  çünkü buğday ve pirinç rüzgârla tozlaşıyor.
+  P03   7.20-  7.82  kare  216- 235  w16-17  Ama elma,
+  P04   8.11-  8.40  kare  243- 252  w18-18  kiraz,
+  P05   8.57-  8.96  kare  257- 269  w19-19  badem,
+  P06   9.10- 13.06  kare  273- 392  w20-32  kabak gibi pek çok meyve ve sebze ya azalır ya da çok pahalanırdı.
+  P07  13.41- 16.80  kare  402- 504  w33-39  Dünyadaki önemli gıda bitkilerinin yaklaşık 3/4'ü,
+  P08  17.16- 19.44  kare  515- 583  w40-44  arı gibi tozlaştırıcılardan fayda görüyor.
+  P09  19.93- 21.68  kare  598- 650  w45-47  Sen hangisinden vazgeçemezdin?
+  P10  22.04- 22.86  kare  661- 686  w48-49  Yorumlara yaz,
+  P11  23.20- 23.78  kare  696- 713  w50-51  takip et.
+toplam kare (30 fps): 754
