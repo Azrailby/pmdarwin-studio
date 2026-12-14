@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Nöbet geçiren birinin dilini yutmaması için ağzına bir şey sokmak gerekir mi?",
+  "s": 0.04,
+  "e": 4.62,
+  "w0": 0,
+  "w1": 11
+ },
+ {
+  "text": "Hayır.",
+  "s": 5.61,
+  "e": 5.86,
+  "w0": 12,
+  "w1": 12
+ },
+ {
+  "text": "İnsan dilini yutamaz;",
+  "s": 6.35,
+  "e": 7.58,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "dil,",
+  "s": 7.91,
+  "e": 8.12,
+  "w0": 16,
+  "w1": 16
+ },
+ {
+  "text": "ağzın tabanına bir bağla sıkıca tutturulmuş.",
+  "s": 8.52,
+  "e": 10.92,
+  "w0": 17,
+  "w1": 22
+ },
+ {
+  "text": "Ağzına parmak ya da kaşık sokmak ise dişleri kırabilir,",
+  "s": 11.28,
+  "e": 14.64,
+  "w0": 23,
+  "w1": 31
+ },
+ {
+  "text": "seni ısırabilir.",
+  "s": 14.86,
+  "e": 15.66,
+  "w0": 32,
+  "w1": 33
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 16.0,
+  "e": 16.56,
+  "w0": 34,
+  "w1": 34
+ },
+ {
+  "text": "Çevresindeki sert eşyaları uzaklaştır,",
+  "s": 16.56,
+  "e": 18.92,
+  "w0": 35,
+  "w1": 38
+ },
+ {
+  "text": "başının altına yumuşak bir şey koy ve yardım çağır.",
+  "s": 19.4,
+  "e": 22.38,
+  "w0": 39,
+  "w1": 47
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 22.75,
+  "e": 23.86,
+  "w0": 48,
+  "w1": 51
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.2,
+  "e": 25.0,
+  "w0": 52,
+  "w1": 53
+ },
+ {
+  "text": "takip et.",
+  "s": 25.2,
+  "e": 25.72,
+  "w0": 54,
+  "w1": 55
+ }
+]

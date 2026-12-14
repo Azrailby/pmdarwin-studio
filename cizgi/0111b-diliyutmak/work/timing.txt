@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.86 sn · 56 kelime · 13 parça · Whisper eşleşen 56/56
+  P00   0.04-  4.62  kare    1- 139  w0-11  Nöbet geçiren birinin dilini yutmaması için ağzına bir şey sokmak gerekir mi?
+  P01   5.61-  5.86  kare  168- 176  w12-12  Hayır.
+  P02   6.35-  7.58  kare  190- 227  w13-15  İnsan dilini yutamaz;
+  P03   7.91-  8.12  kare  237- 244  w16-16  dil,
+  P04   8.52- 10.92  kare  256- 328  w17-22  ağzın tabanına bir bağla sıkıca tutturulmuş.
+  P05  11.28- 14.64  kare  338- 439  w23-31  Ağzına parmak ya da kaşık sokmak ise dişleri kırabilir,
+  P06  14.86- 15.66  kare  446- 470  w32-33  seni ısırabilir.
+  P07  16.00- 16.56  kare  480- 497  w34-34  Doğrusu:
+  P08  16.56- 18.92  kare  497- 568  w35-38  Çevresindeki sert eşyaları uzaklaştır,
+  P09  19.40- 22.38  kare  582- 671  w39-47  başının altına yumuşak bir şey koy ve yardım çağır.
+  P10  22.75- 23.86  kare  682- 716  w48-51  Sen olsan ne yapardın?
+  P11  24.20- 25.00  kare  726- 750  w52-53  Yorumlara yaz,
+  P12  25.20- 25.72  kare  756- 772  w54-55  takip et.
+toplam kare (30 fps): 836

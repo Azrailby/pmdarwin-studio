@@ -19,3 +19,12 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Dil yutulamaz; nöbet geçirenin ağzına bir şey sokulmaz. Kaynak: Epilepsi Vakfı, Türk Epilepsi ile Savaş Derneği
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — salonda yerde yatan, titreyen kişi (titreme çizgileri); yanındaki arkadaş elinde kaşıkla eğilir; "DİLİNİ YUTABİLİR MİSİN?"
+- no — aynı sahne, büyük "HAYIR!" damgası, kaşık durur
+- tongue — ağız kesiti şeması: dil, altında vurgulu "DİL BAĞI"; "DİL YUTULAMAZ"
+- spoon — kaşık/parmak üstünde kırmızı çarpı; "DİŞ KIRILABİLİR · ISIRABİLİR"
+- right — arkadaş sandalyeyi uzaklaştırır, başın altına yastık koyar, telefonla arar; maddeler "SERT EŞYALARI UZAKLAŞTIR · BAŞIN ALTINA YUMUŞAK · YARDIM ÇAĞIR 112"
+- you — düşünen arkadaş "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner
