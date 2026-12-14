@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 24.85 sn · 52 kelime · 12 parça · Whisper eşleşen 52/52
+  P00   0.04-  1.60  kare    1-  48  w0-3  Kutup ayısı bembeyaz görünür,
+  P01   2.07-  3.74  kare   62- 112  w4-7  ama derisi aslında simsiyah.
+  P02   4.08-  5.16  kare  122- 155  w8-11  Tüyleri de beyaz değil;
+  P03   5.37-  6.46  kare  161- 194  w12-15  şeffaf ve içi boş.
+  P04   6.88-  9.56  kare  206- 287  w16-21  Işık bu tüylerde saçılınca beyaz görünürler.
+  P05   9.92- 12.02  kare  298- 361  w22-26  Siyah deri güneşin sıcağını emer,
+  P06  12.41- 14.68  kare  372- 440  w27-33  kalın yağ tabakası da onu sıcak tutar.
+  P07  15.04- 16.20  kare  451- 486  w34-36  Hatta kutup ayıları,
+  P08  16.45- 19.50  kare  494- 585  w37-43  ısı kamerasında neredeyse görünmeyecek kadar iyi yalıtılmış.
+  P09  19.95- 21.04  kare  598- 631  w44-47  Sen bunu biliyor muydun?
+  P10  21.38- 22.14  kare  641- 664  w48-49  Yorumlara yaz,
+  P11  22.30- 22.80  kare  669- 684  w50-51  takip et.
+toplam kare (30 fps): 776

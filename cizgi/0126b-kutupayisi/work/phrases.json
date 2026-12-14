@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Kutup ayısı bembeyaz görünür,",
+  "s": 0.04,
+  "e": 1.6,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "ama derisi aslında simsiyah.",
+  "s": 2.07,
+  "e": 3.74,
+  "w0": 4,
+  "w1": 7
+ },
+ {
+  "text": "Tüyleri de beyaz değil;",
+  "s": 4.08,
+  "e": 5.16,
+  "w0": 8,
+  "w1": 11
+ },
+ {
+  "text": "şeffaf ve içi boş.",
+  "s": 5.37,
+  "e": 6.46,
+  "w0": 12,
+  "w1": 15
+ },
+ {
+  "text": "Işık bu tüylerde saçılınca beyaz görünürler.",
+  "s": 6.88,
+  "e": 9.56,
+  "w0": 16,
+  "w1": 21
+ },
+ {
+  "text": "Siyah deri güneşin sıcağını emer,",
+  "s": 9.92,
+  "e": 12.02,
+  "w0": 22,
+  "w1": 26
+ },
+ {
+  "text": "kalın yağ tabakası da onu sıcak tutar.",
+  "s": 12.41,
+  "e": 14.68,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "Hatta kutup ayıları,",
+  "s": 15.04,
+  "e": 16.2,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "ısı kamerasında neredeyse görünmeyecek kadar iyi yalıtılmış.",
+  "s": 16.45,
+  "e": 19.5,
+  "w0": 37,
+  "w1": 43
+ },
+ {
+  "text": "Sen bunu biliyor muydun?",
+  "s": 19.95,
+  "e": 21.04,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 21.38,
+  "e": 22.14,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 22.3,
+  "e": 22.8,
+  "w0": 50,
+  "w1": 51
+ }
+]
