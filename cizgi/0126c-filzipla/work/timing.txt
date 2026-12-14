@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.68 sn · 59 kelime · 10 parça · Whisper eşleşen 59/59
+  P00   0.08-  1.14  kare    2-  34  w0-2  Fil neden zıplayamaz?
+  P01   1.58-  5.50  kare   47- 165  w3-13  Çünkü bir fil koşarken bile dört ayağını aynı anda yerden kesmez;
+  P02   5.94-  7.56  kare  178- 227  w14-20  her an en az bir ayağı yerdedir.
+  P03   7.88- 12.56  kare  236- 377  w21-32  6 tona varan ağırlığını taşımak için bacak kemikleri sütun gibi düz dizilmiş.
+  P04  12.98- 15.88  kare  389- 476  w33-40  Bu yapı onu taşır ama sıçramaya izin vermez.
+  P05  16.32- 17.48  kare  490- 524  w41-44  Yine de bir fil,
+  P06  17.77- 19.90  kare  533- 597  w45-50  saatte 25 km hızla koşabilir.
+  P07  20.29- 21.50  kare  609- 645  w51-54  Sen bunu biliyor muydun?
+  P08  21.90- 22.68  kare  657- 680  w55-56  Yorumlara yaz,
+  P09  22.85- 23.36  kare  686- 701  w57-58  takip et.
+toplam kare (30 fps): 741

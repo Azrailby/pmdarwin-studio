@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Fil neden zıplayamaz?",
+  "s": 0.08,
+  "e": 1.14,
+  "w0": 0,
+  "w1": 2
+ },
+ {
+  "text": "Çünkü bir fil koşarken bile dört ayağını aynı anda yerden kesmez;",
+  "s": 1.58,
+  "e": 5.5,
+  "w0": 3,
+  "w1": 13
+ },
+ {
+  "text": "her an en az bir ayağı yerdedir.",
+  "s": 5.94,
+  "e": 7.56,
+  "w0": 14,
+  "w1": 20
+ },
+ {
+  "text": "6 tona varan ağırlığını taşımak için bacak kemikleri sütun gibi düz dizilmiş.",
+  "s": 7.88,
+  "e": 12.56,
+  "w0": 21,
+  "w1": 32
+ },
+ {
+  "text": "Bu yapı onu taşır ama sıçramaya izin vermez.",
+  "s": 12.98,
+  "e": 15.88,
+  "w0": 33,
+  "w1": 40
+ },
+ {
+  "text": "Yine de bir fil,",
+  "s": 16.32,
+  "e": 17.48,
+  "w0": 41,
+  "w1": 44
+ },
+ {
+  "text": "saatte 25 km hızla koşabilir.",
+  "s": 17.77,
+  "e": 19.9,
+  "w0": 45,
+  "w1": 50
+ },
+ {
+  "text": "Sen bunu biliyor muydun?",
+  "s": 20.29,
+  "e": 21.5,
+  "w0": 51,
+  "w1": 54
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 21.9,
+  "e": 22.68,
+  "w0": 55,
+  "w1": 56
+ },
+ {
+  "text": "takip et.",
+  "s": 22.85,
+  "e": 23.36,
+  "w0": 57,
+  "w1": 58
+ }
+]
