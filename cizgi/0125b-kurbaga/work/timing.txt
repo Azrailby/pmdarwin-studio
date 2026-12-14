@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.99 sn · 53 kelime · 10 parça · Whisper eşleşen 53/53
+  P00   0.04-  2.56  kare    1-  77  w0-6  Kurbağayı soğuk suya koyup yavaş yavaş ısıtırsan,
+  P01   2.94-  4.16  kare   88- 125  w7-10  fark etmeden kaynar mı?
+  P02   4.52-  7.46  kare  136- 224  w11-18  Bu hikâye her yerde anlatılır ama gerçek değil.
+  P03   7.87-  9.26  kare  236- 278  w19-20  Biyologların gözlemleri,
+  P04   9.69- 14.44  kare  291- 433  w21-30  kurbağanın su rahatsız edici derecede ısınınca kaptan atlayıp kaçtığını gösteriyor.
+  P05  14.86- 18.50  kare  446- 555  w31-39  Hikâye yavaş değişen tehlikeleri anlatmak için iyi bir benzetme,
+  P06  18.94- 20.80  kare  568- 624  w40-43  ama kurbağalar bizden akıllı.
+  P07  22.52- 23.94  kare  676- 718  w44-48  Sen bu hikâyeyi duymuş muydun?
+  P08  24.28- 25.02  kare  728- 751  w49-50  Yorumlara yaz,
+  P09  25.14- 25.70  kare  754- 771  w51-52  takip et.
+toplam kare (30 fps): 810

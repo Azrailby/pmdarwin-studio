@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Kurbağayı soğuk suya koyup yavaş yavaş ısıtırsan,",
+  "s": 0.04,
+  "e": 2.56,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "fark etmeden kaynar mı?",
+  "s": 2.94,
+  "e": 4.16,
+  "w0": 7,
+  "w1": 10
+ },
+ {
+  "text": "Bu hikâye her yerde anlatılır ama gerçek değil.",
+  "s": 4.52,
+  "e": 7.46,
+  "w0": 11,
+  "w1": 18
+ },
+ {
+  "text": "Biyologların gözlemleri,",
+  "s": 7.87,
+  "e": 9.26,
+  "w0": 19,
+  "w1": 20
+ },
+ {
+  "text": "kurbağanın su rahatsız edici derecede ısınınca kaptan atlayıp kaçtığını gösteriyor.",
+  "s": 9.69,
+  "e": 14.44,
+  "w0": 21,
+  "w1": 30
+ },
+ {
+  "text": "Hikâye yavaş değişen tehlikeleri anlatmak için iyi bir benzetme,",
+  "s": 14.86,
+  "e": 18.5,
+  "w0": 31,
+  "w1": 39
+ },
+ {
+  "text": "ama kurbağalar bizden akıllı.",
+  "s": 18.94,
+  "e": 20.8,
+  "w0": 40,
+  "w1": 43
+ },
+ {
+  "text": "Sen bu hikâyeyi duymuş muydun?",
+  "s": 22.52,
+  "e": 23.94,
+  "w0": 44,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 24.28,
+  "e": 25.02,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 25.14,
+  "e": 25.7,
+  "w0": 51,
+  "w1": 52
+ }
+]
