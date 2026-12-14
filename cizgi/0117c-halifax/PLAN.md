@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bin dokuz yüz on yedide Kanada'nın Halifax limanında iki gemi çarpıştı. | KANCA (kare 0): '1917'DE HALIFAX'TA OLSAYDIN BU PATLAMAYI YAŞAR MIYDIN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Birinin içinde tonlarca patlayıcı vardı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Ortaya çıkan patlama, atom bombasından önceki en büyük insan yapımı patlamalardan biriydi. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yaklaşık iki bin kişi öldü, dokuz bin kişi yaralandı. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yaralanmaların çoğu patlamayı izlemek için pencereye koşanlarda oldu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan pencereye gider miydin? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
+| Bin dokuz yüz on yedide Kanada'nın Halifax limanında iki gemi çarpıştı. | hook: 1917 Halifax limanı, rıhtımda işaret eden işçi, arkada alev alan buharlı gemi; '1917'DE HALIFAX'TA OLSAYDIN BU PATLAMAYI YAŞAR MIYDIN?' + kart '6 ARALIK 1917'; sessiz arada iki gemi çarpışır |
+| Birinin içinde tonlarca patlayıcı vardı. | cargo: gemi ambarında 'PATLAYICI' etiketli sandıklar 'TONLARCA PATLAYICI' |
+| Ortaya çıkan patlama, atom bombasından önceki en büyük insan yapımı patlamalardan biriydi. | blast: beyaz parlama, dev duman sütunu, şok halkası 'ATOM BOMBASINDAN ÖNCEKİ EN BÜYÜKLERDEN' |
+| Yaklaşık iki bin kişi öldü, dokuz bin kişi yaralandı. | toll: koyu ekranda saygılı sayaçlar '~2.000 HAYATINI KAYBETTİ · ~9.000 YARALANDI' |
+| Yaralanmaların çoğu patlamayı izlemek için pencereye koşanlarda oldu. | window: pencerede izleyen işçi, cam çatlar 'ÇOĞU YARALANMA PENCERE CAMLARINDAN'; maddeler 'PENCEREDEN UZAK DUR · YERE ÇÖK, BAŞINI KORU' |
+| Sen olsan pencereye gider miydin? | you + cta: 'SEN OLSAN PENCEREYE GİDER MİYDİN?' → 'YORUMLARA YAZ!'; döngü |
 | Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.

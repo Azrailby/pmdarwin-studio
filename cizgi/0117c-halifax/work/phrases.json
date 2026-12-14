@@ -1,0 +1,72 @@
+[
+ {
+  "text": "1917'de Kanada'nın Halifax limanında iki gemi çarpıştı.",
+  "s": 0.04,
+  "e": 3.6,
+  "w0": 0,
+  "w1": 10
+ },
+ {
+  "text": "Birinin içinde tonlarca patlayıcı vardı.",
+  "s": 6.62,
+  "e": 8.84,
+  "w0": 11,
+  "w1": 15
+ },
+ {
+  "text": "Ortaya çıkan patlama,",
+  "s": 9.13,
+  "e": 10.15,
+  "w0": 16,
+  "w1": 18
+ },
+ {
+  "text": "atom bombasından önceki en büyük insan yapımı patlamalardan biriydi.",
+  "s": 10.15,
+  "e": 14.22,
+  "w0": 19,
+  "w1": 27
+ },
+ {
+  "text": "Yaklaşık 2.000 kişi öldü,",
+  "s": 15.11,
+  "e": 16.66,
+  "w0": 28,
+  "w1": 32
+ },
+ {
+  "text": "9.000 kişi yaralandı.",
+  "s": 16.89,
+  "e": 18.14,
+  "w0": 33,
+  "w1": 36
+ },
+ {
+  "text": "Yaralanmaların çoğu patlamayı izlemek için pencereye koşanlarda oldu.",
+  "s": 18.48,
+  "e": 22.74,
+  "w0": 37,
+  "w1": 44
+ },
+ {
+  "text": "Sen olsan pencereye gider miydin?",
+  "s": 23.14,
+  "e": 24.86,
+  "w0": 45,
+  "w1": 49
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.2,
+  "e": 26.02,
+  "w0": 50,
+  "w1": 51
+ },
+ {
+  "text": "takip et.",
+  "s": 26.26,
+  "e": 26.8,
+  "w0": 52,
+  "w1": 53
+ }
+]

@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.94 sn · 54 kelime · 10 parça · Whisper eşleşen 53/54
+  P00   0.04-  3.60  kare    1- 108  w0-10  1917'de Kanada'nın Halifax limanında iki gemi çarpıştı.
+  P01   6.62-  8.84  kare  199- 265  w11-15  Birinin içinde tonlarca patlayıcı vardı.
+  P02   9.13- 10.15  kare  274- 304  w16-18  Ortaya çıkan patlama,
+  P03  10.15- 14.22  kare  304- 427  w19-27  atom bombasından önceki en büyük insan yapımı patlamalardan biriydi.
+  P04  15.11- 16.66  kare  453- 500  w28-32  Yaklaşık 2.000 kişi öldü,
+  P05  16.89- 18.14  kare  507- 544  w33-36  9.000 kişi yaralandı.
+  P06  18.48- 22.74  kare  554- 682  w37-44  Yaralanmaların çoğu patlamayı izlemek için pencereye koşanlarda oldu.
+  P07  23.14- 24.86  kare  694- 746  w45-49  Sen olsan pencereye gider miydin?
+  P08  25.20- 26.02  kare  756- 781  w50-51  Yorumlara yaz,
+  P09  26.26- 26.80  kare  788- 804  w52-53  takip et.
+toplam kare (30 fps): 869
