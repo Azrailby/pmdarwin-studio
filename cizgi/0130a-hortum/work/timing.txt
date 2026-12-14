@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 33.90 sn · 57 kelime · 12 parça · Whisper eşleşen 57/57
+  P00   0.08-  3.14  kare    2-  94  w0-7  Hortum gelirken köprü altına saklanmak işe yarar mı?
+  P01   5.84-  6.04  kare  175- 181  w8-8  Hayır,
+  P02   6.48-  7.18  kare  194- 215  w9-10  çok tehlikeli.
+  P03   7.48- 11.46  kare  224- 344  w11-22  Köprünün altı bir tünel gibi davranır ve rüzgâr orada daha da hızlanır.
+  P04  12.35- 14.04  kare  370- 421  w23-27  Uçuşan enkaz da içeri dolar.
+  P05  14.40- 14.88  kare  432- 446  w28-28  Doğrusu:
+  P06  14.88- 17.02  kare  446- 511  w29-35  Sağlam bir binanın en alt katına in,
+  P07  17.40- 19.24  kare  522- 577  w36-41  pencerelerden uzak bir iç odaya gir.
+  P08  19.64- 22.02  kare  589- 661  w42-48  Açıktaysan bir hendeğe yat ve başını koru.
+  P09  25.47- 27.08  kare  764- 812  w49-52  Sen olsan nereye saklanırdın?
+  P10  29.63- 30.40  kare  889- 912  w53-54  Yorumlara yaz,
+  P11  30.64- 31.24  kare  919- 937  w55-56  takip et.
+toplam kare (30 fps): 1047

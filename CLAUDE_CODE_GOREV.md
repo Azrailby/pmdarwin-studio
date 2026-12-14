@@ -349,6 +349,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0129a-yildirim: hazır (14.12 22:38)
 - 0129b-karinca: hazır (14.12 22:45)
 - 0129c-maunakea: hazır (14.12 22:51)
+- 0130a-hortum: hazır (14.12 22:56)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Hortum gelirken köprü altına saklanmak işe yarar mı?",
+  "s": 0.08,
+  "e": 3.14,
+  "w0": 0,
+  "w1": 7
+ },
+ {
+  "text": "Hayır,",
+  "s": 5.84,
+  "e": 6.04,
+  "w0": 8,
+  "w1": 8
+ },
+ {
+  "text": "çok tehlikeli.",
+  "s": 6.48,
+  "e": 7.18,
+  "w0": 9,
+  "w1": 10
+ },
+ {
+  "text": "Köprünün altı bir tünel gibi davranır ve rüzgâr orada daha da hızlanır.",
+  "s": 7.48,
+  "e": 11.46,
+  "w0": 11,
+  "w1": 22
+ },
+ {
+  "text": "Uçuşan enkaz da içeri dolar.",
+  "s": 12.35,
+  "e": 14.04,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "Doğrusu:",
+  "s": 14.4,
+  "e": 14.88,
+  "w0": 28,
+  "w1": 28
+ },
+ {
+  "text": "Sağlam bir binanın en alt katına in,",
+  "s": 14.88,
+  "e": 17.02,
+  "w0": 29,
+  "w1": 35
+ },
+ {
+  "text": "pencerelerden uzak bir iç odaya gir.",
+  "s": 17.4,
+  "e": 19.24,
+  "w0": 36,
+  "w1": 41
+ },
+ {
+  "text": "Açıktaysan bir hendeğe yat ve başını koru.",
+  "s": 19.64,
+  "e": 22.02,
+  "w0": 42,
+  "w1": 48
+ },
+ {
+  "text": "Sen olsan nereye saklanırdın?",
+  "s": 25.47,
+  "e": 27.08,
+  "w0": 49,
+  "w1": 52
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 29.63,
+  "e": 30.4,
+  "w0": 53,
+  "w1": 54
+ },
+ {
+  "text": "takip et.",
+  "s": 30.64,
+  "e": 31.24,
+  "w0": 55,
+  "w1": 56
+ }
+]
