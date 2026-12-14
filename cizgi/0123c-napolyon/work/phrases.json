@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Napolyon gerçekten kısa boylu muydu?",
+  "s": 0.04,
+  "e": 2.22,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Hayır.",
+  "s": 2.64,
+  "e": 2.82,
+  "w0": 5,
+  "w1": 5
+ },
+ {
+  "text": "Boyu yaklaşık 1,70 m;",
+  "s": 3.32,
+  "e": 4.56,
+  "w0": 6,
+  "w1": 9
+ },
+ {
+  "text": "zamanının Fransız erkekleri için ortalama,",
+  "s": 4.88,
+  "e": 7.1,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "hatta biraz uzun.",
+  "s": 7.32,
+  "e": 8.12,
+  "w0": 15,
+  "w1": 17
+ },
+ {
+  "text": "Efsane bir ölçü karışıklığından doğdu:",
+  "s": 8.48,
+  "e": 10.6,
+  "w0": 18,
+  "w1": 22
+ },
+ {
+  "text": "Fransız inçi İngiliz inçinden uzundu,",
+  "s": 10.83,
+  "e": 12.74,
+  "w0": 23,
+  "w1": 27
+ },
+ {
+  "text": "bu yüzden boyu İngilizlere kısa göründü.",
+  "s": 13.12,
+  "e": 14.88,
+  "w0": 28,
+  "w1": 33
+ },
+ {
+  "text": "İngiliz karikatüristler de onu hep minicik çizdi.",
+  "s": 15.21,
+  "e": 17.88,
+  "w0": 34,
+  "w1": 40
+ },
+ {
+  "text": "Sen onu kısa mı sanıyordun?",
+  "s": 20.38,
+  "e": 21.96,
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 22.31,
+  "e": 23.1,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 23.49,
+  "e": 24.02,
+  "w0": 48,
+  "w1": 49
+ }
+]

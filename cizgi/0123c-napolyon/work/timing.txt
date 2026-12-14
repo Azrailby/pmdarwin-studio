@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.65 sn · 50 kelime · 12 parça · Whisper eşleşen 50/50
+  P00   0.04-  2.22  kare    1-  67  w0-4  Napolyon gerçekten kısa boylu muydu?
+  P01   2.64-  2.82  kare   79-  85  w5-5  Hayır.
+  P02   3.32-  4.56  kare  100- 137  w6-9  Boyu yaklaşık 1,70 m;
+  P03   4.88-  7.10  kare  146- 213  w10-14  zamanının Fransız erkekleri için ortalama,
+  P04   7.32-  8.12  kare  220- 244  w15-17  hatta biraz uzun.
+  P05   8.48- 10.60  kare  254- 318  w18-22  Efsane bir ölçü karışıklığından doğdu:
+  P06  10.83- 12.74  kare  325- 382  w23-27  Fransız inçi İngiliz inçinden uzundu,
+  P07  13.12- 14.88  kare  394- 446  w28-33  bu yüzden boyu İngilizlere kısa göründü.
+  P08  15.21- 17.88  kare  456- 536  w34-40  İngiliz karikatüristler de onu hep minicik çizdi.
+  P09  20.38- 21.96  kare  611- 659  w41-45  Sen onu kısa mı sanıyordun?
+  P10  22.31- 23.10  kare  669- 693  w46-47  Yorumlara yaz,
+  P11  23.49- 24.02  kare  705- 721  w48-49  takip et.
+toplam kare (30 fps): 860
