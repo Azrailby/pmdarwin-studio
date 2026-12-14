@@ -1,0 +1,72 @@
+[
+ {
+  "text": "1347'de Avrupa'da yaşasaydın,",
+  "s": 0.05,
+  "e": 2.3,
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "text": "kurtulma şansın sadece 2/3'tü.",
+  "s": 2.47,
+  "e": 4.42,
+  "w0": 7,
+  "w1": 11
+ },
+ {
+  "text": "Kara Ölüm adıyla bilinen veba,",
+  "s": 6.01,
+  "e": 7.72,
+  "w0": 12,
+  "w1": 16
+ },
+ {
+  "text": "birkaç yıl içinde Avrupa nüfusunun yaklaşık 1/3'ünü öldürdü.",
+  "s": 8.28,
+  "e": 11.96,
+  "w0": 17,
+  "w1": 25
+ },
+ {
+  "text": "Hastalığı farelerdeki pireler taşıyordu ama kimse bunu bilmiyordu.",
+  "s": 12.3,
+  "e": 15.94,
+  "w0": 26,
+  "w1": 33
+ },
+ {
+  "text": "Karantina kelimesi de bu dönemden kaldı:",
+  "s": 18.52,
+  "e": 20.92,
+  "w0": 34,
+  "w1": 39
+ },
+ {
+  "text": "Gemiler 40 gün limanda bekletildi.",
+  "s": 21.41,
+  "e": 23.16,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 23.49,
+  "e": 24.58,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 28.47,
+  "e": 29.34,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 29.34,
+  "e": 30.22,
+  "w0": 51,
+  "w1": 52
+ }
+]

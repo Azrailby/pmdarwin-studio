@@ -7,12 +7,12 @@ Tema / mekân ve çekimler: SEN TASARLA (CLAUDE_CODE_GOREV.md → "Çekim tasar�
 
 | Söz (cümle) | Çekim |
 |---|---|
-| Bin üç yüz kırk yedide Avrupa'da yaşasaydın, kurtulma şansın sadece üçte ikiydi. | KANCA (kare 0): '1347'DE AVRUPA'DA YAŞASAYDIN KARA ÖLÜM'DEN KURTULUR MUYDUN?' soru kartı büyük ve okunaklı + TEHLİKE/merak anını gösteren hareketli ana görüntü (karakter tehlikenin tam ortasında). Logo yok, yavaş giriş yok. |
-| Kara Ölüm adıyla bilinen veba, birkaç yıl içinde Avrupa nüfusunun yaklaşık üçte birini öldürdü. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Hastalığı farelerdeki pireler taşıyordu ama kimse bunu bilmiyordu. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Karantina kelimesi de bu dönemden kaldı: Gemiler kırk gün limanda bekletildi. | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Sen olsan ne yapardın? | SEN TASARLA (somut, hareketli; 2–3 sn'de yeni görüntü; ekranda kısa anahtar yazı) |
-| Yorumlara yaz, takip et. | CTA: karakter izleyiciye döner, 'YORUMLARA YAZ' baloncuğu + Takip et rozeti vurgusu; son 0,7 sn kanca kadrajına döngü geçişi |
+| Bin üç yüz kırk yedide Avrupa'da yaşasaydın, kurtulma şansın sadece üçte ikiydi. | hook: alacakaranlıkta ortaçağ sokağı, kırmızı haçlı kapılar, korkmuş köylü, ayakta fareler; '1347'DE AVRUPA'DA YAŞASAYDIN KARA ÖLÜM'DEN KURTULUR MUYDUN?' + ölçer 'KURTULMA ŞANSIN 2/3' |
+| Kara Ölüm adıyla bilinen veba, birkaç yıl içinde Avrupa nüfusunun yaklaşık üçte birini öldürdü. | plague: üç köylü, üçüncüsü soluklaşıp silinir (beden yok), 3 insan simgesi; 'KARA ÖLÜM 1347–1351' 'NÜFUSUN 1/3'Ü' |
+| Hastalığı farelerdeki pireler taşıyordu ama kimse bunu bilmiyordu. | fleas: fıçı üstünde fare, büyüteçte pire 'PİRELER TAŞIDI'; sessiz arada omuz silken köylüler 'KİMSE BİLMİYORDU' |
+| Karantina kelimesi de bu dönemden kaldı: Gemiler kırk gün limanda bekletildi. | quarantine: limanda bekleyen gemiler, kart 'QUARANTA = KIRK', sayaç '40 GÜN' |
+| Sen olsan ne yapardın? | you: düşünen köylü 'SEN OLSAN NE YAPARDIN?'; sessiz arada seçenekler 'KAÇARDIM · SAKLANIRDIM · 40 GÜN BEKLERDİM' |
+| Yorumlara yaz, takip et. | cta: 'YORUMLARA YAZ!'; son 0,7 sn kanca kadrajına döner |
 
 KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk 1 saniye izleyicinin kaydırıp kaydırmayacağını belirliyor.
 Doğrulanmış bilgi (değiştirme): Kara Ölüm (1347–1351) Avrupa nüfusunun ~1/3'ünü öldürdü; karantina 40 gün. Kaynak: Britannica, CDC

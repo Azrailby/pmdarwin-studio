@@ -303,6 +303,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0113c-insanlikkup: hazır (14.12 07:51)
 - 0114a-daire: hazır (14.12 07:55)
 - 0114b-beyazsac: hazır (14.12 07:58)
+- 0114c-karaolum: hazır (14.12 08:00)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
