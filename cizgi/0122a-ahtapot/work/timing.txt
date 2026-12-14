@@ -1,0 +1,14 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.75 sn · 55 kelime · 12 parça · Whisper eşleşen 55/55
+  P00   0.04-  3.14  kare    1-  94  w0-8  Avuç içi kadar küçük bir ahtapot seni öldürebilir mi?
+  P01   3.51-  5.00  kare  105- 150  w9-11  Mavi halkalı ahtapot,
+  P02   5.20-  5.38  kare  156- 161  w12-12  evet.
+  P03   5.85-  7.48  kare  176- 224  w13-15  Avustralya sularında yaşar,
+  P04   7.84-  9.64  kare  235- 289  w16-20  sokması çoğu zaman ağrısız olur.
+  P05  10.00- 12.98  kare  300- 389  w21-28  Ama zehri kasları felç eder ve nefes alamazsın.
+  P06  15.77- 17.30  kare  473- 519  w29-33  Bu zehrin bir panzehiri yok.
+  P07  18.26- 19.46  kare  548- 584  w34-36  Hayatta kalmanın yolu,
+  P08  19.56- 23.60  kare  587- 708  w37-45  zehir etkisini kaybedene kadar suni solunumla nefes almasını sağlamak.
+  P09  24.85- 26.50  kare  746- 795  w46-50  Sen onu görsen dokunur muydun?
+  P10  26.86- 27.66  kare  806- 830  w51-52  Yorumlara yaz,
+  P11  27.80- 28.38  kare  834- 851  w53-54  takip et.
+toplam kare (30 fps): 893

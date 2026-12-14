@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Avuç içi kadar küçük bir ahtapot seni öldürebilir mi?",
+  "s": 0.04,
+  "e": 3.14,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Mavi halkalı ahtapot,",
+  "s": 3.51,
+  "e": 5.0,
+  "w0": 9,
+  "w1": 11
+ },
+ {
+  "text": "evet.",
+  "s": 5.2,
+  "e": 5.38,
+  "w0": 12,
+  "w1": 12
+ },
+ {
+  "text": "Avustralya sularında yaşar,",
+  "s": 5.85,
+  "e": 7.48,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "sokması çoğu zaman ağrısız olur.",
+  "s": 7.84,
+  "e": 9.64,
+  "w0": 16,
+  "w1": 20
+ },
+ {
+  "text": "Ama zehri kasları felç eder ve nefes alamazsın.",
+  "s": 10.0,
+  "e": 12.98,
+  "w0": 21,
+  "w1": 28
+ },
+ {
+  "text": "Bu zehrin bir panzehiri yok.",
+  "s": 15.77,
+  "e": 17.3,
+  "w0": 29,
+  "w1": 33
+ },
+ {
+  "text": "Hayatta kalmanın yolu,",
+  "s": 18.26,
+  "e": 19.46,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "zehir etkisini kaybedene kadar suni solunumla nefes almasını sağlamak.",
+  "s": 19.56,
+  "e": 23.6,
+  "w0": 37,
+  "w1": 45
+ },
+ {
+  "text": "Sen onu görsen dokunur muydun?",
+  "s": 24.85,
+  "e": 26.5,
+  "w0": 46,
+  "w1": 50
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 26.86,
+  "e": 27.66,
+  "w0": 51,
+  "w1": 52
+ },
+ {
+  "text": "takip et.",
+  "s": 27.8,
+  "e": 28.38,
+  "w0": 53,
+  "w1": 54
+ }
+]
