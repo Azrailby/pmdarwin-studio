@@ -332,6 +332,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0123b-japonbaligi: hazır (14.12 13:17)
 - 0123c-napolyon: hazır (14.12 13:19)
 - 0124a-guneskor: hazır (14.12 13:21)
+- 0124b-devekusu: hazır (14.12 13:23)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

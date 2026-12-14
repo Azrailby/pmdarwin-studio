@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.87 sn · 49 kelime · 10 parça · Whisper eşleşen 49/49
+  P00   0.05-  2.32  kare    2-  70  w0-5  Devekuşu korkunca başını kuma gömer mi?
+  P01   2.73-  2.90  kare   82-  87  w6-6  Hayır,
+  P02   3.32-  4.08  kare  100- 122  w7-9  bu bir efsane.
+  P03   4.46-  6.30  kare  134- 189  w10-14  Başını kuma gömse nefes alamazdı.
+  P04   6.65- 12.00  kare  200- 360  w15-25  Devekuşları yumurtalarını yerdeki bir çukura bırakır ve gün içinde gagalarıyla çevirir.
+  P05  12.32- 14.82  kare  370- 445  w26-31  Uzaktan bakınca başı kumdaymış gibi görünür.
+  P06  15.13- 18.26  kare  454- 548  w32-39  Tehlike anında ise saatte 70 km hızla koşar.
+  P07  18.62- 20.46  kare  559- 614  w40-44  Sen bu efsaneye inanmış mıydın?
+  P08  20.80- 21.68  kare  624- 650  w45-46  Yorumlara yaz,
+  P09  21.97- 22.54  kare  659- 676  w47-48  takip et.
+toplam kare (30 fps): 717

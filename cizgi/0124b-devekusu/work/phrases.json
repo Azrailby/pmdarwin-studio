@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Devekuşu korkunca başını kuma gömer mi?",
+  "s": 0.05,
+  "e": 2.32,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "Hayır,",
+  "s": 2.73,
+  "e": 2.9,
+  "w0": 6,
+  "w1": 6
+ },
+ {
+  "text": "bu bir efsane.",
+  "s": 3.32,
+  "e": 4.08,
+  "w0": 7,
+  "w1": 9
+ },
+ {
+  "text": "Başını kuma gömse nefes alamazdı.",
+  "s": 4.46,
+  "e": 6.3,
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "text": "Devekuşları yumurtalarını yerdeki bir çukura bırakır ve gün içinde gagalarıyla çevirir.",
+  "s": 6.65,
+  "e": 12.0,
+  "w0": 15,
+  "w1": 25
+ },
+ {
+  "text": "Uzaktan bakınca başı kumdaymış gibi görünür.",
+  "s": 12.32,
+  "e": 14.82,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "Tehlike anında ise saatte 70 km hızla koşar.",
+  "s": 15.13,
+  "e": 18.26,
+  "w0": 32,
+  "w1": 39
+ },
+ {
+  "text": "Sen bu efsaneye inanmış mıydın?",
+  "s": 18.62,
+  "e": 20.46,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.8,
+  "e": 21.68,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 21.97,
+  "e": 22.54,
+  "w0": 47,
+  "w1": 48
+ }
+]
