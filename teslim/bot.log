@@ -1133,3 +1133,17 @@ and run me again.  I am stopping in case y
 2026-12-14 16:22:42  git pull hatası: fatal: unable to access 'https://github.com/Azrailby/pmdarwin-studio.git/': Could not resolve host: github.com
 2026-12-14 17:32:43  claude: başlatıldı (pid 10764) işler: 0126c-filzipla, 0127a-orka, 0127b-baykus, 0127c-kelebek, 0128a-boga, 0128b-arilar, 0128c-okyanuskurusa, 0129a-yildirim, 0129b-karinca, 0129c-maunakea, 0130a-hortum, 0130b-kaplumbaga, 0130c-dunyamerkez, 0131a-niagara, 0131b-kertenkele, 0131c-kendiliginden
 2026-12-14 18:12:47  claude: önceki oturum bitti
+2026-12-14 18:12:59  1216c-pompeii: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:08  1216c-pompeii: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:09  1222c-krakatoa: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:24  1222c-krakatoa: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:24  1223c-tunguska: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:34  1223c-tunguska: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:34  1225a-noel: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:37  1225a-noel: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:37  1226c-carrington: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:39  1226c-carrington: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:39  1228c-melas: out/ temizlendi (YAYINDA)
+2026-12-14 18:13:39  1228c-melas: frames/ temizlendi (YAYINDA)
+2026-12-14 18:13:39  0126c-filzipla: başladı
+2026-12-14 18:16:03  0126c-filzipla: bitti (144 sn) |   QA sayfas�: out/qa_sheet.jpg
