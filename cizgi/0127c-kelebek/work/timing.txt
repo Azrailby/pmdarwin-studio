@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.39 sn · 47 kelime · 10 parça · Whisper eşleşen 45/47
+  P00   0.04-  1.62  kare    1-  49  w0-2  Ayaklarınla tat alabilseydin,
+  P01   1.84-  3.32  kare   55- 100  w3-7  her adımda yerin tadını alırdın.
+  P02   3.69-  5.44  kare  111- 163  w8-12  Kelebekler tam olarak bunu yapıyor.
+  P03   9.47- 11.04  kare  284- 331  w13-16  Ayaklarında tat alıcılar var.
+  P04  11.39- 16.62  kare  342- 499  w17-30  Dişi kelebek bir yaprağın üstüne konunca ayaklarıyla onu tadıyor ve tırtılları için uygun mu,
+  P05  16.91- 17.52  kare  507- 526  w31-32  karar veriyor.
+  P06  17.93- 19.94  kare  538- 598  w33-36  Sonra yumurtalarını oraya bırakıyor.
+  P07  22.78- 24.84  kare  683- 745  w37-42  Sen ayaklarınla tat almak ister miydin?
+  P08  25.20- 26.00  kare  756- 780  w43-44  Yorumlara yaz,
+  P09  26.29- 26.78  kare  789- 803  w45-46  takip et.
+toplam kare (30 fps): 1002
