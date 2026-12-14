@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 32.69 sn · 53 kelime · 11 parça · Whisper eşleşen 52/53
+  P00   0.04-  1.78  kare    1-  53  w0-3  Bir gecede okyanuslar kurusa,
+  P01   2.22-  3.22  kare   67-  97  w4-6  dibinde ne görürdün?
+  P02   5.39-  7.84  kare  162- 235  w7-13  Dünyanın en uzun dağ sırası suyun altında.
+  P03   9.97- 11.34  kare  299- 340  w14-16  Okyanus ortası sırtları,
+  P04  11.69- 15.48  kare  351- 464  w17-26  yaklaşık 65.000 km boyunca gezegeni dikiş gibi sarıyor.
+  P05  15.92- 18.84  kare  478- 565  w27-32  Ayrıca Everest'i içine alabilecek derin çukurlar,
+  P06  19.14- 21.24  kare  574- 637  w33-37  dev volkanlar ve kanyonlar görürdün.
+  P07  21.59- 25.10  kare  648- 753  w38-44  Okyanus tabanının büyük kısmı hâlâ ayrıntılı haritalanmadı.
+  P08  26.26- 27.58  kare  788- 827  w45-48  Sen ilk nereye bakardın?
+  P09  30.81- 31.56  kare  924- 947  w49-50  Yorumlara yaz,
+  P10  31.56- 32.38  kare  947- 971  w51-52  takip et.
+toplam kare (30 fps): 1011

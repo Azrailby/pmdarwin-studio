@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Bir gecede okyanuslar kurusa,",
+  "s": 0.04,
+  "e": 1.78,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "dibinde ne görürdün?",
+  "s": 2.22,
+  "e": 3.22,
+  "w0": 4,
+  "w1": 6
+ },
+ {
+  "text": "Dünyanın en uzun dağ sırası suyun altında.",
+  "s": 5.39,
+  "e": 7.84,
+  "w0": 7,
+  "w1": 13
+ },
+ {
+  "text": "Okyanus ortası sırtları,",
+  "s": 9.97,
+  "e": 11.34,
+  "w0": 14,
+  "w1": 16
+ },
+ {
+  "text": "yaklaşık 65.000 km boyunca gezegeni dikiş gibi sarıyor.",
+  "s": 11.69,
+  "e": 15.48,
+  "w0": 17,
+  "w1": 26
+ },
+ {
+  "text": "Ayrıca Everest'i içine alabilecek derin çukurlar,",
+  "s": 15.92,
+  "e": 18.84,
+  "w0": 27,
+  "w1": 32
+ },
+ {
+  "text": "dev volkanlar ve kanyonlar görürdün.",
+  "s": 19.14,
+  "e": 21.24,
+  "w0": 33,
+  "w1": 37
+ },
+ {
+  "text": "Okyanus tabanının büyük kısmı hâlâ ayrıntılı haritalanmadı.",
+  "s": 21.59,
+  "e": 25.1,
+  "w0": 38,
+  "w1": 44
+ },
+ {
+  "text": "Sen ilk nereye bakardın?",
+  "s": 26.26,
+  "e": 27.58,
+  "w0": 45,
+  "w1": 48
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 30.81,
+  "e": 31.56,
+  "w0": 49,
+  "w1": 50
+ },
+ {
+  "text": "takip et.",
+  "s": 31.56,
+  "e": 32.38,
+  "w0": 51,
+  "w1": 52
+ }
+]
