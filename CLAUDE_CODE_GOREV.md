@@ -323,6 +323,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0120b-gozkirpma: hazır (14.12 12:55)
 - 0120c-tifomeryem: hazır (14.12 12:57)
 - 0121a-akrep: hazır (14.12 13:01)
+- 0121b-sise: hazır (14.12 13:03)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

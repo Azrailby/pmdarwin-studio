@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Filmlerde kafaya kırılan şişeler,",
+  "s": 0.07,
+  "e": 2.16,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "adam sallanır ama birkaç saniye sonra kalkar.",
+  "s": 2.39,
+  "e": 5.08,
+  "w0": 4,
+  "w1": 10
+ },
+ {
+  "text": "Gerçekte öyle olmaz.",
+  "s": 5.42,
+  "e": 6.54,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "Filmlerde kullanılan şişeler şekerden ya da özel reçineden yapılır;",
+  "s": 7.01,
+  "e": 11.0,
+  "w0": 14,
+  "w1": 22
+ },
+ {
+  "text": "kolayca dağılır ve kesmez.",
+  "s": 11.41,
+  "e": 12.74,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Gerçek bir cam şişe ise kafatasını çatlatabilir,",
+  "s": 13.23,
+  "e": 16.18,
+  "w0": 27,
+  "w1": 33
+ },
+ {
+  "text": "derin kesikler açabilir.",
+  "s": 16.53,
+  "e": 17.72,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "Yani o sahne tamamen sahne.",
+  "s": 20.05,
+  "e": 21.8,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Sen buna inanmış mıydın?",
+  "s": 22.2,
+  "e": 23.34,
+  "w0": 42,
+  "w1": 45
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 23.66,
+  "e": 24.54,
+  "w0": 46,
+  "w1": 47
+ },
+ {
+  "text": "takip et.",
+  "s": 24.72,
+  "e": 25.24,
+  "w0": 48,
+  "w1": 49
+ }
+]

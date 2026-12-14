@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 25.56 sn · 50 kelime · 11 parça · Whisper eşleşen 50/50
+  P00   0.07-  2.16  kare    2-  65  w0-3  Filmlerde kafaya kırılan şişeler,
+  P01   2.39-  5.08  kare   72- 152  w4-10  adam sallanır ama birkaç saniye sonra kalkar.
+  P02   5.42-  6.54  kare  163- 196  w11-13  Gerçekte öyle olmaz.
+  P03   7.01- 11.00  kare  210- 330  w14-22  Filmlerde kullanılan şişeler şekerden ya da özel reçineden yapılır;
+  P04  11.41- 12.74  kare  342- 382  w23-26  kolayca dağılır ve kesmez.
+  P05  13.23- 16.18  kare  397- 485  w27-33  Gerçek bir cam şişe ise kafatasını çatlatabilir,
+  P06  16.53- 17.72  kare  496- 532  w34-36  derin kesikler açabilir.
+  P07  20.05- 21.80  kare  602- 654  w37-41  Yani o sahne tamamen sahne.
+  P08  22.20- 23.34  kare  666- 700  w42-45  Sen buna inanmış mıydın?
+  P09  23.66- 24.54  kare  710- 736  w46-47  Yorumlara yaz,
+  P10  24.72- 25.24  kare  742- 757  w48-49  takip et.
+toplam kare (30 fps): 797
