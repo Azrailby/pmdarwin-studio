@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Okyanusta yüzerken yanına bir orka gelse sana saldırır mı?",
+  "s": 0.04,
+  "e": 3.26,
+  "w0": 0,
+  "w1": 8
+ },
+ {
+  "text": "Orkalar köpekbalıklarını bile avlayan güçlü avcılar.",
+  "s": 3.98,
+  "e": 7.0,
+  "w0": 9,
+  "w1": 14
+ },
+ {
+  "text": "Ama vahşi doğada bir orkanın insan öldürdüğü kayıtlı bir vaka yok.",
+  "s": 8.11,
+  "e": 11.76,
+  "w0": 15,
+  "w1": 25
+ },
+ {
+  "text": "Bilinen ölümlerin tamamı,",
+  "s": 12.16,
+  "e": 13.8,
+  "w0": 26,
+  "w1": 28
+ },
+ {
+  "text": "tutsak tutulan orkalarla oldu.",
+  "s": 14.11,
+  "e": 15.8,
+  "w0": 29,
+  "w1": 32
+ },
+ {
+  "text": "Yine de vahşi bir hayvan;",
+  "s": 16.19,
+  "e": 17.56,
+  "w0": 33,
+  "w1": 37
+ },
+ {
+  "text": "mesafeni koru.",
+  "s": 17.84,
+  "e": 18.78,
+  "w0": 38,
+  "w1": 39
+ },
+ {
+  "text": "Sen olsan yanında yüzer miydin?",
+  "s": 19.07,
+  "e": 20.7,
+  "w0": 40,
+  "w1": 44
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 21.07,
+  "e": 21.76,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "takip et.",
+  "s": 21.95,
+  "e": 22.48,
+  "w0": 47,
+  "w1": 48
+ }
+]

@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.85 sn · 49 kelime · 10 parça · Whisper eşleşen 49/49
+  P00   0.04-  3.26  kare    1-  98  w0-8  Okyanusta yüzerken yanına bir orka gelse sana saldırır mı?
+  P01   3.98-  7.00  kare  119- 210  w9-14  Orkalar köpekbalıklarını bile avlayan güçlü avcılar.
+  P02   8.11- 11.76  kare  243- 353  w15-25  Ama vahşi doğada bir orkanın insan öldürdüğü kayıtlı bir vaka yok.
+  P03  12.16- 13.80  kare  365- 414  w26-28  Bilinen ölümlerin tamamı,
+  P04  14.11- 15.80  kare  423- 474  w29-32  tutsak tutulan orkalarla oldu.
+  P05  16.19- 17.56  kare  486- 527  w33-37  Yine de vahşi bir hayvan;
+  P06  17.84- 18.78  kare  535- 563  w38-39  mesafeni koru.
+  P07  19.07- 20.70  kare  572- 621  w40-44  Sen olsan yanında yüzer miydin?
+  P08  21.07- 21.76  kare  632- 653  w45-46  Yorumlara yaz,
+  P09  21.95- 22.48  kare  658- 674  w47-48  takip et.
+toplam kare (30 fps): 716
