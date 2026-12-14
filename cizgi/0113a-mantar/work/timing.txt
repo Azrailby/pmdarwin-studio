@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.59 sn · 56 kelime · 13 parça · Whisper eşleşen 56/56
+  P00   0.04-  2.08  kare    1-  62  w0-5  Zehirli mantar yersen ne zaman anlarsın?
+  P01   2.40-  4.94  kare   72- 148  w6-11  En tehlikelisi köygöçüren mantarı ve sinsi.
+  P02   7.48- 10.78  kare  224- 323  w12-20  Belirtiler yedikten 6–12 saat sonra başlar:
+  P03  11.24- 11.62  kare  337- 349  w21-21  kusma,
+  P04  11.83- 12.20  kare  355- 366  w22-22  ishal.
+  P05  12.64- 14.22  kare  379- 427  w23-26  Sonra kendini iyi hissedersin.
+  P06  14.52- 16.18  kare  436- 485  w27-31  Ama bu sahte bir iyileşmedir;
+  P07  16.51- 18.62  kare  495- 559  w32-36  zehir bu sırada karaciğerine saldırır.
+  P08  18.96- 20.58  kare  569- 617  w37-40  Doğadan topladığın mantarı yeme.
+  P09  21.00- 23.86  kare  630- 716  w41-47  Şüphe varsa beklemeden 114'ü ara.
+  P10  24.23- 25.32  kare  727- 760  w48-51  Sen olsan ne yapardın?
+  P11  25.67- 26.52  kare  770- 796  w52-53  Yorumlara yaz,
+  P12  26.71- 27.26  kare  801- 818  w54-55  takip et.
+toplam kare (30 fps): 858

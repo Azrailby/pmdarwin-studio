@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Zehirli mantar yersen ne zaman anlarsın?",
+  "s": 0.04,
+  "e": 2.08,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "En tehlikelisi köygöçüren mantarı ve sinsi.",
+  "s": 2.4,
+  "e": 4.94,
+  "w0": 6,
+  "w1": 11
+ },
+ {
+  "text": "Belirtiler yedikten 6–12 saat sonra başlar:",
+  "s": 7.48,
+  "e": 10.78,
+  "w0": 12,
+  "w1": 20
+ },
+ {
+  "text": "kusma,",
+  "s": 11.24,
+  "e": 11.62,
+  "w0": 21,
+  "w1": 21
+ },
+ {
+  "text": "ishal.",
+  "s": 11.83,
+  "e": 12.2,
+  "w0": 22,
+  "w1": 22
+ },
+ {
+  "text": "Sonra kendini iyi hissedersin.",
+  "s": 12.64,
+  "e": 14.22,
+  "w0": 23,
+  "w1": 26
+ },
+ {
+  "text": "Ama bu sahte bir iyileşmedir;",
+  "s": 14.52,
+  "e": 16.18,
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "text": "zehir bu sırada karaciğerine saldırır.",
+  "s": 16.51,
+  "e": 18.62,
+  "w0": 32,
+  "w1": 36
+ },
+ {
+  "text": "Doğadan topladığın mantarı yeme.",
+  "s": 18.96,
+  "e": 20.58,
+  "w0": 37,
+  "w1": 40
+ },
+ {
+  "text": "Şüphe varsa beklemeden 114'ü ara.",
+  "s": 21.0,
+  "e": 23.86,
+  "w0": 41,
+  "w1": 47
+ },
+ {
+  "text": "Sen olsan ne yapardın?",
+  "s": 24.23,
+  "e": 25.32,
+  "w0": 48,
+  "w1": 51
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 25.67,
+  "e": 26.52,
+  "w0": 52,
+  "w1": 53
+ },
+ {
+  "text": "takip et.",
+  "s": 26.71,
+  "e": 27.26,
+  "w0": 54,
+  "w1": 55
+ }
+]

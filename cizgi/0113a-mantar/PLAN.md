@@ -21,3 +21,14 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Köygöçüren (Amanita phalloides) belirtileri 6–12 saat sonra, ardından sahte iyileşme ve karaciğer hasarı. Kaynak: Sağlık Bakanlığı UZEM (114)
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — ormanda sepetli toplayıcı, elinde soluk yeşil şapkalı mantar, etrafta mantarlar; "ZEHİRLİ MANTAR YESEN NE ZAMAN ANLARSIN?"
+- sneaky — mantar yakın plan, kurukafa işareti, "KÖYGÖÇÜREN"; sessiz arada masum görünen mantar sırası "SİNSİ"
+- symptoms — dev saat hızla döner "6–12 SAAT SONRA", sonra hasta görünen toplayıcı: "KUSMA · İSHAL"
+- fine — toplayıcı gülümser "KENDİNİ İYİ HİSSEDERSİN"
+- liver — "SAHTE İYİLEŞME" damgası, karaciğer simgesi kırmızılaşır "ZEHİR KARACİĞERE SALDIRIR"
+- dont — elindeki mantara kırmızı çarpı "DOĞADAN TOPLADIĞIN MANTARI YEME"
+- call — telefonla arar, "ŞÜPHE VARSA HEMEN 114"
+- you — düşünen toplayıcı "SEN OLSAN NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

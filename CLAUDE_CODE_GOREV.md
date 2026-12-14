@@ -293,6 +293,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0112a-denizanasi: hazır (14.12 03:19)
 - 0112b-tiras: hazır (14.12 03:22)
 - 0112c-buzdagi: hazır (14.12 03:24)
+- 0113a-mantar: hazır (14.12 03:27)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki
