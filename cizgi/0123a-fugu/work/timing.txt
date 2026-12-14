@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.11 sn · 54 kelime · 10 parça · Whisper eşleşen 53/54
+  P00   0.09-  2.14  kare    3-  64  w0-4  Japonya'da yenen fugu balığının içinde,
+  P01   2.75-  5.00  kare   82- 150  w5-11  siyanürden kat kat güçlü bir zehir var.
+  P02   5.36-  7.98  kare  161- 239  w12-17  Doğru temizlenmezse tek bir porsiyon öldürebilir.
+  P03   8.33- 11.70  kare  250- 351  w18-25  Bu yüzden Japonya'da fugu'yu sadece yıllarca eğitim almış,
+  P04  12.07- 13.86  kare  362- 416  w26-28  lisanslı aşçılar hazırlayabiliyor.
+  P05  14.31- 16.28  kare  429- 488  w29-34  Bu zehrin bilinen bir panzehiri yok.
+  P06  16.64- 20.06  kare  499- 602  w35-45  Yine de her yıl binlerce insan onu yemek için sıraya giriyor.
+  P07  20.50- 21.50  kare  615- 645  w46-49  Sen fugu yer miydin?
+  P08  21.84- 22.62  kare  655- 679  w50-51  Yorumlara yaz,
+  P09  22.83- 23.34  kare  685- 700  w52-53  takip et.
+toplam kare (30 fps): 874
