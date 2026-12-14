@@ -18,3 +18,11 @@ KANCA (Ocak kuralı): Kare 0'da soru ve tehlike/merak AYNI ANDA görünür. İlk
 Doğrulanmış bilgi (değiştirme): Buzdağının ~%90'ı su altındadır. Kaynak: NOAA, Ulusal Kar ve Buz Veri Merkezi
 
 Zorunlu kurallar: güncel `scripts/cta_katmani.js` (Beğen + Takip et rozetleri; BEGEN_KELIME = son sorunun son kelimesi) · DÖNGÜ SONU · okunus.json varsa altyazıda rakam görünür · Görsel güvenlik kuralı (silah, kan, yara, iğne, ceset, logo, marka, gerçek kişi fotoğrafı yok; gerçek kişiler temsilî karakter). Teslim 95 MB'ı geçmesin.
+
+## Çekim planı (story.js)
+- hook — su yüzeyinde ikiye bölünmüş kadraj: üstte küçük buz tepesi, altta dev gövde; "BUZDAĞININ NE KADARINI GÖRÜRSÜN?" + "%90 SU ALTINDA"
+- light — terazi: BUZ kefesi SU kefesinden biraz hafif; "BUZ SUDAN BİRAZ HAFİF · AMA ÇOK AZ"
+- tip — su üstü kamera: küçük tekne ve yalnız minik tepe; "SADECE TEPESİ GÖRÜNÜR"
+- titanic — bölünmüş kadraj: büyük yolcu gemisi ilerler, su altında yana uzanan buza sürtünür (patlama işareti); "GÖRMEDİĞİ KISIM"
+- you — güvertede kaptan düşünür "SEN OLSAN KAPTAN OLARAK NE YAPARDIN?"
+- cta — "YORUMLARA YAZ!"; son 0,7 sn kanca kadrajına döner

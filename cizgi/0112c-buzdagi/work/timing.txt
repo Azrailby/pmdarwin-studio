@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 21.64 sn · 48 kelime · 10 parça · Whisper eşleşen 47/48
+  P00   0.04-  3.36  kare    1- 101  w0-6  Bir buzdağının yaklaşık %90'ı suyun altındadır.
+  P01   3.69-  4.50  kare  111- 135  w7-8  Çünkü buz,
+  P02   4.75-  6.08  kare  142- 182  w9-12  sudan biraz daha hafiftir;
+  P03   6.22-  6.92  kare  187- 208  w13-15  ancak çok az.
+  P04   7.29- 10.56  kare  219- 317  w16-24  Bu yüzden suyun üstünde sadece küçük bir tepesi görünür.
+  P05  10.92- 13.10  kare  328- 393  w25-30  Titanik'i batıran da gördüğü kısım değil,
+  P06  13.50- 16.50  kare  405- 495  w31-37  suyun altında yana doğru uzanan devasa buzdu.
+  P07  16.90- 19.40  kare  507- 582  w38-43  Sen olsan kaptan olarak ne yapardın?
+  P08  19.76- 20.54  kare  593- 616  w44-45  Yorumlara yaz,
+  P09  20.84- 21.32  kare  625- 640  w46-47  takip et.
+toplam kare (30 fps): 680
