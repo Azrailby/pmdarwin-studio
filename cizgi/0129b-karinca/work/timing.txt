@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.82 sn · 43 kelime · 9 parça · Whisper eşleşen 42/43
+  P00   0.05-  2.12  kare    2-  64  w0-4  Sel gelince ateş karıncaları boğulmaz;
+  P01   2.60-  4.34  kare   78- 130  w5-10  birbirine tutunup canlı bir sal olur.
+  P02   5.78-  8.12  kare  173- 244  w11-14  Binlerce karınca bacaklarıyla kenetlenir.
+  P03  10.99- 14.64  kare  330- 439  w15-24  Vücutlarının arasında hava kabarcıkları kalır ve sal suyun üstünde yüzer.
+  P04  15.04- 17.98  kare  451- 539  w25-30  Kraliçe ve yumurtalar ortada güvende taşınır.
+  P05  18.31- 19.72  kare  549- 592  w31-34  Bu sal haftalarca yüzebilir.
+  P06  20.11- 21.22  kare  603- 637  w35-38  Sen bunu biliyor muydun?
+  P07  21.57- 22.26  kare  647- 668  w39-40  Yorumlara yaz,
+  P08  22.61- 23.06  kare  678- 692  w41-42  takip et.
+toplam kare (30 fps): 745
