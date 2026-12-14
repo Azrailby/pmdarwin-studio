@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.56 sn · 49 kelime · 13 parça · Whisper eşleşen 49/49
+  P00   0.11-  0.98  kare    3-  29  w0-1  Test başlıyor.
+  P01   1.36-  2.68  kare   41-  80  w2-3  Güç dengesizleşiyor.
+  P02   3.69-  6.56  kare  111- 197  w4-9  Bir operatör acil durdurma düğmesine basıyor.
+  P03   6.97-  8.68  kare  209- 260  w10-13  Kontrol çubukları reaktöre iniyor.
+  P04   9.07- 11.82  kare  272- 355  w14-19  Ama çubukların ucundaki tasarım hatası yüzünden,
+  P05  12.35- 15.22  kare  370- 457  w20-26  ilk saniyelerde güç düşmek yerine birden yükseliyor.
+  P06  15.66- 17.54  kare  470- 526  w27-30  Birkaç saniye içinde güç,
+  P07  17.77- 19.20  kare  533- 576  w31-33  normalin katlarına fırlıyor.
+  P08  19.58- 20.24  kare  587- 607  w34-35  Bir patlama.
+  P09  20.63- 21.86  kare  619- 656  w36-37  Ardından ikincisi.
+  P10  22.22- 24.80  kare  667- 744  w38-44  Bin tondan ağır reaktör kapağı havaya kalkıyor.
+  P11  25.16- 26.06  kare  755- 782  w45-46  Reaktörün içi,
+  P12  26.26- 27.24  kare  788- 817  w47-48  gökyüzüne açılıyor.
+toplam kare (30 fps): 857

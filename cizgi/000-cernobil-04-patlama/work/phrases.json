@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Test başlıyor.",
+  "s": 0.11,
+  "e": 0.98,
+  "w0": 0,
+  "w1": 1
+ },
+ {
+  "text": "Güç dengesizleşiyor.",
+  "s": 1.36,
+  "e": 2.68,
+  "w0": 2,
+  "w1": 3
+ },
+ {
+  "text": "Bir operatör acil durdurma düğmesine basıyor.",
+  "s": 3.69,
+  "e": 6.56,
+  "w0": 4,
+  "w1": 9
+ },
+ {
+  "text": "Kontrol çubukları reaktöre iniyor.",
+  "s": 6.97,
+  "e": 8.68,
+  "w0": 10,
+  "w1": 13
+ },
+ {
+  "text": "Ama çubukların ucundaki tasarım hatası yüzünden,",
+  "s": 9.07,
+  "e": 11.82,
+  "w0": 14,
+  "w1": 19
+ },
+ {
+  "text": "ilk saniyelerde güç düşmek yerine birden yükseliyor.",
+  "s": 12.35,
+  "e": 15.22,
+  "w0": 20,
+  "w1": 26
+ },
+ {
+  "text": "Birkaç saniye içinde güç,",
+  "s": 15.66,
+  "e": 17.54,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "normalin katlarına fırlıyor.",
+  "s": 17.77,
+  "e": 19.2,
+  "w0": 31,
+  "w1": 33
+ },
+ {
+  "text": "Bir patlama.",
+  "s": 19.58,
+  "e": 20.24,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "Ardından ikincisi.",
+  "s": 20.63,
+  "e": 21.86,
+  "w0": 36,
+  "w1": 37
+ },
+ {
+  "text": "Bin tondan ağır reaktör kapağı havaya kalkıyor.",
+  "s": 22.22,
+  "e": 24.8,
+  "w0": 38,
+  "w1": 44
+ },
+ {
+  "text": "Reaktörün içi,",
+  "s": 25.16,
+  "e": 26.06,
+  "w0": 45,
+  "w1": 46
+ },
+ {
+  "text": "gökyüzüne açılıyor.",
+  "s": 26.26,
+  "e": 27.24,
+  "w0": 47,
+  "w1": 48
+ }
+]

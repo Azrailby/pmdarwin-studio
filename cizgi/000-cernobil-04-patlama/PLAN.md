@@ -11,3 +11,9 @@ TON: Saygılı belgesel. Kan, yanık, yaralı, ceset, gerçek fotoğraf, gerçek
 Bu bölüm için yön: Kontrol odası: el (siluet) kırmızı acil durdurma düğmesine basar. Şema: çubuklar iner, grafit uçlar girince güç grafiği yukarı fırlar. Müzik kesilir, derin uğultu. Dış çekim: 4. reaktör binasında ışık patlaması, ikinci patlama, çatı açılır, dev kapak havaya kalkıp yan düşer; gökyüzüne parlak bir ışık sütunu (iyonize hava parıltısı). Kan, yaralı YOK.
 Bilgiler doğrulandı, DEĞİŞTİRME (script.txt aynen okunur).
 Teslim: teslim/000-cernobil-04-patlama.mp4 (yatay). 95 MB'ı geçerse CRF'yi yükselterek küçült. Görsel güvenlik kuralları geçerli.
+
+## Çekim planı (story.js)
+- Kontrol odası "TEST BAŞLIYOR" → ibre deli gibi titrer, lambalar kırmızı → siluet el kırmızı acil durdurma düğmesine (AZ-5) basar →
+- şema: çubuklar reaktöre iner, önce kırmızı işaretli grafit uçlar girer, reaktör parlar → güç grafiği önce düşmek yerine yukarı fırlar, tavanı deler →
+- dış çekim: 4. blokta ışık patlaması, ikinci patlama, dev kapak havaya kalkıp yan düşer → gökyüzüne parlak ışık sütunu. Müzik patlamada kesilir. CTA yok.
+- ---------- şema yardımcıları (2D, 1080 tabanlı) ----------
