@@ -1,0 +1,93 @@
+[
+ {
+  "text": "Kaplumbağa kabuğundan çıkabilir mi?",
+  "s": 0.05,
+  "e": 1.68,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Hayır,",
+  "s": 2.03,
+  "e": 2.34,
+  "w0": 4,
+  "w1": 4
+ },
+ {
+  "text": "çizgi filmlerdeki gibi değil.",
+  "s": 2.95,
+  "e": 4.42,
+  "w0": 5,
+  "w1": 8
+ },
+ {
+  "text": "Kabuk bir ev değil,",
+  "s": 4.78,
+  "e": 5.66,
+  "w0": 9,
+  "w1": 12
+ },
+ {
+  "text": "kaplumbağanın iskeletinin parçası.",
+  "s": 5.95,
+  "e": 7.66,
+  "w0": 13,
+  "w1": 15
+ },
+ {
+  "text": "Omurgası ve kaburgaları kabuğa kaynamış durumda.",
+  "s": 8.03,
+  "e": 10.88,
+  "w0": 16,
+  "w1": 21
+ },
+ {
+  "text": "Kabuğun içinde sinirler ve kan damarları var;",
+  "s": 11.25,
+  "e": 13.74,
+  "w0": 22,
+  "w1": 28
+ },
+ {
+  "text": "dokunduğunda bile hisseder.",
+  "s": 14.12,
+  "e": 15.58,
+  "w0": 29,
+  "w1": 31
+ },
+ {
+  "text": "Yani kabuk,",
+  "s": 15.98,
+  "e": 16.74,
+  "w0": 32,
+  "w1": 33
+ },
+ {
+  "text": "kaplumbağanın kendisi.",
+  "s": 17.27,
+  "e": 18.5,
+  "w0": 34,
+  "w1": 35
+ },
+ {
+  "text": "Sen bunu biliyor muydun?",
+  "s": 18.89,
+  "e": 20.02,
+  "w0": 36,
+  "w1": 39
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 20.34,
+  "e": 21.12,
+  "w0": 40,
+  "w1": 41
+ },
+ {
+  "text": "takip et.",
+  "s": 21.42,
+  "e": 21.96,
+  "w0": 42,
+  "w1": 43
+ }
+]

@@ -1,0 +1,15 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 22.26 sn · 44 kelime · 13 parça · Whisper eşleşen 44/44
+  P00   0.05-  1.68  kare    2-  50  w0-3  Kaplumbağa kabuğundan çıkabilir mi?
+  P01   2.03-  2.34  kare   61-  70  w4-4  Hayır,
+  P02   2.95-  4.42  kare   88- 133  w5-8  çizgi filmlerdeki gibi değil.
+  P03   4.78-  5.66  kare  143- 170  w9-12  Kabuk bir ev değil,
+  P04   5.95-  7.66  kare  178- 230  w13-15  kaplumbağanın iskeletinin parçası.
+  P05   8.03- 10.88  kare  241- 326  w16-21  Omurgası ve kaburgaları kabuğa kaynamış durumda.
+  P06  11.25- 13.74  kare  338- 412  w22-28  Kabuğun içinde sinirler ve kan damarları var;
+  P07  14.12- 15.58  kare  424- 467  w29-31  dokunduğunda bile hisseder.
+  P08  15.98- 16.74  kare  479- 502  w32-33  Yani kabuk,
+  P09  17.27- 18.50  kare  518- 555  w34-35  kaplumbağanın kendisi.
+  P10  18.89- 20.02  kare  567- 601  w36-39  Sen bunu biliyor muydun?
+  P11  20.34- 21.12  kare  610- 634  w40-41  Yorumlara yaz,
+  P12  21.42- 21.96  kare  643- 659  w42-43  takip et.
+toplam kare (30 fps): 698
