@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 27.62 sn · 58 kelime · 11 parça · Whisper eşleşen 56/58
+  P00   0.04-  3.12  kare    1-  94  w0-8  Dünya'nın içinden geçen bir tünele taş atsan ne olurdu?
+  P01   3.51-  5.18  kare  105- 155  w9-12  Taş merkeze kadar hızlanırdı.
+  P02   7.92-  9.38  kare  238- 281  w13-15  Merkezi geçince yavaşlar,
+  P03   9.84- 11.68  kare  295- 350  w16-22  tam öbür uçta durur ve geri düşerdi.
+  P04  12.04- 13.60  kare  361- 408  w23-25  Hava sürtünmesi olmasaydı,
+  P05  13.87- 16.50  kare  416- 495  w26-33  taş iki uç arasında sonsuza kadar gidip gelirdi.
+  P06  16.97- 19.90  kare  509- 597  w34-39  Sürtünmeyle ise sonunda merkezde asılı kalırdı.
+  P07  20.23- 23.14  kare  607- 694  w40-47  Bu hayali yolculuk yaklaşık 42 dakika sürer.
+  P08  23.54- 25.32  kare  706- 760  w48-53  Sen o tünele bakmak ister miydin?
+  P09  25.64- 26.42  kare  769- 793  w54-55  Yorumlara yaz,
+  P10  26.70- 27.28  kare  801- 818  w56-57  takip et.
+toplam kare (30 fps): 859
