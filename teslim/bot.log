@@ -1181,3 +1181,13 @@ and run me again.  I am stopping in case y
 2026-12-15 04:21:56  0131a-niagara: bitti (169 sn) |   QA sayfas�: out/qa_sheet.jpg
 2026-12-15 04:23:05  0131b-kertenkele: başladı
 2026-12-15 04:25:40  0131b-kertenkele: bitti (155 sn) |   QA sayfas�: out/qa_sheet.jpg
+2026-12-15 04:26:45  0131c-kendiliginden: başladı
+2026-12-15 04:27:39  0131c-kendiliginden: HATA C:\Users\baris\AppData\Local\Programs\Python\Python312\pythonw.exe tools/render.py . frames --resume başarısız:
+  120/896 kare � 0.11 sn/kare � kalan ~1.5 dk
+  150/896 kare � 0.11 sn/kare � kalan ~1.4 dk
+  180/896 kare � 0.11 sn/kare � kalan ~1.3 dk
+  210/896 kare � 0.11 sn/kare � kalan ~1.2 dk
+  240/896 kare � 0.11 sn/kare � kalan ~1.2 dk
+  270/896 kare � 0.11 sn/kare � kalan ~1.1 dk
+2026-12-15 04:32:46  0131c-kendiliginden: başladı
+2026-12-15 04:34:52  0131c-kendiliginden: bitti (126 sn) |   QA sayfas�: out/qa_sheet.jpg
