@@ -1,0 +1,13 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 28.88 sn · 53 kelime · 11 parça · Whisper eşleşen 53/53
+  P00   0.04-  2.26  kare    1-  68  w0-5  Kertenkelenin kopan kuyruğu geri çıkar mı?
+  P01   2.61-  2.78  kare   78-  83  w6-6  Evet,
+  P02   2.99-  3.72  kare   90- 112  w7-9  ama aynısı değil.
+  P03   8.73- 11.70  kare  262- 351  w10-14  Kertenkele tehlikede kuyruğunu bilerek koparır.
+  P04  12.07- 15.34  kare  362- 460  w15-23  Kopan kuyruk bir süre kıpırdar ve avcının dikkatini dağıtır.
+  P05  15.73- 17.66  kare  472- 530  w24-28  Yeni kuyruk haftalar içinde uzar.
+  P06  18.03- 21.24  kare  541- 637  w29-38  Ama içinde kemik yerine kıkırdak olur ve genelde daha kısa,
+  P07  21.54- 22.34  kare  646- 670  w39-41  farklı renkte çıkar.
+  P08  24.23- 26.02  kare  727- 781  w42-48  Sen hiç kopan bir kuyruk gördün mü?
+  P09  26.37- 27.14  kare  791- 814  w49-50  Yorumlara yaz,
+  P10  27.30- 27.80  kare  819- 834  w51-52  takip et.
+toplam kare (30 fps): 897
