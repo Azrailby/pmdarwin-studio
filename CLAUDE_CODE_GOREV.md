@@ -355,6 +355,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0130c-dunyamerkez: hazır (15.12 03:54)
 - 0131a-niagara: hazır (15.12 04:00)
 - 0131b-kertenkele: hazır (15.12 04:06)
+- 0131c-kendiliginden: hazır (15.12 04:10)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

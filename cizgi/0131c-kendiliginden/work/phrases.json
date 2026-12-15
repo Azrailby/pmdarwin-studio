@@ -1,0 +1,72 @@
+[
+ {
+  "text": "İnsan kendiliğinden yanabilir mi?",
+  "s": 0.04,
+  "e": 1.64,
+  "w0": 0,
+  "w1": 3
+ },
+ {
+  "text": "Tarihte evde yanmış bulunan ama çevresi neredeyse hiç yanmamış insanların hikâyeleri var.",
+  "s": 4.64,
+  "e": 9.6,
+  "w0": 4,
+  "w1": 15
+ },
+ {
+  "text": "Bilim insanları bunu fitil etkisiyle açıklıyor.",
+  "s": 10.58,
+  "e": 12.86,
+  "w0": 16,
+  "w1": 21
+ },
+ {
+  "text": "Bir sigara ya da şömine kıvılcımıyla tutuşan giysi,",
+  "s": 15.45,
+  "e": 18.96,
+  "w0": 22,
+  "w1": 29
+ },
+ {
+  "text": "vücut yağını bir mum gibi yavaş yavaş yakıyor.",
+  "s": 19.45,
+  "e": 21.84,
+  "w0": 30,
+  "w1": 37
+ },
+ {
+  "text": "Yani kendiliğinden değil,",
+  "s": 22.19,
+  "e": 23.54,
+  "w0": 38,
+  "w1": 40
+ },
+ {
+  "text": "ama çok sinsi bir yangın.",
+  "s": 24.0,
+  "e": 25.34,
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "text": "Sen bu hikâyeleri duymuş muydun?",
+  "s": 25.72,
+  "e": 27.54,
+  "w0": 46,
+  "w1": 50
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 27.87,
+  "e": 28.52,
+  "w0": 51,
+  "w1": 52
+ },
+ {
+  "text": "takip et.",
+  "s": 28.62,
+  "e": 29.14,
+  "w0": 53,
+  "w1": 54
+ }
+]

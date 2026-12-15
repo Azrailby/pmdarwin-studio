@@ -1,0 +1,12 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.15 sn · 55 kelime · 10 parça · Whisper eşleşen 55/55
+  P00   0.04-  1.64  kare    1-  49  w0-3  İnsan kendiliğinden yanabilir mi?
+  P01   4.64-  9.60  kare  139- 288  w4-15  Tarihte evde yanmış bulunan ama çevresi neredeyse hiç yanmamış insanların hikâyeleri var.
+  P02  10.58- 12.86  kare  317- 386  w16-21  Bilim insanları bunu fitil etkisiyle açıklıyor.
+  P03  15.45- 18.96  kare  464- 569  w22-29  Bir sigara ya da şömine kıvılcımıyla tutuşan giysi,
+  P04  19.45- 21.84  kare  584- 655  w30-37  vücut yağını bir mum gibi yavaş yavaş yakıyor.
+  P05  22.19- 23.54  kare  666- 706  w38-40  Yani kendiliğinden değil,
+  P06  24.00- 25.34  kare  720- 760  w41-45  ama çok sinsi bir yangın.
+  P07  25.72- 27.54  kare  772- 826  w46-50  Sen bu hikâyeleri duymuş muydun?
+  P08  27.87- 28.52  kare  836- 856  w51-52  Yorumlara yaz,
+  P09  28.62- 29.14  kare  859- 874  w53-54  takip et.
+toplam kare (30 fps): 935
