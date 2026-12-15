@@ -134,7 +134,7 @@ const NIGHT = (X) => ({ ...X.LIGHTS.dramatic, sun: "#aab8ff", sunI: 0.9, az: 30,
 const SPACE = (X) => ({ ...X.LIGHTS.day, sun: "#fff2d0", sunI: 1.8, az: 0, el: 60, sky: "#8090c0", ground: "#101020", hemiI: 0.5, amb: 0.25, top: "#02030c", bot: "#0a1028", fog: "#02030c", fogNear: 400, fogFar: 600, card: "#ffffff", sat: 1.15, warm: 0.0, con: 1.08, vig: 0.4 });
 
 const HOOK_CAM = { pos: [1.1, 4.4, 0.7], look: [0, 5.5, -3], fov: 52 };
-const hookOv = (a = 1) => all(hookQ("1859 GÜNEŞ FIRTINASI", "TELGRAFLARI YAKTI", a, "#ffffff", ACC), line("BUGÜN OLSA?", 570, "#ff7a6a", 92, a));
+const hookOv = (a = 1) => all(hookQ("TELGRAF TELLERİ", "KIVILCIM SAÇSA?", a, "#ffffff", ACC));
 function sparks(f, FX, k = 1) {
   [[-0.6], [0], [0.6]].forEach(([dz], i) => {
     for (const x of [0, 12, -12]) {
@@ -158,7 +158,7 @@ export function frame(f, E) {
 
   switch (sh.name) {
     case "hook": {
-      const B = sw(8) - 3; // "telgraf tellerinden" → yakın plan kıvılcım
+      const B = sw(4) - 3; // "kendiliğinden" → yakın plan kıvılcım
       if (f < B) {
         sparks(f, FX, 1.7);
         cam = E.camAt(f, [{ f: 0, ...HOOK_CAM }, { f: B, pos: [1.0, 4.45, 0.4], look: [0, 5.55, -3], fov: 52 }], { creep: 0 });
@@ -169,27 +169,27 @@ export function frame(f, E) {
         flash = pm(f * 0.07) < 0.1 ? 0.15 : 0;
         cam = E.camAt(f, [{ f: B, pos: [1.6, 5.2, -0.6], look: [0, 5.8, -3], fov: 50 }, { f: sh.f1, pos: [1.4, 5.3, -1.0], look: [0, 5.85, -3], fov: 50 }]);
         focusPt = [0, 5.8, -3];
-        overlay = all(line("TELGRAF TELLERİNDEN", 330, "#ffffff", 100), line("KIVILCIMLAR!", 450, "#ffd04a", 130, X.span(f, sw(10) - 3, sw(10) + 6)), card("1859 · CARRINGTON OLAYI", "Güneş fırtınası Dünya'yı vurdu"));
+        overlay = all(line("TELGRAF TELLERİ", 330, "#ffffff", 110), line("KIVILCIM SAÇSA?", 450, "#ffd04a", 120, X.span(f, sw(5) - 3, sw(5) + 6)));
       }
       break;
     }
     case "flare": {
       light = SPACE(X);
-      const B = sw(5) - 3; // "ve elektrik yüklü parçacıklar" → akış
+      const B = sw(10) - 3; // "ve elektrik yüklü parçacıklar" → akış
       R.sun.rotation.y = f * 0.004;
-      const fl = X.back(X.span(f, sw(3) - 4, sw(3) + 10));
+      const fl = X.back(X.span(f, sw(8) - 4, sw(8) + 10));
       if (fl > 0.01) { R.flare.visible = true; R.flare.position.set(0.8, SY + 3.2, -3.5); R.flare.rotation.set(0, 0, Math.PI + 0.2); R.flare.scale.setScalar(0.3 + 0.9 * fl); }
       if (f < B) {
         cam = E.camAt(f, [{ f: sh.f0, pos: [0.5, SY + 2.5, 9], look: [0, SY + 5.5, -6], fov: 50 }, { f: B, pos: [0.5, SY + 2.6, 7.5], look: [0, SY + 5.5, -6], fov: 50 }]);
-        flash = 0.5 * (1 - X.span(f, sw(3), sw(3) + 8)) * (f >= sw(3) ? 1 : 0);
-        overlay = all(line("GÜNEŞTE", 330, "#ffffff", 120), line("DEV BİR PATLAMA", 450, "#ffb43a", 120, X.span(f, sw(3) - 3, sw(3) + 6)));
+        flash = 0.5 * (1 - X.span(f, sw(8), sw(8) + 8)) * (f >= sw(8) ? 1 : 0);
+        overlay = all(line("GÜNEŞTE", 330, "#ffffff", 120), line("DEV BİR PATLAMA", 450, "#ffb43a", 120, X.span(f, sw(8) - 3, sw(8) + 6)), card("1859 · CARRINGTON OLAYI", "Güneş fırtınası Dünya'yı vurdu", X.span(f, sh.f0, sh.f0 + 8)));
       } else {
         stream(f, B, [0, SY + 3.2, -4], [0, SY - 3.4, 0.2], 40, 0.035);
-        const hit = f >= sw(9);
+        const hit = f >= sw(14);
         if (hit) { R.ring.visible = true; R.ring.position.set(0, SY - 3.38, 0); R.ring.scale.setScalar(1 + 0.15 * Math.sin(f / 3)); FX.push({ kind: "sparkle", t: f / 30, pos: [0.3, SY - 3.2, 1.4], size: 1.6 }); }
         R.earth.rotation.y = f * 0.01;
         cam = E.camAt(f, [{ f: B, pos: [0.4, SY, 15], look: [0, SY, -1], fov: 50 }, { f: sh.f1, pos: [0.4, SY - 0.5, 13.5], look: [0, SY - 0.5, -1], fov: 50 }]);
-        overlay = all(line("ELEKTRİK YÜKLÜ", 330, "#ffffff", 110), line("PARÇACIKLAR → DÜNYA", 450, "#ffd04a", 100, X.span(f, sw(7) - 3, sw(7) + 6)));
+        overlay = all(line("ELEKTRİK YÜKLÜ", 330, "#ffffff", 110), line("PARÇACIKLAR → DÜNYA", 450, "#ffd04a", 100, X.span(f, sw(12) - 3, sw(12) + 6)));
       }
       focusPt = [0, SY, 0];
       break;

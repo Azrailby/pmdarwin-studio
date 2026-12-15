@@ -58,7 +58,7 @@ function hookScene(lf, A) {
   A.push({ id: "tom", pos: [BXL + 0.1, 0, -1.15], st: { face: "wow", arms: "hang", look: 0.8, blink: 0, bob: 0, tilt: 0, headTilt: 0 } });
   snow(lf, BXL + 0.5, -0.5, 5); tree(lf);
 }
-const hookOv = (a = 1) => all(evening(a), hookQ("1914 NOEL'İNDE CEPHEDE", "DÜŞMANLA FUTBOL?", a, "#ffffff", ACC), card("ARALIK 1914 · BATI CEPHESİ", "Siperler, karlı bir gece", a));
+const hookOv = (a = 1) => all(evening(a), hookQ("SAVAŞIN ORTASINDA", "DÜŞMANLA FUTBOL?", a, "#ffffff", ACC));
 
 export function frame(f, E) {
   if (!SHOTS) buildShots(E);
@@ -87,7 +87,7 @@ export function frame(f, E) {
       A.push({ id: "karl", pos: [GXL + 1.3, 0, -1.3], st: st(1284, { face: "happy", arms: "hang", talk: 1 }), flip: true });
       cam = E.camAt(f, [{ f: sh.f0, pos: [GXL + 0.4, 1.6, 2.6], look: [GXL + 0.6, 1.5, -1.1], fov: 48 }, { f: sh.f1, pos: [GXL + 0.4, 1.6, 2.2], look: [GXL + 0.6, 1.5, -1.1], fov: 48 }]);
       focusPt = [GXL + 0.6, 1.5, -1.1];
-      overlay = all(evening(), notes(f, 640, 760), line("KARŞI TARAFTAN", 330, "#ffffff", 120), line("BİR ŞARKI YÜKSELİYOR", 450, ACC, 105, X.span(f, sw(3) - 3, sw(3) + 6)));
+      overlay = all(evening(), notes(f, 640, 760), line("KARŞI TARAFTAN", 330, "#ffffff", 120), line("BİR ŞARKI YÜKSELİYOR", 450, ACC, 105, X.span(f, sw(4) - 3, sw(4) + 6)));
       break;
     }
     case "xmas": {
@@ -96,7 +96,7 @@ export function frame(f, E) {
       A.push({ id: "hans", pos: [GXL + 0.3, 0, -1.15], st: st(1283, { face: "happy", arms: "hang", talk: 1 }), flip: true });
       cam = E.camAt(f, [{ f: sh.f0, pos: [0, 2.8, 12], look: [0, 1.1, -1], fov: 50 }, { f: sh.f1, pos: [0, 2.6, 11], look: [0, 1.1, -1], fov: 50 }]);
       focusPt = [0, 1.2, -1];
-      overlay = all(evening(), line("BİRİNCİ DÜNYA SAVAŞI", 330, "#ffffff", 105), line("İLK NOEL", 450, ACC, 140, X.span(f, sw(3) - 3, sw(3) + 6)), notes(f, 760, 900, 0.7));
+      overlay = all(evening(), line("BİRİNCİ DÜNYA SAVAŞI", 330, "#ffffff", 105), line("İLK NOEL", 450, ACC, 140, X.span(f, sw(9) - 3, sw(9) + 6)), notes(f, 760, 900, 0.7), card("ARALIK 1914 · BATI CEPHESİ", "Siperler, karlı bir gece", X.span(f, sh.f0, sh.f0 + 8)));
       break;
     }
     case "truce": {

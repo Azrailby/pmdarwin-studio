@@ -4,7 +4,7 @@
  "music": {
   "style": "epic",
   "start": 0.0,
-  "stop": 28.97,
+  "stop": 26.21,
   "sting": true,
   "level_db": -16.0
  },
@@ -20,77 +20,77 @@
    "gain_db": -5.0
   },
   {
+   "t": 4.84,
+   "kind": "thud",
+   "gain_db": -6.0
+  },
+  {
+   "t": 5.71,
+   "kind": "whoosh",
+   "gain_db": -9.0
+  },
+  {
    "t": 5.77,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 6.34,
-   "kind": "thud",
-   "gain_db": -6.0
-  },
-  {
-   "t": 7.43,
-   "kind": "whoosh",
-   "gain_db": -9.0
-  },
-  {
-   "t": 7.47,
+   "t": 6.11,
    "kind": "boing",
    "gain_db": -8.0
   },
   {
-   "t": 8.17,
+   "t": 8.61,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 9.12,
+   "t": 9.48,
    "kind": "whoosh",
    "gain_db": -7.0
   },
   {
-   "t": 11.78,
+   "t": 11.98,
    "kind": "crash",
    "gain_db": -5.0
   },
   {
-   "t": 14.3,
+   "t": 13.16,
    "kind": "whoosh",
    "gain_db": -9.0
   },
   {
-   "t": 15.22,
+   "t": 14.22,
    "kind": "riser",
    "gain_db": -9.0
   },
   {
-   "t": 18.3,
+   "t": 17.42,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 20.98,
+   "t": 18.74,
    "kind": "thud",
    "gain_db": -7.0
   },
   {
-   "t": 21.87,
+   "t": 19.63,
    "kind": "whoosh",
    "gain_db": -9.0
   },
   {
-   "t": 23.67,
+   "t": 21.56,
    "kind": "swish",
    "gain_db": -7.0
   },
   {
-   "t": 25.9,
+   "t": 23.34,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 27.76,
+   "t": 25.08,
    "kind": "ding",
    "gain_db": -8.0
   }

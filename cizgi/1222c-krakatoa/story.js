@@ -117,7 +117,7 @@ function rings(f, sp = 1, y = 2, maxR = 120) { R.rings.forEach((m, k) => { const
 // kanca: denizden Krakatoa — kül sütunu, ses halkaları denize yayılıyor
 const HOOK_CAM = { pos: [5, 4, 8], look: [0, 26, VZ], fov: 56 };
 function hookScene(E, lf) { column(0.75 + 0.002 * lf, lf); rings(lf, 1, 1.5); R.glow.scale.setScalar(1.2 + 0.1 * Math.sin(lf / 3)); }
-const hookOv = (a = 1) => all(hookQ("4.800 KM ÖTEDEN", "DUYULAN PATLAMA", a, "#ffffff", ACC), card("1883 · KRAKATOA", "Endonezya, Sunda Boğazı", a));
+const hookOv = (a = 1) => all(hookQ("4.800 KM ÖTEDEN", "DUYULAN PATLAMA?", a, "#ffffff", ACC));
 
 export function frame(f, E) {
   if (!SHOTS) buildShots(E);
@@ -129,19 +129,19 @@ export function frame(f, E) {
 
   switch (sh.name) {
     case "hook": {
-      const B = WF(E, 10) - 3; // "dört bin sekiz yüz kilometre" → harita
+      const B = WF(E, 5) - 3; // "dört bin sekiz yüz kilometre" → harita
       if (f < B) {
         hookScene(E, f);
         cam = E.camAt(f, [{ f: 0, ...HOOK_CAM }, { f: B, pos: [5, 4.4, 0], look: [0, 27, VZ], fov: 56 }], { creep: 0 });
         focusPt = [0, 20, VZ];
         light = "golden";
-        overlay = all(hookOv(), line("1883", 600, "#ffffff", 150, X.span(f, WF(E, 3) - 4, WF(E, 3) + 4)));
+        overlay = hookOv();
       } else {
-        const p = X.smooth(X.span(f, B + 6, WF(E, 15)));
+        const p = X.smooth(X.span(f, B + 6, WF(E, 9)));
         setMap(p, X.span(f, B, sh.f1) * 1.5);
         cam = E.camAt(f, [{ f: B, pos: [MX + 0.2, 3.4, 9.2], look: [MX + 0.1, 3.4, 0], fov: 46 }, { f: sh.f1, pos: [MX, 3.4, 9.8], look: [MX, 3.4, 0], fov: 46 }]);
         focusPt = [MX, 3.4, 0];
-        overlay = all(line("4.800 KM ÖTEDEN", 330, "#ffffff", 110), line("DUYULDU", 450, ACC, 140, X.span(f, WF(E, 16) - 3, WF(E, 16) + 6)));
+        overlay = all(line("4.800 KM ÖTEDEN", 330, "#ffffff", 110), line("DUYULAN BİR SES?", 450, ACC, 120, X.span(f, WF(E, 6) - 3, WF(E, 6) + 6)));
       }
       break;
     }
@@ -153,7 +153,7 @@ export function frame(f, E) {
       focusPt = [0, 26, VZ];
       FX.push({ kind: "burst", pos: [0, 26, VZ + 12], size: 14 * X.back(X.span(f, sh.f0 + 2, sh.f0 + 10)) * (1 - X.span(f, sh.f0 + 16, sh.f0 + 26)), opt: { col: "#ffb040" } });
       light = "dramatic";
-      overlay = all(tint("#ff6a20", 0.1), stampTxt("KRAKATOA PATLADI!", 400, "#c0302a", 105, X.span(f, sw(1) - 2, sw(1) + 6), -0.06), card("ENDONEZYA · AĞUSTOS 1883", "Yanardağ adası havaya uçtu", X.span(f, sw(2), sw(2) + 8)));
+      overlay = all(tint("#ff6a20", 0.1), stampTxt("KRAKATOA PATLADI!", 400, "#c0302a", 105, X.span(f, sw(6) - 2, sw(6) + 6), -0.06), card("ENDONEZYA · AĞUSTOS 1883", "Yanardağ adası havaya uçtu", X.span(f, sw(0), sw(0) + 8)));
       break;
     }
     case "island": {

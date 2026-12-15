@@ -1,79 +1,79 @@
 [
  {
-  "text": "Milattan sonra yetmiş dokuz,",
-  "s": 0.05,
-  "e": 1.98,
+  "text": "Bir yanardağ patlasa ve kaçmak için saatlerin olsa,",
+  "s": 0.04,
+  "e": 3.12,
   "w0": 0,
-  "w1": 3
+  "w1": 7
  },
  {
-  "text": "Pompeii.",
-  "s": 2.34,
-  "e": 2.86,
-  "w0": 4,
-  "w1": 4
+  "text": "kalır mıydın?",
+  "s": 3.47,
+  "e": 4.0,
+  "w0": 8,
+  "w1": 9
  },
  {
-  "text": "Öğle vakti dağdan dev bir bulut yükseliyor.",
-  "s": 3.17,
-  "e": 5.6,
-  "w0": 5,
-  "w1": 11
+  "text": "Milattan sonra yetmiş dokuzda Pompeii'de öğle vakti dağdan dev bir bulut yükseliyor.",
+  "s": 4.38,
+  "e": 9.16,
+  "w0": 10,
+  "w1": 21
  },
  {
   "text": "Vezüv patladı.",
-  "s": 5.95,
-  "e": 6.72,
-  "w0": 12,
-  "w1": 13
+  "s": 9.94,
+  "e": 10.74,
+  "w0": 22,
+  "w1": 23
  },
  {
   "text": "Saatlerce şehrin üstüne taş ve kül yağdı.",
-  "s": 7.12,
-  "e": 9.72,
-  "w0": 14,
-  "w1": 20
+  "s": 12.44,
+  "e": 14.86,
+  "w0": 24,
+  "w1": 30
  },
  {
   "text": "Damlar çöktü ama insanların çoğu kaçmaya vakit buldu.",
-  "s": 10.08,
-  "e": 13.28,
-  "w0": 21,
-  "w1": 28
+  "s": 15.21,
+  "e": 18.48,
+  "w0": 31,
+  "w1": 38
  },
  {
   "text": "Kalanlar evlerine sığındı.",
-  "s": 13.64,
-  "e": 15.22,
-  "w0": 29,
-  "w1": 31
+  "s": 19.54,
+  "e": 20.96,
+  "w0": 39,
+  "w1": 41
  },
  {
   "text": "Asıl ölüm ertesi sabah geldi.",
-  "s": 15.52,
-  "e": 17.2,
-  "w0": 32,
-  "w1": 36
- },
- {
-  "text": "Yüzlerce derecelik gaz ve kül bulutu dakikalar içinde şehri yuttu.",
-  "s": 17.61,
-  "e": 20.92,
-  "w0": 37,
+  "s": 21.29,
+  "e": 23.18,
+  "w0": 42,
   "w1": 46
  },
  {
-  "text": "Kaçmak için saatler vardı.",
-  "s": 21.27,
-  "e": 22.92,
+  "text": "Yüzlerce derecelik gaz ve kül bulutu dakikalar içinde şehri yuttu.",
+  "s": 23.5,
+  "e": 27.4,
   "w0": 47,
-  "w1": 50
+  "w1": 56
+ },
+ {
+  "text": "Kaçmak için saatler vardı.",
+  "s": 27.76,
+  "e": 29.28,
+  "w0": 57,
+  "w1": 60
  },
  {
   "text": "Kalmak hataydı.",
-  "s": 23.35,
-  "e": 24.24,
-  "w0": 51,
-  "w1": 52
+  "s": 29.57,
+  "e": 30.52,
+  "w0": 61,
+  "w1": 62
  }
 ]

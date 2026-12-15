@@ -1,13 +1,13 @@
-yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 33.01 sn · 59 kelime · 11 parça · Whisper eşleşen 57/59
-  P00   0.05-  1.62  kare    2-  49  w0-5  Aralık bin dokuz yüz on dört,
-  P01   1.92-  2.48  kare   58-  74  w6-6  siperler.
-  P02   4.75-  6.74  kare  142- 202  w7-11  Karşı taraftan bir şarkı yükseliyor.
-  P03   7.10-  9.33  kare  213- 280  w12-16  Birinci Dünya Savaşı'nın ilk Noel'i.
-  P04   9.57- 13.36  kare  287- 401  w17-25  Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti.
-  P05  15.16- 17.02  kare  455- 511  w26-29  Siperlerden çıkıp el sıkıştılar,
-  P06  17.36- 18.72  kare  521- 562  w30-33  sigara ve yiyecek değiştiler.
-  P07  19.12- 20.60  kare  574- 618  w34-36  Ölülerini birlikte gömdüler.
-  P08  20.97- 22.86  kare  629- 686  w37-41  Bazı yerlerde top bile oynandı.
-  P09  23.19- 26.22  kare  696- 787  w42-48  Ertesi gün komutanlar savaşa devam etmelerini emretti.
-  P10  26.59- 29.44  kare  798- 883  w49-58  Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı.
-toplam kare (30 fps): 1021
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 36.34 sn · 65 kelime · 11 parça · Whisper eşleşen 63/65
+  P00   0.09-  2.70  kare    3-  81  w0-5  Savaşın ortasında düşmanınla top oynar mıydın?
+  P01   4.58-  7.20  kare  137- 216  w6-11  Siperlerde karşı taraftan bir şarkı yükseliyor.
+  P02   7.57-  9.16  kare  227- 275  w12-17  Aralık bin dokuz yüz on dört,
+  P03   9.44- 11.44  kare  283- 343  w18-22  Birinci Dünya Savaşı'nın ilk Noel'i.
+  P04  11.69- 15.58  kare  351- 467  w23-31  Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti.
+  P05  17.39- 19.54  kare  522- 586  w32-35  Siperlerden çıkıp el sıkıştılar,
+  P06  19.91- 21.42  kare  597- 643  w36-39  sigara ve yiyecek değiştiler.
+  P07  21.74- 23.20  kare  652- 696  w40-42  Ölülerini birlikte gömdüler.
+  P08  24.57- 26.42  kare  737- 793  w43-47  Bazı yerlerde top bile oynandı.
+  P09  26.78- 29.86  kare  803- 896  w48-54  Ertesi gün komutanlar savaşa devam etmelerini emretti.
+  P10  31.47- 34.60  kare  944-1038  w55-64  Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı.
+toplam kare (30 fps): 1121

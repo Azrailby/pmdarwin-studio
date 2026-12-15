@@ -1,51 +1,51 @@
 [
  {
-  "text": "Bin sekiz yüz elli dokuzda bir güneş fırtınası telgraf tellerinden kıvılcımlar çıkardı.",
+  "text": "Telgraf telleri bir gün kendiliğinden kıvılcım saçsa ne düşünürdün?",
   "s": 0.04,
-  "e": 4.68,
+  "e": 4.2,
   "w0": 0,
-  "w1": 11
+  "w1": 8
  },
  {
-  "text": "Güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı.",
-  "s": 5.05,
-  "e": 9.94,
-  "w0": 12,
-  "w1": 22
+  "text": "Bin sekiz yüz elli dokuzda güneşte dev bir patlama oldu ve elektrik yüklü parçacıklar Dünya'ya çarptı.",
+  "s": 5.94,
+  "e": 11.68,
+  "w0": 9,
+  "w1": 24
  },
  {
   "text": "Kutup ışıkları Karayipler'den bile görüldü.",
-  "s": 10.31,
-  "e": 12.52,
-  "w0": 23,
-  "w1": 27
+  "s": 12.0,
+  "e": 14.18,
+  "w0": 25,
+  "w1": 29
  },
  {
   "text": "Bazı telgraf operatörleri çarpıldı.",
-  "s": 12.86,
-  "e": 15.14,
-  "w0": 28,
-  "w1": 31
+  "s": 14.48,
+  "e": 16.5,
+  "w0": 30,
+  "w1": 33
  },
  {
   "text": "Bazı hatlar pil bağlanmadan çalıştı.",
-  "s": 15.52,
-  "e": 17.64,
-  "w0": 32,
-  "w1": 36
+  "s": 18.92,
+  "e": 20.94,
+  "w0": 34,
+  "w1": 38
  },
  {
   "text": "Bugün aynı fırtına olsa elektrik şebekeleri ve uydular zarar görebilirdi.",
-  "s": 18.02,
-  "e": 22.3,
-  "w0": 37,
-  "w1": 46
+  "s": 21.28,
+  "e": 26.92,
+  "w0": 39,
+  "w1": 48
  },
  {
   "text": "Bilim insanları güneşi bu yüzden sürekli izliyor.",
-  "s": 22.65,
-  "e": 25.26,
-  "w0": 47,
-  "w1": 53
+  "s": 27.24,
+  "e": 29.62,
+  "w0": 49,
+  "w1": 55
  }
 ]

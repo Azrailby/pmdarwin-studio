@@ -73,7 +73,7 @@ function wave(x, s = 1) { put(R.wave, x, 0, 0, 0, s); }
 const runner = (A, f, st, id, seed, x, z, face = "scared") => A.push({ id, pos: [x, 0, z], st: st(seed, { face, legs: "run", phase: f / 11 + seed, arms: "up" }) });
 
 const HOOK_CAM = { pos: [-16, 1.6, 2.2], look: [0, 4.2, -0.5], fov: 54 };
-const hookOv = (a = 1) => hookQ("1919 BOSTON", "8 METRELİK MELAS DALGASI", a, "#ffffff", ACC);
+const hookOv = (a = 1) => hookQ("SOKAĞINA 8 METRELİK", "BİR DALGA GELSE?", a, "#ffffff", ACC);
 function hookScene(f, A, st, t) {
   wave(16 - t * 0.12);
   runner(A, f, st, "adam", 2831, -6 - t * 0.07, 0.8); runner(A, f, st, "kadin", 2832, -4.6 - t * 0.07, -1.2); runner(A, f, st, "cocuk", 2833, -8 - t * 0.07, -0.2);
@@ -89,25 +89,25 @@ export function frame(f, E) {
 
   switch (sh.name) {
     case "hook": {
-      const B1 = sw(7) - 3, B2 = sw(11) + 14, B3 = B2 + 60; // "sekiz metrelik", sessizlik: iki ek açı
+      const B1 = sw(4) - 3, B2 = sw(10) + 14, B3 = B2 + 60; // "sekiz metrelik", sessizlik: iki ek açı
       if (f < B1) {
         hookScene(f, A, st, f);
         cam = E.camAt(f, [{ f: 0, ...HOOK_CAM }, { f: B1, pos: [-15, 1.6, 2.0], look: [0, 4.2, -0.5], fov: 54 }], { creep: 0 });
         focusPt = [-5, 1.5, 0];
-        overlay = all(hookOv(), card("BOSTON · 1919", "Sokaklara bir dalga geldi", X.span(f, sw(5), sw(5) + 6)));
+        overlay = hookOv();
       } else if (f < B2) {
         wave(16 - f * 0.12);
         A.push({ id: "adam", pos: [16 - f * 0.12 - 12, 0, 1.8], st: st(2831, { face: "shock", arms: "up" }) });
         cam = E.camAt(f, [{ f: B1, pos: [16 - B1 * 0.12 - 17, 1.8, 3.6], look: [16 - B1 * 0.12 - 2, 4.2, 0], fov: 54 }, { f: B2, pos: [16 - B2 * 0.12 - 16, 1.8, 3.4], look: [16 - B2 * 0.12 - 2, 4.2, 0], fov: 54 }]);
         focusPt = [16 - f * 0.12, 3, 0];
         const ruler = (g, w) => { const k = w / 1080, x = 860 * k, y0 = 1190 * k, y1 = 560 * k, p = X.smooth(X.span(f, B1, B1 + 18)); const yy = y0 + (y1 - y0) * p; g.save(); g.strokeStyle = ACC; g.lineWidth = 10 * k; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yy); g.stroke(); for (const y of [y0, yy]) { g.beginPath(); g.moveTo(x - 30 * k, y); g.lineTo(x + 30 * k, y); g.stroke(); } g.font = FONT(900, 70 * k); g.textAlign = "right"; g.lineWidth = 14 * k; g.strokeStyle = INKC; g.fillStyle = ACC; if (p > 0.6) { g.strokeText("8 m", x - 40 * k, (y0 + y1) / 2); g.fillText("8 m", x - 40 * k, (y0 + y1) / 2); } g.restore(); };
-        overlay = all(line("SEKİZ METRELİK", 330, "#ffffff", 120), line("BİR DALGA!", 450, ACC, 130, X.span(f, sw(10) - 3, sw(10) + 6)), ruler);
+        overlay = all(line("SEKİZ METRELİK", 330, "#ffffff", 120), line("BİR DALGA!", 450, ACC, 130, X.span(f, sw(4) - 3, sw(4) + 6)), ruler);
       } else if (f < B3) {
         wave(16 - f * 0.12);
         runner(A, f, st, "kadin", 2832, 16 - f * 0.12 - 6, 1.5);
         cam = E.camAt(f, [{ f: B2, pos: [16 - B2 * 0.12 - 16, 24, 2], look: [16 - B2 * 0.12 - 2, 2, 0], fov: 52 }, { f: B3, pos: [16 - B3 * 0.12 - 15, 23, 2], look: [16 - B3 * 0.12 - 2, 2, 0], fov: 52 }]);
         focusPt = [16 - f * 0.12, 2, 0];
-        overlay = all(line("1919 · BOSTON", 330, "#ffffff", 120), card("KAHVERENGİ BİR SEL", "Sokak sokak ilerliyor"));
+        overlay = all(line("SU DEĞİLSE NE?", 330, "#ffffff", 110), card("KAHVERENGİ BİR SEL", "Sokak sokak ilerliyor"));
       } else {
         wave(16 - f * 0.12);
         cam = E.camAt(f, [{ f: B3, pos: [16 - B3 * 0.12 - 12, 0.6, 3.6], look: [16 - B3 * 0.12, 5.5, 0], fov: 56 }, { f: sh.f1, pos: [16 - sh.f1 * 0.12 - 11, 0.6, 3.4], look: [16 - sh.f1 * 0.12, 5.5, 0], fov: 56 }]);
@@ -126,17 +126,17 @@ export function frame(f, E) {
       break;
     }
     case "tank": {
-      const P = sw(4) - 3; // "patladı"
+      const P = sw(10) - 3; // "patladı"
       const b = X.easeOut(X.span(f, P, sh.f1));
       tank(b);
       if (f >= P) { put(R.blob, TX, 3, 0, 0, [8 + b * 14, 6 * (1 - 0.5 * b) + 0.5, 8 + b * 14]); FX.push({ kind: "burst", t: 0, pos: [TX - 10, 9, 8], size: 10 * X.easeOut(X.span(f, P, P + 8)) * (1 - X.span(f, P + 10, P + 20)), opt: { col: "#fff3a8" } }); }
       flash = f >= P ? 0.5 * (1 - X.span(f, P, P + 8)) : 0;
-      const C = sw(4) + 25; // sessizlik: ikinci açı (yukarıdan)
+      const C = sw(10) + 25; // sessizlik: ikinci açı (yukarıdan)
       if (f < C) cam = E.camAt(f, [{ f: sh.f0, pos: [TX + 26, 5, 30], look: [TX, 9, 0], fov: 52 }, { f: C, pos: [TX + 24, 5, 28], look: [TX, 9, 0], fov: 52 }]);
       else cam = E.camAt(f, [{ f: C, pos: [TX + 20, 45, 34], look: [TX - 6, 0, 0], fov: 52 }, { f: sh.f1, pos: [TX + 20, 43, 32], look: [TX - 8, 0, 0], fov: 52 }]);
       cam.pos = cam.pos.map((v, i) => v + E.shake(f, P, 0.5, 14)[i]);
       focusPt = [TX, 6, 0];
-      overlay = all(line("LİMANDAKİ DEV TANK", 330, "#ffffff", 110), stampTxt("PATLADI!", 470, "#c0302a", 140, X.span(f, P, P + 8), -0.08));
+      overlay = all(line("LİMANDAKİ DEV TANK", 330, "#ffffff", 110), stampTxt("PATLADI!", 470, "#c0302a", 140, X.span(f, P, P + 8), -0.08), card("BOSTON · 1919", "Limandaki dev melas tankı", X.span(f, sh.f0, sh.f0 + 8)));
       break;
     }
     case "flow": {

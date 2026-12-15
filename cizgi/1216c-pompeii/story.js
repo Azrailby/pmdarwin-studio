@@ -101,7 +101,7 @@ export function frame(f, E) {
       hookScene(E, f, A);
       cam = E.camAt(f, [{ f: 0, ...HOOK_CAM }, { f: sh.f1, pos: [0.4, 1.6, 7.8], look: [0, 9.8, -40], fov: 54 }], { creep: 0 });
       focusPt = [0, 9.5, -40];
-      overlay = all(hookQ("POMPEİİ'DE OLSAYDIN", "KAÇ SAATİN VARDI?"), card("MS 79 · POMPEİİ", "Vezüv yanardağının eteğinde"));
+      overlay = all(hookQ("KAÇMAK İÇİN SAATİN VAR", "KALIR MIYDIN?"));
       break;
     }
     case "noon": {
@@ -110,7 +110,7 @@ export function frame(f, E) {
       A.push({ id: "marcus", pos: [-1.0, 0, 0.8], st: st(791, { face: "shock", arms: "hang", look: 0.3 }) });
       cam = E.camAt(f, [{ f: sh.f0, pos: [0, 1.4, 6.5], look: [0, 8, -30], fov: 50 }, { f: sh.f1, pos: [0, 1.5, 5.2], look: [0, 10, -30], fov: 50 }]);
       focusPt = [0, 3, 0];
-      overlay = all(line("ÖĞLE VAKTİ", 330, "#ffffff", 120), line("DEV BİR BULUT", 450, ACC, 110, X.span(f, sw(3) - 3, sw(3) + 6)), clock(12, X.span(f, sh.f0, sh.f0 + 8), 850, 790));
+      overlay = all(line("ÖĞLE VAKTİ", 330, "#ffffff", 120), line("DEV BİR BULUT", 450, ACC, 110, X.span(f, sw(8) - 3, sw(8) + 6)), clock(12, X.span(f, sh.f0, sh.f0 + 8), 850, 790), card("MS 79 · POMPEİİ", "Vezüv yanardağının eteğinde", X.span(f, sh.f0, sh.f0 + 8)));
       break;
     }
     case "erupt": {
@@ -206,7 +206,7 @@ export function frame(f, E) {
         cam = E.camAt(f, [{ f: LOOP, pos: [0.4, 1.5, 8.5], look: [0, 9.5, -40], fov: 54 }, { f: END - 1, ...HOOK_CAM }], { creep: 0 });
         focusPt = [0, 9.5, -40];
         light = ["dramatic", "day", back];
-        overlay = all(tint("#2a2220", 0.35 * (1 - back)), hookQ("POMPEİİ'DE OLSAYDIN", "KAÇ SAATİN VARDI?", back), card("MS 79 · POMPEİİ", "Vezüv yanardağının eteğinde", back));
+        overlay = all(tint("#2a2220", 0.35 * (1 - back)), hookQ("KAÇMAK İÇİN SAATİN VAR", "KALIR MIYDIN?", back));
       }
       break;
     }

@@ -1,79 +1,79 @@
 [
  {
-  "text": "Aralık bin dokuz yüz on dört,",
-  "s": 0.05,
-  "e": 1.62,
+  "text": "Savaşın ortasında düşmanınla top oynar mıydın?",
+  "s": 0.09,
+  "e": 2.7,
   "w0": 0,
   "w1": 5
  },
  {
-  "text": "siperler.",
-  "s": 1.92,
-  "e": 2.48,
+  "text": "Siperlerde karşı taraftan bir şarkı yükseliyor.",
+  "s": 4.58,
+  "e": 7.2,
   "w0": 6,
-  "w1": 6
- },
- {
-  "text": "Karşı taraftan bir şarkı yükseliyor.",
-  "s": 4.75,
-  "e": 6.74,
-  "w0": 7,
   "w1": 11
  },
  {
-  "text": "Birinci Dünya Savaşı'nın ilk Noel'i.",
-  "s": 7.1,
-  "e": 9.327,
+  "text": "Aralık bin dokuz yüz on dört,",
+  "s": 7.57,
+  "e": 9.16,
   "w0": 12,
-  "w1": 16
+  "w1": 17
+ },
+ {
+  "text": "Birinci Dünya Savaşı'nın ilk Noel'i.",
+  "s": 9.44,
+  "e": 11.441,
+  "w0": 18,
+  "w1": 22
  },
  {
   "text": "Bazı cephelerde Alman ve İngiliz askerler kendiliğinden ateşi kesti.",
-  "s": 9.57,
-  "e": 13.36,
-  "w0": 17,
-  "w1": 25
+  "s": 11.69,
+  "e": 15.58,
+  "w0": 23,
+  "w1": 31
  },
  {
   "text": "Siperlerden çıkıp el sıkıştılar,",
-  "s": 15.16,
-  "e": 17.02,
-  "w0": 26,
-  "w1": 29
+  "s": 17.39,
+  "e": 19.54,
+  "w0": 32,
+  "w1": 35
  },
  {
   "text": "sigara ve yiyecek değiştiler.",
-  "s": 17.36,
-  "e": 18.72,
-  "w0": 30,
-  "w1": 33
+  "s": 19.91,
+  "e": 21.42,
+  "w0": 36,
+  "w1": 39
  },
  {
   "text": "Ölülerini birlikte gömdüler.",
-  "s": 19.12,
-  "e": 20.6,
-  "w0": 34,
-  "w1": 36
+  "s": 21.74,
+  "e": 23.2,
+  "w0": 40,
+  "w1": 42
  },
  {
   "text": "Bazı yerlerde top bile oynandı.",
-  "s": 20.97,
-  "e": 22.86,
-  "w0": 37,
-  "w1": 41
+  "s": 24.57,
+  "e": 26.42,
+  "w0": 43,
+  "w1": 47
  },
  {
   "text": "Ertesi gün komutanlar savaşa devam etmelerini emretti.",
-  "s": 23.19,
-  "e": 26.22,
-  "w0": 42,
-  "w1": 48
+  "s": 26.78,
+  "e": 29.86,
+  "w0": 48,
+  "w1": 54
  },
  {
   "text": "Bu ateşkes bir daha hiç bu kadar geniş çapta yaşanmadı.",
-  "s": 26.59,
-  "e": 29.44,
-  "w0": 49,
-  "w1": 58
+  "s": 31.47,
+  "e": 34.6,
+  "w0": 55,
+  "w1": 64
  }
 ]

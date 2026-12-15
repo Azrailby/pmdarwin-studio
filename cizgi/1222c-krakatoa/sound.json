@@ -4,7 +4,7 @@
  "music": {
   "style": "tense",
   "start": 0.0,
-  "stop": 23.63,
+  "stop": 25.67,
   "sting": true,
   "level_db": -16.0
  },
@@ -25,52 +25,52 @@
    "gain_db": -9.0
   },
   {
-   "t": 6.68,
+   "t": 6.76,
    "kind": "crash",
    "gain_db": -6.0
   },
   {
-   "t": 8.6,
+   "t": 10.52,
    "kind": "whoosh",
    "gain_db": -9.0
   },
   {
-   "t": 10.44,
+   "t": 12.27,
    "kind": "thud",
    "gain_db": -6.0
   },
   {
-   "t": 11.7,
+   "t": 13.66,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 13.32,
+   "t": 15.5,
    "kind": "riser",
    "gain_db": -8.0
   },
   {
-   "t": 14.8,
+   "t": 16.99,
    "kind": "whoosh",
    "gain_db": -9.0
   },
   {
-   "t": 15.85,
+   "t": 18.06,
    "kind": "whoosh",
    "gain_db": -7.0
   },
   {
-   "t": 19.27,
+   "t": 21.55,
    "kind": "swish",
    "gain_db": -9.0
   },
   {
-   "t": 20.78,
+   "t": 22.92,
    "kind": "tick",
    "gain_db": -8.0
   },
   {
-   "t": 22.68,
+   "t": 24.68,
    "kind": "ding",
    "gain_db": -8.0
   }

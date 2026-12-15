@@ -1,9 +1,9 @@
-yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 23.58 sn · 53 kelime · 7 parça · Whisper eşleşen 51/53
-  P00   0.04-  5.54  kare    1- 166  w0-16  Bin sekiz yüz seksen üçte öyle bir patlama oldu ki dört bin sekiz yüz kilometre öteden duyuldu.
-  P01   5.84-  8.24  kare  175- 247  w17-20  Endonezya'daki Krakatoa yanardağı patladı.
-  P02   8.62- 11.42  kare  259- 343  w21-28  Uzak bir adadaki insanlar bunu top sesi sandı.
-  P03  11.74- 11.90  kare  352- 357  w29-29  Bu,
-  P04  12.08- 14.40  kare  362- 432  w30-35  tarihte kaydedilen en yüksek ses sayılıyor.
-  P05  14.82- 18.90  kare  445- 567  w36-43  Patlamanın basınç dalgası Dünya'nın etrafında birkaç kez dolaştı.
-  P06  19.29- 23.22  kare  579- 697  w44-52  Dünyanın dört bir yanındaki barometreler günlerce bu dalgayı kaydetti.
-toplam kare (30 fps): 738
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 26.80 sn · 53 kelime · 7 parça · Whisper eşleşen 51/53
+  P00   0.04-  3.94  kare    1- 118  w0-11  Dört bin sekiz yüz kilometre öteden duyulan bir patlama hayal edebiliyor musun?
+  P01   4.38-  8.34  kare  131- 250  w12-20  Bin sekiz yüz seksen üçte Endonezya'daki Krakatoa yanardağı patladı.
+  P02  10.54- 13.42  kare  316- 403  w21-28  Uzak bir adadaki insanlar bunu top sesi sandı.
+  P03  13.73- 13.92  kare  412- 418  w29-29  Bu,
+  P04  14.29- 16.66  kare  429- 500  w30-35  tarihte kaydedilen en yüksek ses sayılıyor.
+  P05  17.01- 21.22  kare  510- 637  w36-43  Patlamanın basınç dalgası Dünya'nın etrafında birkaç kez dolaştı.
+  P06  21.57- 25.26  kare  647- 758  w44-52  Dünyanın dört bir yanındaki barometreler günlerce bu dalgayı kaydetti.
+toplam kare (30 fps): 835

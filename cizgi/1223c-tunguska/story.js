@@ -73,7 +73,7 @@ function hookScene(E, lf, f) {
   fell(Math.max(0, (lf - 24) * 0.7));
 }
 let X0 = null;
-const hookOv = (a = 1) => all(hookQ("80 MİLYON AĞAÇ DEVRİLDİ", "AMA KRATER YOK?", a, "#ffffff", ACC), card("1908 · SİBİRYA", "Tunguska ormanı", a));
+const hookOv = (a = 1) => all(hookQ("80 MİLYON AĞAÇ DEVRİLDİ", "AMA KRATER YOK?", a, "#ffffff", ACC));
 
 export function frame(f, E) {
   if (!SHOTS) buildShots(E);
@@ -84,13 +84,13 @@ export function frame(f, E) {
 
   switch (sh.name) {
     case "hook": {
-      const B = sw(8) - 3; // "seksen milyon" → alçak açı, devrilen ağaçlar
+      const B = sw(7) - 3; // "yere yattı" → alçak açı, devrilen ağaçlar
       hookScene(E, f, f);
       flash = 0.8 * (1 - X.span(f, 22, 34)) * (f >= 22 ? 1 : 0);
       if (f < B) cam = E.camAt(f, [{ f: 0, ...HOOK_CAM }, { f: B, pos: [10, 19, 12], look: [0, 6, -40], fov: 54 }], { creep: 0 });
       else cam = E.camAt(f, [{ f: B, pos: [20, 12, -8], look: [0, 0, -40], fov: 54 }, { f: sh.f1, pos: [18, 11, -12], look: [0, 0, -40], fov: 54 }]);
       focusPt = [0, 4, -40];
-      overlay = f < B ? all(tint("#ff7a20", f >= 22 ? 0.18 * (1 - X.span(f, 30, 60)) : 0), hookOv()) : all(line("1908 · SİBİRYA", 330, "#ffffff", 110), line("80 MİLYON AĞAÇ YERDE", 450, ACC, 105, X.span(f, sw(9) - 3, sw(9) + 6)));
+      overlay = f < B ? all(tint("#ff7a20", f >= 22 ? 0.18 * (1 - X.span(f, 30, 60)) : 0), hookOv()) : all(line("80 MİLYON AĞAÇ YERDE", 330, "#ffffff", 105), line("SEBEBİ NE?", 450, ACC, 130, X.span(f, sw(9) - 3, sw(9) + 6)));
       break;
     }
     case "nocrater": {
@@ -110,23 +110,23 @@ export function frame(f, E) {
       break;
     }
     case "airburst": {
-      const B = sw(8) - 4; // "yere çarpmadan" → yan görünüm
+      const B = sw(13) - 4; // "yere çarpmadan" → yan görünüm
       if (f < B) {
         // uzay: göktaşı / kuyruklu yıldız Dünya'ya doğru
         const t = X.span(f, sh.f0, B);
         meteor(2.2 - t * 3, SY + 3.0 - t * 1.6, -2 - t * 2, -1, -0.7, -0.5, 0.35, f);
         cam = E.camAt(f, [{ f: sh.f0, pos: [2, SY + 4, 12], look: [1, SY + 1, -4], fov: 50 }, { f: B, pos: [1, SY + 3.5, 10], look: [0, SY, -4], fov: 50 }], { creep: 0.05 });
         focusPt = [2, SY + 3, -3];
-        overlay = all(line("UZAYDAN GELEN", 330, "#ffffff", 115), line("GÖKTAŞI YA DA", 450, ACC, 110, X.span(f, sw(3) - 3, sw(3) + 6)), line("KUYRUKLU YILDIZ", 570, ACC, 110, X.span(f, sw(6) - 3, sw(6) + 6)));
+        overlay = all(card("1908 · SİBİRYA", "Tunguska ormanı", X.span(f, sh.f0, sh.f0 + 8)), line("UZAYDAN GELEN", 330, "#ffffff", 115, X.span(f, sw(5) - 3, sw(5) + 6)), line("GÖKTAŞI YA DA", 450, ACC, 110, X.span(f, sw(8) - 3, sw(8) + 6)), line("KUYRUKLU YILDIZ", 570, ACC, 110, X.span(f, sw(11) - 3, sw(11) + 6)));
       } else {
         // yan görünüm: yere varmadan havada patlar
-        const P = sw(10) + 2, t = X.span(f, B, P);
+        const P = sw(15) + 2, t = X.span(f, B, P);
         if (f < P) meteor(C[0] + 22 * (1 - t), BY + 18 * (1 - t), C[2], -22, -18, 0, 1.1, f);
         else { fireball(X.back(X.span(f, P, P + 8)), f); flash = 0.7 * (1 - X.span(f, P, P + 12)); fell((f - P) * 0.6); }
         cam = E.camAt(f, [{ f: B, pos: [4, 9, 6], look: [4, 10, -40], fov: 54 }, { f: sh.f1, pos: [4, 8, 2], look: [2, 9, -40], fov: 54 }]);
         focusPt = [0, BY, -40];
         const alt = (g, w) => { if (f < P - 6) return; const k = w / 1080, a = X.span(f, P - 6, P + 4); g.save(); g.globalAlpha = a; g.setLineDash([22 * k, 16 * k]); g.lineWidth = 8 * k; g.strokeStyle = "#ffffff"; g.beginPath(); g.moveTo(300 * k, 820 * k); g.lineTo(300 * k, 1260 * k); g.stroke(); g.setLineDash([]); g.font = FONT(900, 46 * k); g.fillStyle = "#fff"; g.strokeStyle = INKC; g.lineWidth = 10 * k; g.textAlign = "left"; g.strokeText("HAVADA!", 330 * k, 1050 * k); g.fillText("HAVADA!", 330 * k, 1050 * k); g.restore(); };
-        overlay = all(line("YERE ÇARPMADAN", 330, "#ffffff", 115), line("HAVADA PATLADI", 450, "#ff6a4a", 115, X.span(f, sw(11) - 3, sw(11) + 6)));
+        overlay = all(line("YERE ÇARPMADAN", 330, "#ffffff", 115), line("HAVADA PATLADI", 450, "#ff6a4a", 115, X.span(f, sw(16) - 3, sw(16) + 6)));
       }
       break;
     }
