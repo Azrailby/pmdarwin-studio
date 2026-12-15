@@ -78,6 +78,7 @@ Bulut tarafı sadece `script.txt` (+ varsa `okunus.json`) ve `PLAN.md` gönderir
 - `words.json` kelimeleri SÖYLENDİĞİ gibidir ("on bir" = 2 kelime); okunus.json rakamları yalnız phrases/altyazıda. PLAN/WF indekslerini words.json'dan say, script.txt'den değil (uzun-2023-01).
 - voice.wav son kelimeden sonra birkaç sn anlamsız ses içerebilir (uzun-2023-06: son kelime 46,7 sn, ses 52,6 sn). Sese dokunmadan `meta.tail`'i kısalt (END = son kelime + tail); finish.py `-shortest` ile videoda keser.
 - Cümleler arası uzun boşlukta enerji varsa (RMS > 0,05) TTS senaryoda olmayan bir tekrar eklemiş olabilir (uzun-2023-09: 16–20,5 sn "biri 1999'da" ×2; Whisper ile doğrulandı). Ses yeniden üretilemiyorsa sound.json `"voice_mute": [[a, b], …]` ile miksten sustur (uzun-2023-09 tools/audio.py'de var; başka projeye gerekirse o dosyadan kopyala).
+- Seslendirmede cümleler arası ~10 sn boşluk + TTS artığı var ama ses yeniden üretilemiyorsa (0131a): uzun-2023-09 tools/audio.py'yi projeye kopyala, sound.json `voice_mute` ile artığı sustur, boşluğu müzikli montajla (hazırlık → yolculuk → geri sayım) doldur; Beğen rozetini o sessiz araya koy.
 
 ## Sıra (yayın tarihine göre)
 30 Kas–5 Ara haftası tamam ve yayında (YAYINDA işaretli) — dokunma.
@@ -352,6 +353,7 @@ Stills'e rozetli kareleri (Beğen başı, 1. ve 2. kalp atışı, Takip et + son
 - 0130a-hortum: hazır (14.12 22:56)
 - 0130b-kaplumbaga: hazır (15.12 03:42)
 - 0130c-dunyamerkez: hazır (15.12 03:54)
+- 0131a-niagara: hazır (15.12 04:00)
 
 ## Dosya düzeni (kanal sahibinin kuralı, 27.11)
 Kullanıcının bilgisayarında repo dışı üretilen her dosya (ses kaydı, örnek, rapor, dışa aktarım) masaüstündeki

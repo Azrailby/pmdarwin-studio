@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Fıçıyla Niagara Şelalesi'nden düşsen yaşar mıydın?",
+  "s": 0.11,
+  "e": 3.2,
+  "w0": 0,
+  "w1": 5
+ },
+ {
+  "text": "1901'de 63 yaşındaki öğretmen Annie Taylor bunu deneyen ilk kişi oldu.",
+  "s": 3.53,
+  "e": 7.9,
+  "w0": 6,
+  "w1": 20
+ },
+ {
+  "text": "Fıçının içine yastıklar koydu ve 50 metreye yakın yükseklikten düştü.",
+  "s": 18.05,
+  "e": 22.22,
+  "w0": 21,
+  "w1": 30
+ },
+ {
+  "text": "Başında küçük bir yarayla çıktı.",
+  "s": 22.53,
+  "e": 24.14,
+  "w0": 31,
+  "w1": 35
+ },
+ {
+  "text": "Sonra şöyle dedi:",
+  "s": 24.52,
+  "e": 25.4,
+  "w0": 36,
+  "w1": 38
+ },
+ {
+  "text": "Kimse bunu bir daha yapmasın.",
+  "s": 26.02,
+  "e": 27.44,
+  "w0": 39,
+  "w1": 43
+ },
+ {
+  "text": "Sen olsan dener miydin?",
+  "s": 27.74,
+  "e": 28.969,
+  "w0": 44,
+  "w1": 47
+ },
+ {
+  "text": "Yorumlara yaz,",
+  "s": 29.22,
+  "e": 30.02,
+  "w0": 48,
+  "w1": 49
+ },
+ {
+  "text": "takip et.",
+  "s": 30.17,
+  "e": 30.68,
+  "w0": 50,
+  "w1": 51
+ }
+]

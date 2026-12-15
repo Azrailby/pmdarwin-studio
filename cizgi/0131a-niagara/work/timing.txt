@@ -1,0 +1,11 @@
+yöntem: Barış anlatıcı + Whisper hizalama (turbo) · ses 30.98 sn · 52 kelime · 9 parça · Whisper eşleşen 46/52
+  P00   0.11-  3.20  kare    3-  96  w0-5  Fıçıyla Niagara Şelalesi'nden düşsen yaşar mıydın?
+  P01   3.53-  7.90  kare  106- 237  w6-20  1901'de 63 yaşındaki öğretmen Annie Taylor bunu deneyen ilk kişi oldu.
+  P02  18.05- 22.22  kare  542- 667  w21-30  Fıçının içine yastıklar koydu ve 50 metreye yakın yükseklikten düştü.
+  P03  22.53- 24.14  kare  676- 724  w31-35  Başında küçük bir yarayla çıktı.
+  P04  24.52- 25.40  kare  736- 762  w36-38  Sonra şöyle dedi:
+  P05  26.02- 27.44  kare  781- 823  w39-43  Kimse bunu bir daha yapmasın.
+  P06  27.74- 28.97  kare  832- 869  w44-47  Sen olsan dener miydin?
+  P07  29.22- 30.02  kare  877- 901  w48-49  Yorumlara yaz,
+  P08  30.17- 30.68  kare  905- 920  w50-51  takip et.
+toplam kare (30 fps): 960
