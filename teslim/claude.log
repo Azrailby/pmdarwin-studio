@@ -980,3 +980,22 @@ You've hit your 5-hour limit · resets 10:30pm (Europe/Istanbul)
 You've hit your 5-hour limit · resets 3:30am (Europe/Istanbul)
 
 ===== 2026-12-15 03:32 başlatıldı: 0130b-kaplumbaga, 0130c-dunyamerkez, 0131a-niagara, 0131b-kertenkele, 0131c-kendiliginden
+Bekleyen beş videonun hepsi hazır ve push edildi; yerel main, origin/main ile aynı. Her biri için story.js yazdım, kare kontrolünü en az iki tur yaptım, sound.json, meta.json ve PLAN.md'deki çekim planını yazdım, audio.py'yi çalıştırdım, READY koydum ve Durum bölümüne satırını ekledim. Videoları ben render etmedim, onları render botu çıkaracak.
+
+| Video | Commit | Özet |
+|---|---|---|
+| 0130b-kaplumbaga | db9484a | Gölet kıyısında kabuğundan çıkmaya çalışan kaplumbağa; röntgende omurga ve kaburgalar kabuğa kaynamış; parmak dokununca irkiliyor |
+| 0130c-dunyamerkez | 57a9925 | Uzayda kesitli Dünya, içinden geçen tünele düşen taş; hızlanma, salınım, merkezde asılı kalma ve 0'dan 42'ye dakika sayacı |
+| 0131a-niagara | 0526de4 | Annie Taylor temsilî karakterle; fıçının içi yastıklı, 50 m'lik düşüş, başında küçük bant |
+| 0131b-kertenkele | b754413 | Kuş saldırınca kuyruk kopuyor ve kıvranıyor; röntgen masasında eski kuyrukta omurlar, yeni kuyrukta kıkırdak tüp, yeni kuyruk daha kısa ve farklı renkte |
+| 0131c-kendiliginden | b30ad8b | Görsel güvenlik kuralı gereği insan ya da beden gösterilmedi: boş koltukta yanık izi, gazete küpürleri, mum ve fitil benzetmesi, koltuktaki paltoya sıçrayan kıvılcım |
+
+Ses dosyalarına ve script.txt'ye dokunmadım. Bunun iki sonucu var:
+
+- **Niagara 31,4 sn sürüyor, 30 sn sınırını aşıyor.** Seste cümleler arasında 10 sn'lik boşluk ve içinde TTS artığı var. Normal kural sesi yeniden üretmek olurdu ama talimatına uydum. Artığı dosyayı değiştirmeden `voice_mute` ile miksten susturdum, boşluğu müzikli bir montajla doldurdum: Annie fıçıya giriyor, fıçı akıntıda sürükleniyor, kenarda 3·2·1 geri sayımı. Videoyu kısaltmak için sesi yeniden üretmek gerekir.
+- **Kertenkele ve kendiliğinden yanma sesinde de boşluk ve artık vardı.** Kertenkelede 5 sn'lik bir ara, kendiliğinden yanmada daha kısa aralar ve son kelimeden sonra bir ses sıçraması. Bunları da `voice_mute` ile susturdum. Bu iki videoda ve niagara'da `voice_mute` desteği olan audio.py'yi `uzun-2023-09`'dan kopyaladım.
+
+Diğer notlar:
+- Beğen rozetini PLAN'daki "son sorunun son kelimesi" kuralına göre değil, GÖREV dosyasındaki %40–55 kuralına göre koydum. Son soruya koysaydım Takip et rozetiyle üst üste binerdi. Niagara'da bu aralıkta cümle sonu olmadığı için rozeti %26'daki "oldu."dan sonraya koydum; böylece sessiz montajın üstüne denk geliyor.
+- CLAUDE_CODE_GOREV.md'nin "Bilinen tuzaklar" bölümüne uzun sessiz ara için `voice_mute` + montaj çözümünü tek satır olarak ekledim.
+- Bot bu sırada uzak depoya iki commit attığı için ilk push sırasında rebase yapılamadı. Kaplumbağa commit'ini geçici bir worktree'de origin/main'in üstüne uygulayıp oradan push ettim. Sonraki push'lar `--autostash` ile sorunsuz geçti. Çalışma ağacında senden önceye ait commit edilmemiş değişikliklere dokunmadım.
